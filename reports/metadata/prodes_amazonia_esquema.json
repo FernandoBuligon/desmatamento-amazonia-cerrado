@@ -1,0 +1,11 @@
+{
+  "url": "https://terrabrasilis.dpi.inpe.br/geoserver/ows?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=prodes-amazon-nb%3Ayearly_deforestation_biome",
+  "status": 200,
+  "params": {
+    "service": "WFS",
+    "version": "2.0.0",
+    "request": "DescribeFeatureType",
+    "typeNames": "prodes-amazon-nb:yearly_deforestation_biome"
+  },
+  "date": "Tue, 03 Nov 2026 18:37:25 GMT"
+}

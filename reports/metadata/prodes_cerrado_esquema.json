@@ -1,0 +1,11 @@
+{
+  "url": "https://terrabrasilis.dpi.inpe.br/geoserver/ows?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=prodes-cerrado-nb%3Ayearly_deforestation",
+  "status": 200,
+  "params": {
+    "service": "WFS",
+    "version": "2.0.0",
+    "request": "DescribeFeatureType",
+    "typeNames": "prodes-cerrado-nb:yearly_deforestation"
+  },
+  "date": "Tue, 03 Nov 2026 18:37:26 GMT"
+}

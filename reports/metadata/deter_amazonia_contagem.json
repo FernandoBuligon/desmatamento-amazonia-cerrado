@@ -1,0 +1,12 @@
+{
+  "url": "https://terrabrasilis.dpi.inpe.br/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=deter-amz%3Adeter_amz&resultType=hits",
+  "status": 200,
+  "params": {
+    "service": "WFS",
+    "version": "2.0.0",
+    "request": "GetFeature",
+    "typeNames": "deter-amz:deter_amz",
+    "resultType": "hits"
+  },
+  "date": "Tue, 03 Nov 2026 18:37:20 GMT"
+}
