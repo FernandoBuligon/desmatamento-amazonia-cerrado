@@ -11,7 +11,7 @@ def checksum(path):
 def save_json(path, obj):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2, default=str))
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
 
 """HTTP com reinício seguro por arquivo; não retoma intervalos de bytes."""
 from pathlib import Path
@@ -27,7 +27,7 @@ def download(url: str, destino: Path, tentativas: int=3, session=None):
     if destino.exists():
         if not meta.exists():
             raise ValueError('Arquivo existente sem metadados')
-        old = json.loads(meta.read_text())
+        old = json.loads(meta.read_text(encoding="utf-8"))
         if old['url'] != url or old['sha256'] != checksum(destino):
             raise ValueError('Integridade ou URL divergente')
         return old
