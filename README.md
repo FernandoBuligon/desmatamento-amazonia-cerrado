@@ -8,6 +8,8 @@ O trabalho segue o [enunciado da Etapa 1](<Projeto - Descrição da Etapa 1 (2)-
 
 O [notebook](notebooks/01_analise_exploratoria.ipynb) reúne a proposta, as cinco perguntas de pesquisa, os campos observados, as consultas de volume e as funções de conversão, análise, tratamento, integração e gráficos. O script `src/coleta.py` permite refazer downloads pelo terminal, como pede o enunciado.
 
+O [relatório da Etapa 1](reports/relatorio_etapa_1.pdf) registra o andamento do trabalho, as evidências disponíveis e as pendências para concluir a análise.
+
 Ainda não foi coletada uma base completa. As duas camadas PRODES consultadas somam 3.191.027 feições globais, abaixo dos cinco milhões exigidos. DETER e PRODES têm unidades diferentes e não devem ser somados para atingir esse mínimo. As respostas da consulta de 03/11/2026 estão em `reports/metadata`; não são contagens atuais do serviço.
 
 Antes de avançar, é preciso revisar a viabilidade do tema, confirmar pelo menos três anos comparáveis e completar o dicionário de dados e a verificação das licenças. Também faltam a integração com o IBGE, a análise dos dados reais, a base tratada, as oito visualizações e o relatório final de até dez páginas.
