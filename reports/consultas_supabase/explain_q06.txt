@@ -1,0 +1,41 @@
+Sort  (cost=9916.17..9916.34 rows=70 width=20) (actual time=112.061..112.067 rows=20 loops=1)
+  Sort Key: b.bioma, t.ano
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=8533
+  ->  HashAggregate  (cost=9913.32..9914.02 rows=70 width=20) (actual time=112.015..112.027 rows=20 loops=1)
+        Group Key: b.bioma, t.ano
+        Batches: 1  Memory Usage: 24kB
+        Buffers: shared hit=8533
+        ->  Hash Join  (cost=312.89..9742.74 rows=22744 width=16) (actual time=5.199..87.470 rows=91266 loops=1)
+              Hash Cond: (f.sk_bioma = b.sk_bioma)
+              Buffers: shared hit=8533
+              ->  Hash Join  (cost=311.73..9645.74 rows=22744 width=10) (actual time=5.177..68.555 rows=91266 loops=1)
+                    Hash Cond: (f.sk_tempo = t.sk_tempo)
+                    Buffers: shared hit=8532
+                    ->  Nested Loop  (cost=308.03..9580.22 rows=22744 width=12) (actual time=5.130..48.891 rows=91266 loops=1)
+                          Buffers: shared hit=8531
+                          ->  Seq Scan on dim_satelite s  (cost=0.00..1.34 rows=1 width=4) (actual time=0.021..0.027 rows=1 loops=1)
+                                Filter: referencia
+                                Rows Removed by Filter: 33
+                                Buffers: shared hit=1
+                          ->  Bitmap Heap Scan on fato_focos f  (cost=308.03..9227.39 rows=35149 width=16) (actual time=5.105..33.111 rows=91266 loops=1)
+                                Recheck Cond: (sk_satelite = s.sk_satelite)
+                                Heap Blocks: exact=8447
+                                Buffers: shared hit=8530
+                                ->  Bitmap Index Scan on ix_focos_satelite_tempo  (cost=0.00..299.24 rows=35149 width=0) (actual time=3.827..3.827 rows=91266 loops=1)
+                                      Index Cond: (sk_satelite = s.sk_satelite)
+                                      Buffers: shared hit=83
+                    ->  Hash  (cost=2.20..2.20 rows=120 width=6) (actual time=0.040..0.041 rows=120 loops=1)
+                          Buckets: 1024  Batches: 1  Memory Usage: 13kB
+                          Buffers: shared hit=1
+                          ->  Seq Scan on dim_tempo t  (cost=0.00..2.20 rows=120 width=6) (actual time=0.007..0.019 rows=120 loops=1)
+                                Buffers: shared hit=1
+              ->  Hash  (cost=1.07..1.07 rows=7 width=14) (actual time=0.017..0.018 rows=7 loops=1)
+                    Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                    Buffers: shared hit=1
+                    ->  Seq Scan on dim_bioma b  (cost=0.00..1.07 rows=7 width=14) (actual time=0.011..0.012 rows=7 loops=1)
+                          Buffers: shared hit=1
+Planning:
+  Buffers: shared hit=34
+Planning Time: 0.709 ms
+Execution Time: 112.153 ms

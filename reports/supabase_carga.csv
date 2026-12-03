@@ -1,0 +1,16 @@
+etapa,tabela,linhas,segundos
+esquema,,0,0.46
+copy,dim_tempo,120,0.66
+copy,dim_municipio,5572,1.5
+copy,dim_uf,27,0.66
+copy,dim_bioma,7,0.65
+copy,dim_satelite,34,0.66
+copy,dim_classe_deter,8,0.66
+copy,dim_faixa_area,6,0.65
+copy,fato_focos,773285,48.71
+copy,fato_deter,131720,10.47
+copy,fato_prodes,989,0.9
+copy,agg_uf_ano,270,0.68
+copy,agg_bioma_mes,240,0.67
+copy,agg_municipio_ano,43264,2.34
+indices_mv_analyze,,0,7.11

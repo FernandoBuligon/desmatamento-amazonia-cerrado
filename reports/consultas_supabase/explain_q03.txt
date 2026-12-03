@@ -1,0 +1,47 @@
+Finalize GroupAggregate  (cost=4964.55..5001.72 rows=252 width=65) (actual time=91.779..96.000 rows=319 loops=1)
+  Group Key: t.ano, t.mes, b.bioma, c.grupo
+  Buffers: shared hit=1192
+  ->  Gather Merge  (cost=4964.55..4993.53 rows=252 width=65) (actual time=91.764..95.445 rows=637 loops=1)
+        Workers Planned: 1
+        Workers Launched: 1
+        Buffers: shared hit=1192
+        ->  Sort  (cost=3964.54..3965.17 rows=252 width=65) (actual time=88.241..88.268 rows=318 loops=2)
+              Sort Key: t.ano, t.mes, b.bioma, c.grupo
+              Sort Method: quicksort  Memory: 64kB
+              Buffers: shared hit=1192
+              Worker 0:  Sort Method: quicksort  Memory: 64kB
+              ->  Partial HashAggregate  (cost=3951.34..3954.49 rows=252 width=65) (actual time=87.854..87.990 rows=318 loops=2)
+                    Group Key: t.ano, t.mes, b.bioma, c.grupo
+                    Batches: 1  Memory Usage: 285kB
+                    Buffers: shared hit=1177
+                    Worker 0:  Batches: 1  Memory Usage: 285kB
+                    ->  Hash Join  (cost=6.04..2789.11 rows=77482 width=34) (actual time=0.169..57.173 rows=65860 loops=2)
+                          Hash Cond: (d.sk_classe = c.sk_classe)
+                          Buffers: shared hit=1177
+                          ->  Hash Join  (cost=4.86..2476.79 rows=77482 width=27) (actual time=0.117..42.014 rows=65860 loops=2)
+                                Hash Cond: (d.sk_bioma = b.sk_bioma)
+                                Buffers: shared hit=1164
+                                ->  Hash Join  (cost=3.70..2149.10 rows=77482 width=21) (actual time=0.084..26.844 rows=65860 loops=2)
+                                      Hash Cond: (d.sk_tempo = t.sk_tempo)
+                                      Buffers: shared hit=1162
+                                      ->  Parallel Seq Scan on fato_deter d  (cost=0.00..1934.82 rows=77482 width=21) (actual time=0.010..8.146 rows=65860 loops=2)
+                                            Buffers: shared hit=1160
+                                      ->  Hash  (cost=2.20..2.20 rows=120 width=8) (actual time=0.063..0.064 rows=120 loops=2)
+                                            Buckets: 1024  Batches: 1  Memory Usage: 13kB
+                                            Buffers: shared hit=2
+                                            ->  Seq Scan on dim_tempo t  (cost=0.00..2.20 rows=120 width=8) (actual time=0.021..0.035 rows=120 loops=2)
+                                                  Buffers: shared hit=2
+                                ->  Hash  (cost=1.07..1.07 rows=7 width=14) (actual time=0.020..0.021 rows=7 loops=2)
+                                      Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                      Buffers: shared hit=2
+                                      ->  Seq Scan on dim_bioma b  (cost=0.00..1.07 rows=7 width=14) (actual time=0.016..0.017 rows=7 loops=2)
+                                            Buffers: shared hit=2
+                          ->  Hash  (cost=1.08..1.08 rows=8 width=15) (actual time=0.035..0.036 rows=8 loops=2)
+                                Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                                Buffers: shared hit=2
+                                ->  Seq Scan on dim_classe_deter c  (cost=0.00..1.08 rows=8 width=15) (actual time=0.019..0.020 rows=8 loops=2)
+                                      Buffers: shared hit=2
+Planning:
+  Buffers: shared hit=19
+Planning Time: 0.696 ms
+Execution Time: 96.124 ms

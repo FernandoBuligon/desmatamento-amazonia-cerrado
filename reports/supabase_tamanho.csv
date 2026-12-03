@@ -1,0 +1,16 @@
+tabela,tipo,mb_total,mb_dados,mb_indices
+fato_focos,r,112.82,66.25,46.53
+fato_deter,r,17.67,9.06,8.59
+agg_municipio_ano,r,6.44,4.25,2.16
+dim_municipio,r,0.76,0.44,0.28
+fato_prodes,r,0.14,0.06,0.05
+agg_uf_ano,r,0.08,0.03,0.02
+agg_bioma_mes,r,0.07,0.02,0.02
+dim_classe_deter,r,0.05,0.01,0.03
+dim_uf,r,0.05,0.01,0.03
+dim_satelite,r,0.05,0.01,0.03
+dim_bioma,r,0.05,0.01,0.03
+mv_focos_bioma_ano,m,0.04,0.01,0.02
+dim_faixa_area,r,0.03,0.01,0.02
+dim_tempo,r,0.03,0.01,0.02
+(banco inteiro: pg_database_size),,149.3,,

@@ -24,13 +24,15 @@ def consultas(caminho: Path) -> dict[str, tuple[str, str]]:
 
 
 def main() -> None:
+    # Uso: consultas_gold.py [banco] — "dw" (Gold completa) ou "dwn" (recorte D6, igual ao carregado na nuvem)
+    banco = sys.argv[1] if len(sys.argv) > 1 else "dw"
     spark = sessao()
-    saida = RAIZ / "reports/consultas_gold"
+    saida = RAIZ / ("reports/consultas_gold" if banco == "dw" else "reports/consultas_spark_recorte")
     saida.mkdir(parents=True, exist_ok=True)
     tempos = []
     for q, (titulo, sql) in consultas(RAIZ / "warehouse/consultas.sql").items():
         t = time.perf_counter()
-        df = spark.sql(sql).toPandas()
+        df = spark.sql(sql.replace("dw.", f"{banco}.")).toPandas()
         seg = round(time.perf_counter() - t, 3)
         df.to_csv(saida / f"{q.lower()}.csv", index=False)
         tempos.append({"consulta": q, "titulo": titulo, "linhas": len(df), "segundos": seg})
