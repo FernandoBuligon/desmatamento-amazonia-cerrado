@@ -1,21 +1,21 @@
 consulta,motor,igual_ao_spark,detalhe
 Q01,supabase,True,iguais (maior diferença numérica 0)
-Q01,mongodb,,sem resultado
+Q01,mongodb,True,iguais (maior diferença numérica 0)
 Q02,supabase,True,iguais (maior diferença numérica 0)
-Q02,mongodb,,sem resultado
+Q02,mongodb,True,iguais (maior diferença numérica 0)
 Q03,supabase,True,iguais (maior diferença numérica 0.01)
-Q03,mongodb,,sem resultado
+Q03,mongodb,True,iguais (maior diferença numérica 0.01)
 Q04,supabase,True,iguais (maior diferença numérica 0)
-Q04,mongodb,,sem resultado
+Q04,mongodb,True,iguais (maior diferença numérica 0)
 Q05,supabase,True,iguais (maior diferença numérica 0)
-Q05,mongodb,,sem resultado
+Q05,mongodb,True,iguais (maior diferença numérica 0)
 Q06,supabase,True,iguais (maior diferença numérica 0)
-Q06,mongodb,,sem resultado
+Q06,mongodb,True,iguais (maior diferença numérica 0)
 Q07,supabase,True,iguais (maior diferença numérica 0)
-Q07,mongodb,,sem resultado
+Q07,mongodb,True,iguais (maior diferença numérica 0)
 Q08,supabase,True,iguais (maior diferença numérica 0)
-Q08,mongodb,,sem resultado
+Q08,mongodb,True,iguais (maior diferença numérica 0)
 Q09,supabase,True,iguais (maior diferença numérica 0)
-Q09,mongodb,,sem resultado
+Q09,mongodb,True,iguais (maior diferença numérica 0)
 Q10,supabase,True,iguais (maior diferença numérica 0)
-Q10,mongodb,,sem resultado
+Q10,mongodb,True,iguais (maior diferença numérica 0)

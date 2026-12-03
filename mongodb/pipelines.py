@@ -69,7 +69,7 @@ PIPELINES: dict[str, tuple[str, list[dict]]] = {
         {"$limit": 20},
     ]),
     "Q06": ("focos_mensal", [
-        {"$match": {"satelite.referencia": True}},
+        {"$match": {"referencia": True}},
         {"$group": {"_id": {"ano": "$ano", "bioma": "$bioma"}, "focos_referencia": {"$sum": "$n_focos"}}},
         {"$project": {"_id": 0, "ano": "$_id.ano", "bioma": "$_id.bioma", "focos_referencia": 1}},
         {"$sort": {"bioma": 1, "ano": 1}},

@@ -1,0 +1,14 @@
+etapa,colecao,documentos,segundos
+montar_documentos,,949768,6.51
+insert_many,focos_mensal,773285,566.99
+indices,focos_mensal,0,5.05
+insert_many,deter_mensal,131720,113.01
+indices,deter_mensal,0,1.95
+insert_many,prodes_anual,989,3.13
+indices,prodes_anual,0,0.21
+insert_many,agregados_uf_ano,270,1.56
+indices,agregados_uf_ano,0,0.21
+insert_many,agregados_bioma_mes,240,0.64
+indices,agregados_bioma_mes,0,0.22
+insert_many,agregados_municipio_ano,43264,30.36
+indices,agregados_municipio_ano,0,1.06

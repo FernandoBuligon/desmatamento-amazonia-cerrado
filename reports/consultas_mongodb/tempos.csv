@@ -1,0 +1,11 @@
+consulta,colecao,linhas,segundos
+Q01,prodes_anual,20,1.496
+Q02,prodes_anual,10,0.147
+Q03,deter_mensal,319,0.571
+Q04,prodes_anual,24,0.293
+Q05,deter_mensal,20,0.407
+Q06,focos_mensal,20,0.683
+Q07,agregados_bioma_mes,24,0.147
+Q08,agregados_uf_ano,27,0.146
+Q09,agregados_municipio_ano,5,0.248
+Q10,prodes_anual,20,0.151

@@ -25,7 +25,7 @@ from src.testar_conexoes import RAIZ, carregar_env  # noqa: E402
 
 LOTE = 10_000
 INDICES = {
-    "focos_mensal": [[("bioma", ASCENDING), ("satelite.referencia", ASCENDING), ("ano", ASCENDING)],
+    "focos_mensal": [[("bioma", ASCENDING), ("referencia", ASCENDING), ("ano", ASCENDING)],
                      [("municipio.uf", ASCENDING), ("ano", ASCENDING)]],
     "deter_mensal": [[("grupo", ASCENDING), ("ano", ASCENDING), ("mes", ASCENDING)],
                      [("municipio.cod", ASCENDING)]],
@@ -65,20 +65,22 @@ def documentos() -> dict[str, list[dict]]:
     mun_doc = {sk: m(sk) for sk in mun.index}
     docs: dict[str, list[dict]] = {}
     f = ler("fato_focos")
+    # Focos: documento enxuto por causa da cota de 512 MB do M0 (a primeira versão, com o município completo e
+    # as medidas de risco de fogo e dias sem chuva, passou do limite). Município só com código, UF e região;
+    # as medidas auxiliares ficam na Gold e no Supabase.
+    mun_curto = {sk: {"cod": v["cod"], "uf": v["uf"], "regiao": v["regiao"]} for sk, v in mun_doc.items()}
     docs["focos_mensal"] = [{
         "ano": int(tempo.at[r.sk_tempo, "ano"]), "mes": int(tempo.at[r.sk_tempo, "mes"]),
-        "nome_mes": tempo.at[r.sk_tempo, "nome_mes"], "municipio": mun_doc[r.sk_municipio],
-        "bioma": bioma[r.sk_bioma],
-        "satelite": {"nome": sat.at[r.sk_satelite, "satelite"], "referencia": bool(sat.at[r.sk_satelite, "referencia"])},
-        "n_focos": int(r.n_focos), "soma_frp": limpo(r.soma_frp), "n_frp": int(r.n_frp), "frp_max": limpo(r.frp_max),
-        "soma_risco_fogo": limpo(r.soma_risco_fogo), "n_risco_fogo": int(r.n_risco_fogo),
-        "soma_dias_sem_chuva": limpo(r.soma_dias_sem_chuva), "n_dias_sem_chuva": int(r.n_dias_sem_chuva),
+        "municipio": mun_curto[r.sk_municipio], "bioma": bioma[r.sk_bioma],
+        "satelite": sat.at[r.sk_satelite, "satelite"], "referencia": bool(sat.at[r.sk_satelite, "referencia"]),
+        "n_focos": int(r.n_focos), **({"soma_frp": float(r.soma_frp), "n_frp": int(r.n_frp),
+                                       "frp_max": float(r.frp_max)} if r.n_frp else {}),
     } for r in f.itertuples(index=False)]
     d = ler("fato_deter")
     docs["deter_mensal"] = [{
         "ano": int(tempo.at[r.sk_tempo, "ano"]), "mes": int(tempo.at[r.sk_tempo, "mes"]),
-        "municipio": mun_doc[r.sk_municipio], "bioma": bioma[r.sk_bioma],
-        "classe": classe.at[r.sk_classe, "classe"], "grupo": classe.at[r.sk_classe, "grupo"],
+        "municipio": {k: v for k, v in mun_doc[r.sk_municipio].items() if k != "uf_nome"},
+        "bioma": bioma[r.sk_bioma], "classe": classe.at[r.sk_classe, "classe"], "grupo": classe.at[r.sk_classe, "grupo"],
         "faixa": {"ordem": int(r.sk_faixa), "nome": faixa.at[r.sk_faixa, "faixa"]},
         "n_alertas": int(r.n_alertas), "area_km2": float(r.area_km2), "area_max_km2": float(r.area_max_km2),
     } for r in d.itertuples(index=False)]

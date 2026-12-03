@@ -1,0 +1,4 @@
+consulta,colecao,usa_indice,varre_colecao,indices
+Q03,deter_mensal,False,True,[]
+Q05,deter_mensal,True,False,"['grupo_1_ano_1_mes_1', 'municipio.cod_1']"
+Q06,focos_mensal,False,True,[]

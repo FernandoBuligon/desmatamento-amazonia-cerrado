@@ -118,6 +118,24 @@ def e1(spark) -> None:
         medir(spark, "E1", "pyspark_cluster", frac, com_spark, n, tam)
 
 
+# ---------------------------------------------------------------- E2: speedup por número de executores
+def e2(spark) -> None:
+    """Mesmo job com N executores (N vem do spark-submit --num-executors; ver benchmarks/rodar_e2.sh)."""
+    n_exec = int(spark.conf.get("spark.executor.instances"))
+    base = "hdfs:///datalake/bronze_csv/focos_calor"
+
+    def job():
+        df = (spark.read.option("header", True).option("ignoreLeadingWhiteSpace", True)
+              .option("ignoreTrailingWhiteSpace", True).csv(base))
+        return (df.groupBy("estado", "bioma", F.substring("data_pas", 1, 4).alias("ano"))
+                .agg(F.count("*"), F.avg(F.col("frp").cast("double"))).count())
+
+    job()  # sobe os executores antes de conferir quantos o YARN concedeu
+    alocados = spark.sparkContext._jsc.sc().getExecutorMemoryStatus().size() - 1
+    medir(spark, "E2", f"{n_exec}_executores", n_exec, job, 58856729, bytes_hdfs(base),
+          obs=f"CSV completo dos focos (1998–2025); executores de 1 núcleo e 1 GiB; alocados pelo YARN: {alocados}")
+
+
 # ---------------------------------------------------------------- E3: formatos
 def e3(spark) -> None:
     plano = "hdfs:///datalake/bench/e3/focos_parquet_sem_particao"
@@ -192,7 +210,7 @@ def main() -> None:
     escolhidos = sys.argv[1:] or ["E1", "E3", "E5", "E6", "E9"]
     spark = sessao()
     for e in escolhidos:
-        {"E1": e1, "E3": e3, "E5": e5, "E6": e6, "E9": e9}[e](spark)
+        {"E1": e1, "E2": e2, "E3": e3, "E5": e5, "E6": e6, "E9": e9}[e](spark)
     spark.stop()
 
 

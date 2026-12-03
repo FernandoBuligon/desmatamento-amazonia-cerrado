@@ -73,7 +73,7 @@ def focos_ano(fonte: str, f: dict) -> pd.DataFrame:
             JOIN dw.dim_tempo t USING (sk_tempo) JOIN dw.dim_municipio m USING (sk_municipio)
             JOIN dw.dim_bioma b USING (sk_bioma) JOIN dw.dim_satelite s USING (sk_satelite)
             WHERE s.referencia AND {FILTRO_SQL} GROUP BY t.ano, b.bioma ORDER BY t.ano""", f)
-    d = mongo("focos_mensal", [{"$match": {**filtro_mongo(f), "satelite.referencia": True}},
+    d = mongo("focos_mensal", [{"$match": {**filtro_mongo(f), "referencia": True}},
                                {"$group": {"_id": {"ano": "$ano", "bioma": "$bioma"}, "focos": {"$sum": "$n_focos"}}},
                                {"$project": {"_id": 0, "ano": "$_id.ano", "bioma": "$_id.bioma", "focos": 1}}])
     return d.sort_values("ano") if len(d) else pd.DataFrame(columns=["ano", "bioma", "focos"])
@@ -121,7 +121,7 @@ def focos_uf(fonte: str, f: dict) -> pd.DataFrame:
             SELECT x.uf, x.focos::int AS focos,
                    (x.focos * 100000.0 / p.pop / (%(fim)s - %(ini)s + 1))::float AS taxa
             FROM x JOIN p USING (uf)""", f)
-    d = mongo("focos_mensal", [{"$match": {**filtro_mongo(f), "satelite.referencia": True}},
+    d = mongo("focos_mensal", [{"$match": {**filtro_mongo(f), "referencia": True}},
                                {"$group": {"_id": "$municipio.uf", "focos": {"$sum": "$n_focos"}}},
                                {"$project": {"_id": 0, "uf": "$_id", "focos": 1}}])
     p = mongo("agregados_uf_ano", [{"$match": {"ano": {"$gte": f["ini"], "$lte": f["fim"]}}},
