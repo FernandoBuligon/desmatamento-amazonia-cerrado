@@ -1,0 +1,230 @@
+== Physical Plan ==
+AdaptiveSparkPlan (39)
++- Project (38)
+   +- BroadcastHashJoin LeftOuter BuildRight (37)
+      :- Project (25)
+      :  +- BroadcastHashJoin LeftOuter BuildRight (24)
+      :     :- SortAggregate (9)
+      :     :  +- Sort (8)
+      :     :     +- Exchange (7)
+      :     :        +- SortAggregate (6)
+      :     :           +- Sort (5)
+      :     :              +- Project (4)
+      :     :                 +- Project (3)
+      :     :                    +- Filter (2)
+      :     :                       +- Scan csv  (1)
+      :     +- BroadcastExchange (23)
+      :        +- Union (22)
+      :           :- HashAggregate (15)
+      :           :  +- Exchange (14)
+      :           :     +- HashAggregate (13)
+      :           :        +- Project (12)
+      :           :           +- Filter (11)
+      :           :              +- Scan parquet  (10)
+      :           +- HashAggregate (21)
+      :              +- Exchange (20)
+      :                 +- HashAggregate (19)
+      :                    +- Project (18)
+      :                       +- Filter (17)
+      :                          +- Scan parquet  (16)
+      +- BroadcastExchange (36)
+         +- Union (35)
+            :- Project (27)
+            :  +- Scan parquet  (26)
+            +- Project (34)
+               +- BroadcastHashJoin Inner BuildRight (33)
+                  :- Filter (29)
+                  :  +- Scan ExistingRDD (28)
+                  +- BroadcastExchange (32)
+                     +- Project (31)
+                        +- Scan parquet  (30)
+
+
+(1) Scan csv 
+Output [13]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, estado#3696, municipio#3697, bioma#3698, numero_dias_sem_chuva#3699, precipitacao#3700, risco_fogo#3701, id_area_industrial#3702, frp#3703, ano#3704]
+Batched: false
+Location: InMemoryFileIndex [hdfs://namenode:8020/datalake/bronze_csv/focos_calor]
+ReadSchema: struct<latitude:double,longitude:double,data_pas:string,satelite:string,estado:string,municipio:string,bioma:string,numero_dias_sem_chuva:double,precipitacao:double,risco_fogo:double,id_area_industrial:int,frp:double>
+
+(2) Filter
+Input [13]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, estado#3696, municipio#3697, bioma#3698, numero_dias_sem_chuva#3699, precipitacao#3700, risco_fogo#3701, id_area_industrial#3702, frp#3703, ano#3704]
+Condition : (coalesce((((latitude#3691 >= -34.0) AND (latitude#3691 <= 5.5)) AND ((longitude#3692 >= -74.5) AND (longitude#3692 <= -28.5))), false) AND isnotnull(gettimestamp(data_pas#3693, yyyy-MM-dd HH:mm:ss, TimestampType, Some(UTC), false)))
+
+(3) Project
+Output [14]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, estado#3696, municipio#3697, bioma#3698, CASE WHEN (numero_dias_sem_chuva#3699 = -999.0) THEN null ELSE numero_dias_sem_chuva#3699 END AS numero_dias_sem_chuva#3735, CASE WHEN (precipitacao#3700 = -999.0) THEN null ELSE precipitacao#3700 END AS precipitacao#3736, CASE WHEN (risco_fogo#3701 = -999.0) THEN null ELSE risco_fogo#3701 END AS risco_fogo#3737, id_area_industrial#3702, CASE WHEN (frp#3703 = -999.0) THEN null ELSE frp#3703 END AS frp#3738, ano#3704 AS arquivo_ano#3719, gettimestamp(data_pas#3693, yyyy-MM-dd HH:mm:ss, TimestampType, Some(UTC), false) AS data_hora#3753]
+Input [13]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, estado#3696, municipio#3697, bioma#3698, numero_dias_sem_chuva#3699, precipitacao#3700, risco_fogo#3701, id_area_industrial#3702, frp#3703, ano#3704]
+
+(4) Project
+Output [14]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, estado#3696, municipio#3697, bioma#3698, CASE WHEN (numero_dias_sem_chuva#3735 < 0.0) THEN null ELSE numero_dias_sem_chuva#3735 END AS numero_dias_sem_chuva#3803, CASE WHEN (precipitacao#3736 < 0.0) THEN null ELSE precipitacao#3736 END AS precipitacao#3804, CASE WHEN ((risco_fogo#3737 < 0.0) OR (risco_fogo#3737 > 1.0)) THEN null ELSE risco_fogo#3737 END AS risco_fogo#3805, id_area_industrial#3702, CASE WHEN (frp#3738 < 0.0) THEN null ELSE frp#3738 END AS frp#3806, arquivo_ano#3719, data_hora#3753]
+Input [14]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, estado#3696, municipio#3697, bioma#3698, numero_dias_sem_chuva#3735, precipitacao#3736, risco_fogo#3737, id_area_industrial#3702, frp#3738, arquivo_ano#3719, data_hora#3753]
+
+(5) Sort
+Input [14]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, estado#3696, municipio#3697, bioma#3698, numero_dias_sem_chuva#3803, precipitacao#3804, risco_fogo#3805, id_area_industrial#3702, frp#3806, arquivo_ano#3719, data_hora#3753]
+Arguments: [knownfloatingpointnormalized(normalizenanandzero(latitude#3691)) AS latitude#3691 ASC NULLS FIRST, knownfloatingpointnormalized(normalizenanandzero(longitude#3692)) AS longitude#3692 ASC NULLS FIRST, data_pas#3693 ASC NULLS FIRST, satelite#3694 ASC NULLS FIRST], false, 0
+
+(6) SortAggregate
+Input [14]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, estado#3696, municipio#3697, bioma#3698, numero_dias_sem_chuva#3803, precipitacao#3804, risco_fogo#3805, id_area_industrial#3702, frp#3806, arquivo_ano#3719, data_hora#3753]
+Keys [4]: [knownfloatingpointnormalized(normalizenanandzero(latitude#3691)) AS latitude#3691, knownfloatingpointnormalized(normalizenanandzero(longitude#3692)) AS longitude#3692, data_pas#3693, satelite#3694]
+Functions [10]: [partial_first(estado#3696, false), partial_first(municipio#3697, false), partial_first(bioma#3698, false), partial_first(numero_dias_sem_chuva#3803, false), partial_first(precipitacao#3804, false), partial_first(risco_fogo#3805, false), partial_first(id_area_industrial#3702, false), partial_first(frp#3806, false), partial_first(arquivo_ano#3719, false), partial_first(data_hora#3753, false)]
+Aggregate Attributes [20]: [first#4055, valueSet#4056, first#4057, valueSet#4058, first#4059, valueSet#4060, first#4061, valueSet#4062, first#4063, valueSet#4064, first#4065, valueSet#4066, first#4067, valueSet#4068, first#4069, valueSet#4070, first#4071, valueSet#4072, first#4073, valueSet#4074]
+Results [24]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, first#4075, valueSet#4076, first#4077, valueSet#4078, first#4079, valueSet#4080, first#4081, valueSet#4082, first#4083, valueSet#4084, first#4085, valueSet#4086, first#4087, valueSet#4088, first#4089, valueSet#4090, first#4091, valueSet#4092, first#4093, valueSet#4094]
+
+(7) Exchange
+Input [24]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, first#4075, valueSet#4076, first#4077, valueSet#4078, first#4079, valueSet#4080, first#4081, valueSet#4082, first#4083, valueSet#4084, first#4085, valueSet#4086, first#4087, valueSet#4088, first#4089, valueSet#4090, first#4091, valueSet#4092, first#4093, valueSet#4094]
+Arguments: hashpartitioning(latitude#3691, longitude#3692, data_pas#3693, satelite#3694, 32), ENSURE_REQUIREMENTS, [plan_id=4409]
+
+(8) Sort
+Input [24]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, first#4075, valueSet#4076, first#4077, valueSet#4078, first#4079, valueSet#4080, first#4081, valueSet#4082, first#4083, valueSet#4084, first#4085, valueSet#4086, first#4087, valueSet#4088, first#4089, valueSet#4090, first#4091, valueSet#4092, first#4093, valueSet#4094]
+Arguments: [latitude#3691 ASC NULLS FIRST, longitude#3692 ASC NULLS FIRST, data_pas#3693 ASC NULLS FIRST, satelite#3694 ASC NULLS FIRST], false, 0
+
+(9) SortAggregate
+Input [24]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694, first#4075, valueSet#4076, first#4077, valueSet#4078, first#4079, valueSet#4080, first#4081, valueSet#4082, first#4083, valueSet#4084, first#4085, valueSet#4086, first#4087, valueSet#4088, first#4089, valueSet#4090, first#4091, valueSet#4092, first#4093, valueSet#4094]
+Keys [4]: [latitude#3691, longitude#3692, data_pas#3693, satelite#3694]
+Functions [10]: [first(estado#3696, false), first(municipio#3697, false), first(bioma#3698, false), first(numero_dias_sem_chuva#3803, false), first(precipitacao#3804, false), first(risco_fogo#3805, false), first(id_area_industrial#3702, false), first(frp#3806, false), first(arquivo_ano#3719, false), first(data_hora#3753, false)]
+Aggregate Attributes [10]: [first(estado#3696)()#4035, first(municipio#3697)()#4037, first(bioma#3698)()#4039, first(numero_dias_sem_chuva#3803)()#4041, first(precipitacao#3804)()#4043, first(risco_fogo#3805)()#4045, first(id_area_industrial#3702)()#4047, first(frp#3806)()#4049, first(arquivo_ano#3719)()#4051, first(data_hora#3753)()#4053]
+Results [13]: [latitude#3691, longitude#3692, satelite#3694, first(estado#3696)()#4035 AS estado#4036, first(municipio#3697)()#4037 AS municipio#4038, coalesce(first(bioma#3698)()#4039, Não informado) AS bioma#3822, first(numero_dias_sem_chuva#3803)()#4041 AS numero_dias_sem_chuva#4042, first(precipitacao#3804)()#4043 AS precipitacao#4044, first(risco_fogo#3805)()#4045 AS risco_fogo#4046, first(id_area_industrial#3702)()#4047 AS id_area_industrial#4048, first(frp#3806)()#4049 AS frp#4050, first(arquivo_ano#3719)()#4051 AS arquivo_ano#4052, first(data_hora#3753)()#4053 AS data_hora#4054]
+
+(10) Scan parquet 
+Output [2]: [uf#186, uf_nome#187]
+Batched: true
+Location: InMemoryFileIndex [hdfs://namenode:8020/datalake/silver/municipios]
+ReadSchema: struct<uf:string,uf_nome:string>
+
+(11) Filter
+Input [2]: [uf#186, uf_nome#187]
+Condition : isnotnull(trim(regexp_replace(regexp_replace(translate(upper(uf_nome#187), ÁÀÂÃÄÉÈÊËÍÌÎÏÓÒÔÕÖÚÙÛÜÇÑ, AAAAAEEEEIIIIOOOOOUUUUCN), [^A-Z0-9],  , 1),  +,  , 1), None))
+
+(12) Project
+Output [2]: [trim(regexp_replace(regexp_replace(translate(upper(uf_nome#187), ÁÀÂÃÄÉÈÊËÍÌÎÏÓÒÔÕÖÚÙÛÜÇÑ, AAAAAEEEEIIIIOOOOOUUUUCN), [^A-Z0-9],  , 1),  +,  , 1), None) AS uf_norm#196, uf#186]
+Input [2]: [uf#186, uf_nome#187]
+
+(13) HashAggregate
+Input [2]: [uf_norm#196, uf#186]
+Keys [2]: [uf_norm#196, uf#186]
+Functions: []
+Aggregate Attributes: []
+Results [2]: [uf_norm#196, uf#186]
+
+(14) Exchange
+Input [2]: [uf_norm#196, uf#186]
+Arguments: hashpartitioning(uf_norm#196, uf#186, 32), ENSURE_REQUIREMENTS, [plan_id=4412]
+
+(15) HashAggregate
+Input [2]: [uf_norm#196, uf#186]
+Keys [2]: [uf_norm#196, uf#186]
+Functions: []
+Aggregate Attributes: []
+Results [2]: [uf_norm#196, uf#186]
+
+(16) Scan parquet 
+Output [1]: [uf#205]
+Batched: true
+Location: InMemoryFileIndex [hdfs://namenode:8020/datalake/silver/municipios]
+PushedFilters: [IsNotNull(uf)]
+ReadSchema: struct<uf:string>
+
+(17) Filter
+Input [1]: [uf#205]
+Condition : isnotnull(uf#205)
+
+(18) Project
+Output [2]: [uf#205 AS uf_norm#200, uf#205]
+Input [1]: [uf#205]
+
+(19) HashAggregate
+Input [2]: [uf_norm#200, uf#205]
+Keys [2]: [uf_norm#200, uf#205]
+Functions: []
+Aggregate Attributes: []
+Results [2]: [uf_norm#200, uf#205]
+
+(20) Exchange
+Input [2]: [uf_norm#200, uf#205]
+Arguments: hashpartitioning(uf_norm#200, uf#205, 32), ENSURE_REQUIREMENTS, [plan_id=4414]
+
+(21) HashAggregate
+Input [2]: [uf_norm#200, uf#205]
+Keys [2]: [uf_norm#200, uf#205]
+Functions: []
+Aggregate Attributes: []
+Results [2]: [uf_norm#200, uf#205]
+
+(22) Union
+
+(23) BroadcastExchange
+Input [2]: [uf_norm#196, uf#186]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=4418]
+
+(24) BroadcastHashJoin
+Left keys [1]: [trim(regexp_replace(regexp_replace(translate(upper(estado#4036), ÁÀÂÃÄÉÈÊËÍÌÎÏÓÒÔÕÖÚÙÛÜÇÑ, AAAAAEEEEIIIIOOOOOUUUUCN), [^A-Z0-9],  , 1),  +,  , 1), None)]
+Right keys [1]: [uf_norm#196]
+Join type: LeftOuter
+Join condition: None
+
+(25) Project
+Output [13]: [latitude#3691, longitude#3692, satelite#3694, bioma#3822, numero_dias_sem_chuva#4042, precipitacao#4044, risco_fogo#4046, id_area_industrial#4048, frp#4050, arquivo_ano#4052, data_hora#4054, uf#186, concat_ws(|, trim(regexp_replace(regexp_replace(translate(upper(municipio#4038), ÁÀÂÃÄÉÈÊËÍÌÎÏÓÒÔÕÖÚÙÛÜÇÑ, AAAAAEEEEIIIIOOOOOUUUUCN), [^A-Z0-9],  , 1),  +,  , 1), None), uf#186) AS chave#3888]
+Input [15]: [latitude#3691, longitude#3692, satelite#3694, estado#4036, municipio#4038, bioma#3822, numero_dias_sem_chuva#4042, precipitacao#4044, risco_fogo#4046, id_area_industrial#4048, frp#4050, arquivo_ano#4052, data_hora#4054, uf_norm#196, uf#186]
+
+(26) Scan parquet 
+Output [3]: [cod_municipio#3906, municipio#3907, uf#3908]
+Batched: true
+Location: InMemoryFileIndex [hdfs://namenode:8020/datalake/silver/municipios]
+ReadSchema: struct<cod_municipio:int,municipio:string,uf:string>
+
+(27) Project
+Output [2]: [concat_ws(|, trim(regexp_replace(regexp_replace(translate(upper(municipio#3907), ÁÀÂÃÄÉÈÊËÍÌÎÏÓÒÔÕÖÚÙÛÜÇÑ, AAAAAEEEEIIIIOOOOOUUUUCN), [^A-Z0-9],  , 1),  +,  , 1), None), uf#3908) AS chave#212, cod_municipio#3906]
+Input [3]: [cod_municipio#3906, municipio#3907, uf#3908]
+
+(28) Scan ExistingRDD
+Output [2]: [chave_inpe#215, chave#216]
+Arguments: [chave_inpe#215, chave#216], MapPartitionsRDD[44] at applySchemaToPythonRDD at NativeMethodAccessorImpl.java:0, ExistingRDD, UnknownPartitioning(0)
+
+(29) Filter
+Input [2]: [chave_inpe#215, chave#216]
+Condition : (isnotnull(chave#216) AND isnotnull(chave_inpe#215))
+
+(30) Scan parquet 
+Output [3]: [cod_municipio#225, municipio#226, uf#227]
+Batched: true
+Location: InMemoryFileIndex [hdfs://namenode:8020/datalake/silver/municipios]
+ReadSchema: struct<cod_municipio:int,municipio:string,uf:string>
+
+(31) Project
+Output [2]: [concat_ws(|, trim(regexp_replace(regexp_replace(translate(upper(municipio#226), ÁÀÂÃÄÉÈÊËÍÌÎÏÓÒÔÕÖÚÙÛÜÇÑ, AAAAAEEEEIIIIOOOOOUUUUCN), [^A-Z0-9],  , 1),  +,  , 1), None), uf#227) AS chave#212, cod_municipio#225]
+Input [3]: [cod_municipio#225, municipio#226, uf#227]
+
+(32) BroadcastExchange
+Input [2]: [chave#212, cod_municipio#225]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=4421]
+
+(33) BroadcastHashJoin
+Left keys [1]: [chave#216]
+Right keys [1]: [chave#212]
+Join type: Inner
+Join condition: None
+
+(34) Project
+Output [2]: [chave_inpe#215 AS chave#222, cod_municipio#225]
+Input [4]: [chave_inpe#215, chave#216, chave#212, cod_municipio#225]
+
+(35) Union
+
+(36) BroadcastExchange
+Input [2]: [chave#212, cod_municipio#3906]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=4426]
+
+(37) BroadcastHashJoin
+Left keys [1]: [chave#3888]
+Right keys [1]: [chave#212]
+Join type: LeftOuter
+Join condition: None
+
+(38) Project
+Output [16]: [data_hora#4054, year(cast(data_hora#4054 as date)) AS ano#3972, month(cast(data_hora#4054 as date)) AS mes#3994, latitude#3691, longitude#3692, satelite#3694, (satelite#3694 = AQUA_M-T) AS satelite_referencia#3931, uf#186, cod_municipio#3906, bioma#3822, numero_dias_sem_chuva#4042, precipitacao#4044, risco_fogo#4046, frp#4050, (id_area_industrial#4048 > 0) AS area_industrial#3951, arquivo_ano#4052]
+Input [15]: [latitude#3691, longitude#3692, satelite#3694, bioma#3822, numero_dias_sem_chuva#4042, precipitacao#4044, risco_fogo#4046, id_area_industrial#4048, frp#4050, arquivo_ano#4052, data_hora#4054, uf#186, chave#3888, chave#212, cod_municipio#3906]
+
+(39) AdaptiveSparkPlan
+Output [16]: [data_hora#4054, ano#3972, mes#3994, latitude#3691, longitude#3692, satelite#3694, satelite_referencia#3931, uf#186, cod_municipio#3906, bioma#3822, numero_dias_sem_chuva#4042, precipitacao#4044, risco_fogo#4046, frp#4050, area_industrial#3951, arquivo_ano#4052]
+Arguments: isFinalPlan=false
+
+

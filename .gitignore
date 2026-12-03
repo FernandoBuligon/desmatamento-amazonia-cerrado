@@ -10,3 +10,6 @@ data/**
 !data/**/.gitkeep
 reports/notebook_executado.ipynb
 .streamlit/secrets.toml
+.spark-metastore/
+derby.log
+spark-warehouse/

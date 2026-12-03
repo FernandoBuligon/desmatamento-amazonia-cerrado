@@ -1,0 +1,11 @@
+consulta,titulo,linhas,segundos
+Q01,"[P1] Área anual desmatada (PRODES) por bioma, 2016–2025",20,5.26
+Q02,[P2] UFs com maior área PRODES acumulada e proporção do território da UF,10,1.549
+Q03,"[P3] Alertas DETER por mês, bioma e grupo de classe, 2016–2025",319,2.227
+Q04,"[P4] Distribuição do tamanho dos polígonos por produto, bioma e faixa de área",24,0.938
+Q05,"[P5] Municípios com maior área de desmatamento DETER (absoluta e relativa à área do município), 2016–2025",20,0.583
+Q06,"[nova] Focos de calor por bioma e ano, só o satélite de referência (série comparável), 1998–2025",146,1.379
+Q07,"[nova] Sazonalidade: média mensal de focos (satélite de referência) por bioma, 2016–2025",24,0.275
+Q08,"[nova] Focos (satélite de referência) por 100 mil habitantes, por UF, 2024 × 2025",27,0.304
+Q09,"[nova] Fogo acompanha o desmatamento? Correlação município-ano entre focos e área DETER, por região",5,0.456
+Q10,[P1] Variação anual da área PRODES por bioma (função de janela LAG),20,0.38

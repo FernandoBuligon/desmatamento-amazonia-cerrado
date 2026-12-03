@@ -1,0 +1,22 @@
+regra,tabela,problema,decisao,justificativa,linhas_afetadas_pandas,recorte_pandas
+R01,focos,Espaços antes/depois dos números (ex.: ' 5 '),Remover espaços na leitura,Sem isso os campos numéricos viram texto,todas (formato do arquivo),"focos [2024, 2025]"
+R02,focos,"Valor -999 em dias sem chuva, precipitação, risco de fogo e FRP",Substituir por nulo,É o código do INPE para 'sem informação'; distorce médias,219696,"focos [2024, 2025]"
+R03,focos,"Risco de fogo fora de [0, 1] ou dias sem chuva, precipitação e FRP negativos",Substituir por nulo,Fora do domínio documentado pelo INPE,37,"focos [2024, 2025]"
+R04,focos,Coordenadas fora do retângulo do Brasil,Remover a linha,Ponto sem localização válida no país,0,"focos [2024, 2025]"
+R05,focos,Data/hora da passagem ausente ou inválida,Remover a linha,Sem data o foco não entra em nenhuma análise temporal,0,"focos [2024, 2025]"
+R06,focos,"Duplicata exata (latitude, longitude, data/hora, satélite)",Manter uma ocorrência,Mesmo foco registrado duas vezes pelo mesmo satélite,3693,"focos [2024, 2025]"
+R07,focos,Bioma ausente,Preencher com 'Não informado',Mantém o foco nas contagens totais,4,"focos [2024, 2025]"
+R08,focos,Município sem código IBGE (nome e UF por extenso),"Normalizar nome e UF, aplicar de-para de 12 nomes antigos e associar ao código IBGE; sem correspondência fica nulo",Permite integrar com população e área do IBGE,3,"focos [2024, 2025]"
+R09,focos,Vários satélites detectam o mesmo fogo,Marcar satelite_referencia (AQUA_M-T); manter todos,Séries comparáveis entre anos usam só o satélite de referência; o total de detecções continua disponível,11192837,"focos [2024, 2025]"
+R10,focos,Foco em área industrial (id_area_industrial > 0),Marcar area_industrial; manter,Pode ser fonte de calor que não é queimada,0,"focos [2024, 2025]"
+P01,prodes,Classe principal com grafias diferentes (desmatamento/DESMATAMENTO),Padronizar em minúsculas e manter só 'desmatamento',Unifica as duas fontes,0,completo 2016–2025
+P02,prodes,UF por extenso no Cerrado e por sigla na Amazônia,Converter para sigla,Chave comum com o IBGE,636010,completo 2016–2025
+P03,prodes,Área nula ou ≤ 0 km²,Remover a linha,Polígono sem área não é desmatamento,8461,completo 2016–2025
+P04,prodes,Polígono repetido (mesmo uuid),Manter uma ocorrência,Evita somar área duas vezes,0,completo 2016–2025
+P05,prodes,Geometria WKT ocupa ~90% do arquivo,Remover da Silver (fica na Bronze),Análises são por UF e ano,1116901,completo 2016–2025
+D01,deter,"Linha repetida (mesmo FID, data, classe, município e área); o FID sozinho não é único",Manter uma ocorrência,Evita somar área duas vezes sem descartar alertas distintos,243,completo 2016–2025
+D02,deter,Área no município nula ou ≤ 0 km²,Remover a linha,Alerta sem área,437,completo 2016–2025
+D03,deter,Cerrado sem código IBGE do município,Associar por nome normalizado + UF,Chave comum com o IBGE,115580,completo 2016–2025
+D04,deter,Sete classes de alerta,Agrupar em desmatamento e degradação,Separar perda total de vegetação de degradação,558984,completo 2016–2025
+D05,deter,Geometria WKT,Remover da Silver (fica na Bronze),Análises são por município e mês,558984,completo 2016–2025
+I01,ibge,Estimativa de população ausente em 2022 e 2023,2022 = Censo; 2023 = interpolação linear entre 2022 e 2024,Taxas por habitante em todos os anos,11141,completo 2016–2025

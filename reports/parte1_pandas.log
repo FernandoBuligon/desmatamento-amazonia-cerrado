@@ -1,0 +1,23 @@
+regra     linhas_afetadas_pandas
+  R01 todas (formato do arquivo)
+  R02                     219696
+  R03                         37
+  R04                          0
+  R05                          0
+  R06                       3693
+  R07                          4
+  R08                          3
+  R09                   11192837
+  R10                          0
+  P01                          0
+  P02                     636010
+  P03                       8461
+  P04                          0
+  P05                    1116901
+  D01                     306443
+  D02                        236
+  D03                     113015
+  D04                     252985
+  D05                     252985
+  I01                      11141
+{'focos': 11607529, 'prodes': 1116901, 'deter': 252985} 81s

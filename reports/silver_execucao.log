@@ -1,0 +1,42 @@
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: root.default
+	 start time: 1796307608004
+	 final status: UNDEFINED
+	 tracking URL: http://resourcemanager:8088/proxy/application_1796307560581_0001/
+	 user: root
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 172.25.0.5
+	 ApplicationMaster RPC port: -1
+	 queue: root.default
+	 start time: 1796307608004
+	 final status: UNDEFINED
+	 tracking URL: http://resourcemanager:8088/proxy/application_1796307560581_0001/
+	 user: root
+[silver] ibge: 6.6 s
+:- *(1) Project [id_wfs#234, uuid#235, state#237, lower(main_class#239) AS main_class#357, year#244, area_km#245, image_date#243, satellite#249, Amazônia AS bioma#328]
+:  +- FileScan csv [id_wfs#234,uuid#235,state#237,main_class#239,image_date#243,year#244,area_km#245,satellite#249] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(29 paths)[hdfs://namenode:8020/datalake/bronze/prodes_amazonia/ano=2016/prodes_..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<id_wfs:string,uuid:string,state:string,main_class:string,image_date:string,year:int,area_k...
++- *(2) Project [id_wfs#279, uuid#296, state#281, lower(main_class#283) AS main_class#367, year#287, area_km#288, image_date#295, satellite#292, Cerrado AS bioma#338]
+   +- FileScan csv [id_wfs#279,state#281,main_class#283,year#287,area_km#288,satellite#292,image_date#295,uuid#296] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(36 paths)[hdfs://namenode:8020/datalake/bronze/prodes_cerrado/... MapPartitionsRDD[55] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+:- *(1) Project [id_wfs#234, uuid#235, state#237, lower(main_class#239) AS main_class#357, year#244, area_km#245, image_date#243, satellite#249, Amazônia AS bioma#328]
+:  +- FileScan csv [id_wfs#234,uuid#235,state#237,main_class#239,image_date#243,year#244,area_km#245,satellite#249] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(29 paths)[hdfs://namenode:8020/datalake/bronze/prodes_amazonia/ano=2016/prodes_..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<id_wfs:string,uuid:string,state:string,main_class:string,image_date:string,year:int,area_k...
++- *(2) Project [id_wfs#279, uuid#296, state#281, lower(main_class#283) AS main_class#367, year#287, area_km#288, image_date#295, satellite#292, Cerrado AS bioma#338]
+   +- FileScan csv [id_wfs#279,state#281,main_class#283,year#287,area_km#288,satellite#292,image_date#295,uuid#296] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(36 paths)[hdfs://namenode:8020/datalake/bronze/prodes_cerrado/... MapPartitionsRDD[55] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14))
+[silver] prodes: 10.0 s
+:- *(1) Project [id_wfs#2161, classname#2163, view_date#2166, areamunkm#2171, municipality#2172, uf#2174, cast(mun_geocod#2173 as int) AS mun_geocod#2193, Amazônia AS bioma#2245]
+:  +- FileScan csv [id_wfs#2161,classname#2163,view_date#2166,areamunkm#2171,municipality#2172,mun_geocod#2173,uf#2174] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(28 paths)[hdfs://namenode:8020/datalake/bronze/deter_amazonia/ano=2016/deter_am..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<id_wfs:string,classname:string,view_date:string,areamunkm:double,municipality:string,mun_g...
++- *(2) Project [id_wfs#2202, classname#2204, view_date#2207, areamunkm#2214, municipality#2215, uf#2216, null AS mun_geocod#2236, Cerrado AS bioma#2254]
+   +- FileScan csv [id_wfs#2202,classname#2204,view_date#2207,areamunkm#2214,municipality#2215,uf#2216] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(8 paths)[hdfs://namenode:8020/datalake/bronze/deter_cerrado/ano=2018/det... MapPartitionsRDD[201] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+:- *(1) Project [id_wfs#2161, classname#2163, view_date#2166, areamunkm#2171, municipality#2172, uf#2174, cast(mun_geocod#2173 as int) AS mun_geocod#2193, Amazônia AS bioma#2245]
+:  +- FileScan csv [id_wfs#2161,classname#2163,view_date#2166,areamunkm#2171,municipality#2172,mun_geocod#2173,uf#2174] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(28 paths)[hdfs://namenode:8020/datalake/bronze/deter_amazonia/ano=2016/deter_am..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<id_wfs:string,classname:string,view_date:string,areamunkm:double,municipality:string,mun_g...
++- *(2) Project [id_wfs#2202, classname#2204, view_date#2207, areamunkm#2214, municipality#2215, uf#2216, null AS mun_geocod#2236, Cerrado AS bioma#2254]
+   +- FileScan csv [id_wfs#2202,classname#2204,view_date#2207,areamunkm#2214,municipality#2215,uf#2216] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(8 paths)[hdfs://namenode:8020/datalake/bronze/deter_cerrado/ano=2018/det... MapPartitionsRDD[201] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14))
+[silver] deter: 5.8 s
+[silver] focos: 104.7 s
+[silver] focos_regras: 30.0 s
+[silver] validacao: 4.0 s
+{'deter': 558984, 'focos': 58850866, 'prodes': 1116901}
+app: application_1796307560581_0001

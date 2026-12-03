@@ -1,0 +1,11 @@
+coluna,tipo,ausentes,ausentes_pct,distintos,memoria_mb
+id_alerta,object,0,0.0,253127,37.3
+data,datetime64[ns],0,0.0,3088,4.3
+ano,int32,0,0.0,10,2.1
+mes,int32,0,0.0,12,2.1
+bioma,object,0,0.0,2,41.3
+uf,object,0,0.0,17,27.2
+cod_municipio,Int64,2,0.0,1555,4.8
+classe,object,0,0.0,8,34.4
+grupo,object,0,0.0,3,32.2
+area_km,float64,0,0.0,39191,4.3

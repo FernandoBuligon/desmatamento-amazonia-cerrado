@@ -1,0 +1,14 @@
+coluna,tipo,ausentes,ausentes_pct,distintos,memoria_mb
+latitude,float64,0,0.0,2446096,88.6
+longitude,float64,0,0.0,2862080,88.6
+data_pas,object,0,0.0,579480,753.0
+satelite,object,0,0.0,13,622.0
+pais,object,0,0.0,1,609.0
+estado,object,0,0.0,27,753.7
+municipio,object,0,0.0,5281,829.6
+bioma,object,4,0.0,6,723.5
+numero_dias_sem_chuva,float64,69704,0.6,122,88.6
+precipitacao,float64,69704,0.6,6977,88.6
+risco_fogo,float64,69704,0.6,102,88.6
+id_area_industrial,int64,0,0.0,1,88.6
+frp,float64,381873,3.29,12508,88.6

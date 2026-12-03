@@ -1,0 +1,25 @@
+produto,bioma,sk_faixa,faixa,poligonos,area_km2
+DETER,Amazônia,1,"< 0,1 km²",122582,9159.6
+DETER,Amazônia,2,"0,1–0,5 km²",234087,50420.7
+DETER,Amazônia,3,"0,5–1 km²",40485,28297.6
+DETER,Amazônia,4,1–5 km²,39057,80578.9
+DETER,Amazônia,5,5–25 km²,6644,61249.3
+DETER,Amazônia,6,≥ 25 km²,549,25527.1
+DETER,Cerrado,1,"< 0,1 km²",34072,2101.5
+DETER,Cerrado,2,"0,1–0,5 km²",59985,13905.2
+DETER,Cerrado,3,"0,5–1 km²",12681,8801.7
+DETER,Cerrado,4,1–5 km²,8320,15299.0
+DETER,Cerrado,5,5–25 km²,508,4209.4
+DETER,Cerrado,6,≥ 25 km²,14,551.9
+PRODES,Amazônia,1,"< 0,1 km²",290156,14710.9
+PRODES,Amazônia,2,"0,1–0,5 km²",164934,31592.7
+PRODES,Amazônia,3,"0,5–1 km²",14884,10228.2
+PRODES,Amazônia,4,1–5 km²,9783,18701.3
+PRODES,Amazônia,5,5–25 km²,1054,8978.9
+PRODES,Amazônia,6,≥ 25 km²,35,1249.7
+PRODES,Cerrado,1,"< 0,1 km²",521542,16784.8
+PRODES,Cerrado,2,"0,1–0,5 km²",90600,18506.3
+PRODES,Cerrado,3,"0,5–1 km²",12127,8435.4
+PRODES,Cerrado,4,1–5 km²,10190,20268.0
+PRODES,Cerrado,5,5–25 km²,1503,13646.6
+PRODES,Cerrado,6,≥ 25 km²,93,4010.0

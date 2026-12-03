@@ -67,24 +67,24 @@ Legenda: `[ ]` a fazer · `[x]` feito (com evidência) · `[~]` adiado (ver Pend
 Recorte de referência para pandas: **focos de calor de 2016–2025 nos biomas Amazônia e Cerrado** (deve dar
 alguns milhões de linhas), mais PRODES e DETER inteiros.
 
-- [ ] 2.1 Dicionário de dados das variáveis usadas, com fontes e licenças (`reports/dicionario_dados.csv`).
-- [ ] 2.2 EDA objetiva em pandas: tipos, ausentes, duplicados, valores fora do domínio e outliers, gerando uma lista de problemas.
-- [ ] 2.3 Log de limpeza em `reports/log_limpeza.csv` (problema · decisão · justificativa · linhas afetadas).
-- [ ] 2.4 Base tratada em pandas com as contagens de referência (`reports/contagens_referencia.csv`).
-- [ ] 2.5 `spark/jobs/silver.py`: `StructType` explícito, todas as regras do log, broadcast join com os municípios do IBGE, uma etapa em Spark SQL, uma na DataFrame API e uma função de janela. Grava `/datalake/silver/` em Parquet particionado por `ano`.
-- [ ] 2.6 Validação: linhas por partição, nulos por coluna e totais iguais aos de 2.4 no mesmo recorte (`reports/validacao_silver.csv`).
-- [ ] 2.7 `explain()` de um job e captura da Spark UI com os estágios (`reports/figuras/`).
-- [ ] 2.8 `notebooks/02_silver.ipynb` (EDA, log, validação e interpretação).
+- [x] 2.1 Dicionário de dados (`reports/dicionario_dados.csv`) e fontes/licenças (`reports/fontes_licencas.md`).
+- [x] 2.2 EDA em pandas (`reports/eda/`) e lista priorizada de problemas (`notebooks/02_silver.ipynb`, seção 1).
+- [x] 2.3 Log de limpeza com 21 regras (`reports/log_limpeza.csv`; definição única em `src/regras.py`).
+- [x] 2.4 Base tratada em pandas, 13,3 mi de linhas (`src/parte1_pandas.py`, `data/silver/pandas/`, `reports/contagens_referencia.csv`).
+- [x] 2.5 `spark/jobs/silver.py` (StructType, 21 regras, broadcast, Spark SQL, janela); Silver com 58,85 mi de focos, 1,12 mi PRODES, 559 mil DETER, 1,2 GB (`reports/silver_execucao.log`, `silver_tempos.csv`). Focos descompactados para `bronze_csv` (`spark/jobs/descompactar_focos.sh`).
+- [x] 2.6 Validação: diferença zero em linhas, áreas, sem município e focos de referência, e contagens por regra iguais (`reports/validacao_silver_referencia.csv`, `validacao_silver.csv`, `silver_nulos.csv`, `regras_spark.csv`).
+- [x] 2.7 `explain()` (`reports/silver_explain.txt`) e métricas dos 137 estágios pela API do History Server (`reports/silver_estagios_spark.csv`). Captura de tela da UI: opcional.
+- [x] 2.8 `notebooks/02_silver.ipynb`, executado.
 
 ### Etapa 3 — DW na Gold (até 16:00)
 
-- [ ] 3.1 Grão da fato: **município × mês**. Medidas: nº de focos (aditiva), área desmatada PRODES em km² (aditiva), área de alertas DETER em km² (aditiva), FRP médio dos focos (não aditiva) e focos por 100 mil habitantes (não aditiva, calculada).
-- [ ] 3.2 Dimensões com chaves substitutas: `dim_tempo`, `dim_municipio` (geográfica: UF, região, população, área), `dim_bioma` e `dim_satelite`.
-- [ ] 3.3 `spark/jobs/gold.py`: grava `/datalake/gold/` e registra as tabelas no catálogo do Spark.
-- [ ] 3.4 3 tabelas agregadas: UF × ano, bioma × mês e ranking de municípios por ano.
-- [ ] 3.5 10 consultas em `warehouse/consultas.sql`, cobrindo as 5 perguntas da Parte 1, com os resultados salvos em `reports/consultas_gold/`.
-- [ ] 3.6 Diagrama do esquema estrela (`warehouse/modelo_dimensional.md` em Mermaid) e dicionário da Gold.
-- [ ] 3.7 `notebooks/03_gold.ipynb`.
+- [x] 3.1 Constelação de fatos: focos (mês × município × bioma × satélite), DETER (mês × município × bioma × classe × faixa) e PRODES (ano × UF × bioma × faixa), porque o PRODES não tem município (`warehouse/modelo_dimensional.md`).
+- [x] 3.2 7 dimensões com chaves substitutas: tempo, município (com membro -1), UF, bioma, satélite, classe DETER, faixa de área.
+- [x] 3.3 `spark/jobs/gold.py`: 40 MB em `/datalake/gold/`, tabelas externas no metastore Hive (banco `dw`); totais iguais à Silver (`reports/gold_conferencia.csv`, `gold_tabelas.csv`).
+- [x] 3.4 `agg_uf_ano`, `agg_bioma_mes`, `agg_municipio_ano` (ranking com janela).
+- [x] 3.5 10 consultas (`warehouse/consultas.sql`, `spark/jobs/consultas_gold.py`), resultados e tempos em `reports/consultas_gold/`.
+- [x] 3.6 Diagrama Mermaid e dicionário da Gold (`warehouse/modelo_dimensional.md`).
+- [x] 3.7 `notebooks/03_gold.ipynb`, executado.
 
 ### Etapa 4 — Supabase e MongoDB Atlas (até 18:00; depende de 1.10)
 
@@ -151,4 +151,5 @@ Não executados nesta versão, declarados no relatório: speedup por nº de exec
 | 02/12/2026 | — | Plano criado a partir do enunciado e do estado do repositório. |
 | 02/12/2026 | 1 | Cluster no ar, teste de fumaça no YARN, ingestão da Bronze (60,6 mi de linhas, 4,1 GB) e fsck saudável. |
 | 03/12/2026 | 1 | Supabase e MongoDB Atlas conectados; latências registradas. |
+| 03/12/2026 | 2–3 | Silver e Gold prontas às 11:40 (antes do horário). Achados: FID do DETER não é chave; disco do host a 93% deixava os nós YARN unhealthy (limite do health checker ajustado para 98%, com mínimo de 5 GB livres). |
 | 03/12/2026 | — | Moodle consultado (somente leitura): prazo em 04/12 às 08:20, sem fóruns e sem enunciado alternativo. Plano reduzido; D2, D4, D5, D6 e D8 decididas; D7 provisória. |

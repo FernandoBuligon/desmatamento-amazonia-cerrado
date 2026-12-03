@@ -1,0 +1,16 @@
+coluna,tipo,ausentes,ausentes_pct,distintos,memoria_mb
+data_hora,datetime64[ns],0,0.0,579480,88.6
+ano,int32,0,0.0,2,44.3
+mes,int32,0,0.0,12,44.3
+latitude,float64,0,0.0,2446096,88.6
+longitude,float64,0,0.0,2862080,88.6
+satelite,object,0,0.0,13,621.8
+satelite_referencia,bool,0,0.0,2,11.1
+uf,object,0,0.0,27,564.6
+cod_municipio,Int64,3,0.0,5552,99.6
+bioma,object,0,0.0,7,784.8
+numero_dias_sem_chuva,float64,172512,1.49,121,88.6
+precipitacao,float64,69611,0.6,6977,88.6
+risco_fogo,float64,186272,1.6,101,88.6
+frp,float64,381910,3.29,12492,88.6
+area_industrial,bool,0,0.0,1,11.1

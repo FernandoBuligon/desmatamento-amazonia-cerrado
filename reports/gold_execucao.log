@@ -1,0 +1,36 @@
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: root.default
+	 start time: 1796307855200
+	 final status: UNDEFINED
+	 tracking URL: http://resourcemanager:8088/proxy/application_1796307560581_0003/
+	 user: root
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 172.25.0.6
+	 ApplicationMaster RPC port: -1
+	 queue: root.default
+	 start time: 1796307855200
+	 final status: UNDEFINED
+	 tracking URL: http://resourcemanager:8088/proxy/application_1796307560581_0003/
+	 user: root
+[gold] dim_tempo: 336 linhas
+[gold] dim_municipio: 5572 linhas
+[gold] dim_uf: 27 linhas
+[gold] dim_bioma: 7 linhas
+[gold] dim_satelite: 34 linhas
+[gold] dim_classe_deter: 8 linhas
+[gold] dim_faixa_area: 6 linhas
+[gold] fato_focos: 2868751 linhas
+[gold] fato_deter: 131720 linhas
+[gold] fato_prodes: 989 linhas
+[gold] agg_uf_ano: 756 linhas
+[gold] agg_bioma_mes: 2066 linhas
+[gold] agg_municipio_ano: 106358 linhas
+     tabela        gold      silver
+      focos 58850866.00 58850866.00
+ deter_area   300102.00   300102.00
+prodes_area   167112.65   167112.65
+[gold] total 64 s; app application_1796307560581_0003

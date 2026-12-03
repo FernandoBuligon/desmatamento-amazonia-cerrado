@@ -1,0 +1,8 @@
+coluna,tipo,ausentes,ausentes_pct,distintos,memoria_mb
+uuid,object,0,0.0,1116901,90.5
+ano,int64,0,0.0,10,8.5
+bioma,object,0,0.0,2,72.0
+uf,object,0,0.0,17,54.3
+area_km,float64,0,0.0,25446,8.5
+data_imagem,datetime64[ns],0,0.0,816,8.5
+satelite,object,7,0.0,6,60.7

@@ -1,0 +1,14 @@
+tabela,linhas
+dim_tempo,336
+dim_municipio,5572
+dim_uf,27
+dim_bioma,7
+dim_satelite,34
+dim_classe_deter,8
+dim_faixa_area,6
+fato_focos,2868751
+fato_deter,131720
+fato_prodes,989
+agg_uf_ano,756
+agg_bioma_mes,2066
+agg_municipio_ano,106358

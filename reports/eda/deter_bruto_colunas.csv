@@ -1,0 +1,9 @@
+coluna,tipo,ausentes,ausentes_pct,distintos,memoria_mb
+FID,object,0,0.0,253221,37.4
+classname,object,0,0.0,8,34.5
+view_date,object,0,0.0,3088,31.5
+areamunkm,float64,0,0.0,39192,4.3
+municipality,object,0,0.0,1725,33.9
+mun_geocod,float64,115727,20.68,591,4.3
+uf,object,0,0.0,17,27.2
+bioma,object,0,0.0,2,41.3

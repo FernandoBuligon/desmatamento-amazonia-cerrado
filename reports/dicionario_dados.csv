@@ -1,0 +1,34 @@
+tabela,coluna,tipo,descricao,dominio,fonte
+focos,data_hora,timestamp,Data e hora da passagem do satélite (UTC),1998-01-01 a 2025-12-31,INPE BDQueimadas
+focos,ano / mes,int,Ano e mês de data_hora (partição: ano),1998–2025 / 1–12,derivada
+focos,latitude / longitude,double,Coordenadas do centro do pixel do foco (graus decimais; SIRGAS/WGS84),lat -34 a 5.5; lon -74.5 a -28.5,INPE BDQueimadas
+focos,satelite,string,Satélite/sensor que detectou o foco,34 valores (ex.: AQUA_M-T; NOAA-20; GOES-16),INPE BDQueimadas
+focos,satelite_referencia,boolean,Detecção feita pelo satélite de referência (AQUA_M-T),true/false,derivada (R09)
+focos,uf,string,Sigla da UF,27 UFs,derivada de estado (R08)
+focos,cod_municipio,int,Código IBGE do município (nulo se sem correspondência),7 dígitos,derivada de municipio+estado (R08)
+focos,bioma,string,Bioma do foco,Amazônia; Cerrado; Caatinga; Mata Atlântica; Pampa; Pantanal; Não informado,INPE BDQueimadas
+focos,numero_dias_sem_chuva,double,Dias consecutivos sem chuva até a data do foco,0–120 (nulo = sem informação),INPE BDQueimadas
+focos,precipitacao,double,Precipitação acumulada no dia (mm),≥ 0,INPE BDQueimadas
+focos,risco_fogo,double,Risco de fogo calculado pelo INPE,0–1,INPE BDQueimadas
+focos,frp,double,Potência radiativa do fogo (MW),≥ 0 (disponível só para alguns satélites),INPE BDQueimadas
+focos,area_industrial,boolean,Foco em área industrial cadastrada pelo INPE,true/false,derivada de id_area_industrial (R10)
+focos,arquivo_ano,int,Ano do arquivo anual de origem (linhagem),1998–2025,Bronze
+prodes,uuid,string,Identificador do polígono de desmatamento,único,INPE PRODES (TerraBrasilis)
+prodes,ano,int,Ano PRODES (agosto do ano anterior a julho),2016–2025,INPE PRODES
+prodes,bioma,string,Produto PRODES de origem,Amazônia; Cerrado,derivada
+prodes,uf,string,Sigla da UF,UFs dos biomas,INPE PRODES (P02)
+prodes,area_km,double,Área do polígono (km²),> 0,INPE PRODES
+prodes,data_imagem,date,Data da imagem de satélite usada,,INPE PRODES
+prodes,satelite,string,Satélite da imagem,LANDSAT; LANDSAT8; SENTINEL...,INPE PRODES
+deter,id_alerta,string,FID do alerta no WFS (não é único sozinho),,INPE DETER (TerraBrasilis)
+deter,data,date,Data da imagem que gerou o alerta,2016–2025,INPE DETER
+deter,ano / mes,int,Ano e mês de data (partição: ano),,derivada
+deter,bioma,string,Produto DETER de origem,Amazônia; Cerrado,derivada
+deter,uf,string,Sigla da UF,,INPE DETER
+deter,cod_municipio,int,Código IBGE do município,7 dígitos,INPE DETER (Amazônia) / derivada (Cerrado; D03)
+deter,classe,string,Classe do alerta,7 classes,INPE DETER
+deter,grupo,string,Agrupamento da classe,desmatamento; degradacao,derivada (D04)
+deter,area_km,double,Área do alerta dentro do município (km²),> 0,INPE DETER
+municipios,cod_municipio / municipio / uf / uf_nome / regiao,int / string,Divisão territorial vigente,5.571 municípios,IBGE API de localidades
+municipios,area_km2,double,Área territorial (km²),,IBGE Censo 2022 (SIDRA 4714)
+populacao,cod_municipio / ano / populacao,int / int / long,População residente estimada (2022: Censo; 2023: interpolada),2016–2025,IBGE SIDRA 6579 e 4714
