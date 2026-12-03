@@ -13,3 +13,4 @@ reports/notebook_executado.ipynb
 .spark-metastore/
 derby.log
 spark-warehouse/
+entrega/
