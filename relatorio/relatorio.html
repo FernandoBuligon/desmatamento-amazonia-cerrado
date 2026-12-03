@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Desmatamento e fogo na Amazônia e no Cerrado — Relatório integrado (Partes 1 e 2)</title>
+<style>
+@page { size: A4; margin: 2.2cm 2cm 2cm 2cm;
+  @top-center { content: "Ministério da Educação · Universidade Tecnológica Federal do Paraná · Câmpus Santa Helena"; font: 8pt "DejaVu Sans", sans-serif; color: #666; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt "DejaVu Sans", sans-serif; color: #666; } }
+@page:first { @top-center { content: none; } }
+body { font: 10pt/1.42 "DejaVu Serif", Georgia, serif; color: #191919; text-align: justify; hyphens: auto; }
+h1, h2, h3, .capa, th, figcaption, .nota { font-family: "DejaVu Sans", Helvetica, sans-serif; }
+h1 { font-size: 17pt; margin: 0 0 4pt; line-height: 1.2; text-align: left; }
+h2 { font-size: 12.5pt; margin: 16pt 0 5pt; border-bottom: 1px solid #e6e6e6; padding-bottom: 2pt; break-after: avoid; }
+h3 { font-size: 10.5pt; margin: 10pt 0 3pt; break-after: avoid; }
+p { margin: 0 0 6pt; }
+ul, ol { margin: 0 0 6pt 0; padding-left: 16pt; } li { margin-bottom: 2pt; }
+.capa { text-align: center; color: #191919; margin-bottom: 14pt; }
+.capa .inst { font-size: 9pt; line-height: 1.35; color: #444; }
+.capa .meta { font-size: 9.5pt; margin-top: 10pt; text-align: left; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 8pt; font: 8.3pt/1.3 "DejaVu Sans", sans-serif; break-inside: avoid; }
+th { background: #f3f3f3; text-align: left; font-weight: bold; }
+th, td { border: 1px solid #d9d9d9; padding: 2.5pt 4pt; vertical-align: top; text-align: left; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+figure { margin: 6pt 0 10pt; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; }
+figure.meia img { max-width: 78%; }
+figcaption { font-size: 8pt; color: #666; margin-top: 2pt; text-align: center; }
+.lado { display: flex; gap: 8pt; } .lado figure { flex: 1; }
+.pilha figure img { max-width: 76%; }
+code { font: 8.4pt "DejaVu Sans Mono", monospace; background: #f5f5f5; padding: 0 2pt; }
+.nota { font-size: 8.5pt; color: #444; background: #f7f9fc; border-left: 3px solid #257de0; padding: 4pt 7pt; margin: 6pt 0 8pt; }
+.quebra { break-before: page; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+<div class="inst">Ministério da Educação<br>Universidade Tecnológica Federal do Paraná — Câmpus Santa Helena<br>Bacharelado em Ciência da Computação · Big Data</div>
+<h1 style="text-align:center; margin-top:10pt">Desmatamento e fogo na Amazônia e no Cerrado</h1>
+<div>Relatório integrado — Partes 1 e 2 do projeto</div>
+<div class="meta"><b>Discente:</b> Fernando Buligon Antunes &nbsp;·&nbsp; <b>Data:</b> 04/12/2026<br>
+<b>Repositório:</b> código, notebooks <code>01</code>–<code>06</code>, esquemas, pipelines e <code>benchmarks/resultados.csv</code> no arquivo entregue &nbsp;·&nbsp; <b>Painel:</b> link Ngrok informado na entrega</div>
+</div>
+
+<h2>1. Resumo</h2>
+<p><b>Problema.</b> Medir onde e quando a vegetação nativa da Amazônia e do Cerrado é perdida e se o fogo acompanha essa perda.
+<b>Base.</b> Dados públicos do INPE — desmatamento anual (PRODES), alertas mensais (DETER) e focos de calor de todos os satélites
+(BDQueimadas, 1998–2025) — integrados a território e população do IBGE: <b>60,6 milhões de registros</b> (4,1 GB) na camada Bronze.
+<b>Arquitetura.</b> Cluster Hadoop/Spark em Docker Compose (HDFS com 2 DataNodes, YARN com 2 NodeManagers, Spark 3.5 sobre YARN), arquitetura
+medalhão Bronze → Silver → Gold, data warehouse em esquema de constelação de fatos na Gold, um recorte de 2016–2025 servido no Supabase
+(PostgreSQL) e no MongoDB Atlas, e painel Streamlit publicado com Ngrok.</p>
+<p><b>Três conclusões principais.</b></p>
+<ol>
+<li><b>O desmatamento da Amazônia caiu 59% desde o pico de 2022</b> (12.471 → 5.110 km² no PRODES); no Cerrado a queda começou um ano depois e
+foi menor (pico de 11.000 km² em 2023, 7.234 km² em 2025). O desmatamento é sazonal: 62% da área de alertas DETER cai entre maio e setembro.</li>
+<li><b>O fogo acompanha o desmatamento onde a fronteira agrícola avança.</b> A correlação município-ano entre focos de calor e área de alertas
+de desmatamento é 0,77 no Norte e cai para 0,01 no Sul. 2024 foi o ano com mais focos na Amazônia desde 2007.</li>
+<li><b>Para esta base, Spark no HDFS para processar e PostgreSQL (Supabase) para servir.</b> O Parquet particionado lê 28× mais rápido que o CSV,
+o Spark é 4,8× mais rápido com 6 executores do que com 1, e o Supabase respondeu as 10 consultas com tempo de servidor 2,5× menor e carregou
+os dados %%E10_RAZAO%%× mais rápido que o MongoDB Atlas, cuja cota de 512 MB foi estourada na primeira carga.</li>
+</ol>
+
+<h2>2. Contexto e perguntas de pesquisa</h2>
+<p>O INPE monitora a vegetação nativa com produtos diferentes, que não devem ser somados: o <b>PRODES</b> mapeia anualmente (ano de agosto a julho)
+o desmatamento por corte raso consolidado; o <b>DETER</b> emite alertas quase diários de desmatamento e degradação para apoiar a fiscalização; e o
+<b>BDQueimadas</b> registra cada foco de calor detectado por satélite. O IBGE fornece códigos, áreas e populações dos municípios, usados como
+denominadores. A Parte 1 definiu cinco perguntas (P1–P5); a Parte 2 acrescentou perguntas que só a base ampliada (28 anos de focos, todas as UFs e
+o cruzamento entre fontes) permite responder.</p>
+<table>
+<tr><th>#</th><th>Pergunta</th><th>Consulta</th></tr>
+<tr><td>P1</td><td>Como evoluiu a área anual mapeada pelo PRODES em cada bioma?</td><td>Q01, Q10</td></tr>
+<tr><td>P2</td><td>Quais UFs concentram a área desmatada e a maior proporção do território afetada?</td><td>Q02</td></tr>
+<tr><td>P3</td><td>Como variam mensalmente os alertas DETER?</td><td>Q03</td></tr>
+<tr><td>P4</td><td>Como se distribuem os tamanhos dos polígonos em cada produto e bioma?</td><td>Q04</td></tr>
+<tr><td>P5</td><td>Quais municípios concentram área absoluta e relativa?</td><td>Q05</td></tr>
+<tr><td>Nova</td><td>Os focos de calor cresceram ao longo de 28 anos? (série comparável, só o satélite de referência)</td><td>Q06</td></tr>
+<tr><td>Nova</td><td>Qual a sazonalidade do fogo? Quais UFs têm mais focos por habitante (2024 × 2025)?</td><td>Q07, Q08</td></tr>
+<tr><td>Nova</td><td>O fogo acompanha o desmatamento? (correlação município-ano entre focos e área DETER, por região)</td><td>Q09</td></tr>
+</table>
+<p class="nota"><b>Delimitação do tema.</b> Os focos de calor entram como <b>fonte complementar</b> ao tema do desmatamento: são a tabela que dá
+volume à base (58,9 mi de linhas) e permitem cruzar fogo com área desmatada. O tema "queimadas e focos de incêndio" em si pertence a outro
+trabalho da turma; aqui o fogo é analisado só na relação com a perda de vegetação.</p>
+
+<h2>3. Parte 1 resumida (revisada)</h2>
+<p><b>Fonte e volume.</b> Na Parte 1, as camadas PRODES e DETER foram levantadas no serviço WFS do TerraBrasilis (contagens e esquemas). Na revisão,
+os dados foram de fato baixados: PRODES e DETER de 2016–2025 (1,68 mi de polígonos, com geometria WKT), focos de calor anuais de 1998–2025
+(58,9 mi de linhas) e quatro tabelas do IBGE (municípios, Censo 2022, estimativas de população). A EDA e a limpeza de referência foram feitas em
+pandas (<code>src/parte1_pandas.py</code>) com os focos de 2024–2025 (13,3 mi de linhas) e o PRODES e DETER completos; as mesmas regras foram
+depois aplicadas em PySpark à base inteira.</p>
+<h3>Principais problemas de qualidade e decisões de limpeza</h3>
+<p>As 21 regras ficam em um único módulo (<code>src/regras.py</code>), usado pelo pandas e pelo Spark, e o log completo está em
+<code>reports/log_limpeza.csv</code>. As mais relevantes:</p>
+<table>
+<tr><th>Regra</th><th>Problema</th><th>Decisão</th><th class="n">Linhas (recorte pandas)</th></tr>
+<tr><td>R02</td><td>Código −999 em dias sem chuva, precipitação, risco de fogo e FRP</td><td>Substituir por nulo (é "sem informação" e distorce médias)</td><td class="n">219.696</td></tr>
+<tr><td>R06</td><td>Foco duplicado (mesmas coordenadas, data/hora e satélite)</td><td>Manter uma ocorrência</td><td class="n">3.693</td></tr>
+<tr><td>R08</td><td>Focos sem código IBGE (nome e UF por extenso; 12 municípios renomeados)</td><td>Normalizar nomes e aplicar de-para</td><td class="n">3</td></tr>
+<tr><td>R09</td><td>Vários satélites detectam o mesmo fogo; o conjunto de satélites muda ao longo dos anos</td><td>Manter todos e marcar o satélite de referência (AQUA_M-T) para séries comparáveis</td><td class="n">11.192.837 não referência</td></tr>
+<tr><td>P02</td><td>UF por extenso no PRODES Cerrado e por sigla na Amazônia</td><td>Converter para sigla</td><td class="n">636.010</td></tr>
+<tr><td>P03</td><td>Polígono PRODES com área nula ou ≤ 0</td><td>Remover</td><td class="n">8.461</td></tr>
+<tr><td>D01</td><td>O <code>FID</code> do DETER não é chave (deduplicar por ele apagaria 55% dos alertas)</td><td>Deduplicar pela chave composta FID + data + classe + município + área</td><td class="n">243</td></tr>
+<tr><td>D03</td><td>DETER Cerrado sem código IBGE</td><td>Associar por nome normalizado + UF</td><td class="n">115.580</td></tr>
+<tr><td>D04</td><td>Sete classes de alerta</td><td>Agrupar em desmatamento e degradação</td><td class="n">558.984</td></tr>
+<tr><td>I01</td><td>Sem estimativa de população em 2022 e 2023</td><td>2022 = Censo; 2023 = interpolação linear</td><td class="n">11.141</td></tr>
+</table>
+<p><b>Achados da EDA.</b> (i) O PRODES capta muitos polígonos pequenos (abaixo de 0,1 km²), enquanto no DETER a área vem de polígonos maiores,
+porque o alerta tem área mínima de detecção; por isso os produtos não se somam. (ii) Pará, Mato Grosso e Maranhão concentram a área
+desmatada, mas Maranhão e Tocantins perderam a maior fração do território (6,6% e 6,4% em dez anos). (iii) A contagem bruta de focos
+mistura satélites que entraram e saíram de operação; só a série do satélite de referência é comparável entre anos. As visualizações da
+Parte 1 revisada estão na seção 7 (figuras A1–A5), refeitas a partir da Gold.</p>
+
+<h2>4. Arquitetura da Parte 2</h2>
+<h3>Ambiente e configuração do cluster</h3>
+<p>Uma máquina (Intel Core i5-14600K, 20 threads, 31 GiB de RAM, SSD NVMe, Linux Mint 22.1) executa o cluster em Docker Compose
+(<code>docker-compose.yml</code>, <code>hdfs/README.md</code>): NameNode, ResourceManager, dois <i>workers</i> (cada um com DataNode e
+NodeManager, oferecendo 8 GiB e 6 vcores ao YARN), Spark History Server e um contêiner cliente (driver e JupyterLab). Versões: Hadoop 3.4.2,
+Spark 3.5.10 (Scala 2.12), Java 11, Python 3.10. HDFS com replicação 2 e blocos de 128 MiB. Os jobs rodam no YARN em modo client, por padrão
+com 4 executores × 2 núcleos × 3 GiB e 32 partições de shuffle. Um teste de fumaça (10 mi de linhas) confirmou executores nos dois nós.</p>
+<p>Um problema real de operação: com o disco do host a 93%, o <i>health checker</i> do YARN marcou os dois NodeManagers como
+<i>unhealthy</i> (limite padrão de 90%) e nenhum job era aceito. O limite foi elevado para 98%, com mínimo de 5 GB livres
+(<code>hdfs/conf/yarn-site.xml</code>).</p>
+<h3>Camadas</h3>
+<table>
+<tr><th>Camada</th><th>Conteúdo</th><th>Formato e organização</th><th class="n">Tamanho</th></tr>
+<tr><td>Bronze <code>/datalake/bronze</code></td><td>Arquivos originais, sem alteração, com manifesto de ingestão por partição (origem, data, bytes, registros); 139 arquivos, 60.608.604 registros. fsck: 217 blocos, 0 corrompidos ou sub-replicados</td><td>ZIP/CSV/JSON/GeoJSON em <code>&lt;tema&gt;/ano=AAAA/</code></td><td class="n">4,1 GB</td></tr>
+<tr><td>Silver <code>/datalake/silver</code></td><td>Dados limpos com as 21 regras, tipados com <code>StructType</code>, integrados ao IBGE (join broadcast), sem geometria: 58.850.866 focos, 1.116.901 polígonos PRODES, 558.984 alertas DETER</td><td>Parquet (snappy) particionado por <code>ano</code> (decisão D5)</td><td class="n">1,2 GB</td></tr>
+<tr><td>Gold <code>/datalake/gold</code></td><td>DW: 7 dimensões, 3 fatos, 3 agregados, registrados como tabelas externas no metastore Hive (banco <code>dw</code>)</td><td>Parquet</td><td class="n">40 MB</td></tr>
+<tr><td>Serviço</td><td>Recorte 2016–2025 (seção 6) no Supabase e no MongoDB Atlas; painel Streamlit</td><td>PostgreSQL 17 / documentos</td><td class="n">150 / 195 MB</td></tr>
+</table>
+<p><b>Paridade pandas × Spark.</b> O job da Silver (<code>spark/jobs/silver.py</code>, ~2,7 min) foi validado contra a referência em pandas no mesmo
+recorte: diferença zero em linhas, áreas, contagem por regra, focos sem município e focos de referência
+(<code>reports/validacao_silver_referencia.csv</code>). A Gold soma exatamente os mesmos totais da Silver (58.850.866 focos; 300.102 km² de
+alertas DETER; 167.112,65 km² de PRODES).</p>
+
+<h2>5. Modelo dimensional</h2>
+<p><b>Decisão D4: DW na Gold.</b> Os fatos e dimensões são materializados em Parquet na Gold, em vez de tabelas Hive sobre a Silver. A Gold é 30×
+menor que a Silver, as chaves substitutas já estão resolvidas e o mesmo modelo é levado sem mudança ao Supabase. O modelo é uma
+<b>constelação de fatos</b>: o PRODES não traz município (só UF e geometria), então tem grão próprio, e os três fatos compartilham as dimensões de
+bioma e faixa de área. Medidas de média são guardadas como soma + contagem (aditivas) para poderem ser reagregadas em qualquer nível;
+máximos são não aditivos. O município −1 recebe focos e alertas sem município identificado, para que os totais fechem.</p>
+<figure><img src="../reports/figuras/modelo_dimensional.png" style="max-width:96%"><figcaption>Figura 1 — Constelação de fatos da Gold (linhas por tabela entre parênteses). Fonte: <code>warehouse/modelo_dimensional.dot</code>; dicionário em <code>warehouse/modelo_dimensional.md</code>.</figcaption></figure>
+<p><b>Agregados.</b> <code>agg_uf_ano</code> (focos, taxa por 100 mil habitantes, área DETER e PRODES por UF e ano), <code>agg_bioma_mes</code> e
+<code>agg_municipio_ano</code> (com ranking por janela). <b>Consultas analíticas.</b> As 10 consultas (<code>warehouse/consultas.sql</code>)
+cobrem P1–P5 e as perguntas novas; usam joins entre fatos e dimensões, agregação, <code>CORR</code> (Q09) e funções de janela (<code>LAG</code> em
+Q10, <code>ROW_NUMBER</code> nos rankings).</p>
+
+<h2>6. Camada de serviço: Supabase e MongoDB Atlas</h2>
+<p><b>Recorte (decisão D6).</b> 2016–2025, período comum às três fontes, com os focos restritos aos biomas Amazônia e Cerrado (o tema), mais
+DETER e PRODES completos, todas as dimensões e os três agregados: 955 mil linhas, ~13 MB em Parquet. O mesmo recorte foi registrado no Spark
+(banco <code>dwn</code>) para validar os resultados. Fica dentro dos planos gratuitos (500 MB no Supabase, 512 MB no Atlas M0).</p>
+<h3>Supabase (PostgreSQL 17.12, us-east-2)</h3>
+<p>Esquema <code>dw</code> em <code>supabase/schema.sql</code>: PK em todas as tabelas, FK dos fatos para as dimensões, medidas em
+<code>NUMERIC</code> (sem erro de ponto flutuante). A carga (<code>src/carga_supabase.py</code>) usa <code>COPY</code> na ordem dimensões → fatos →
+agregados (77 s na carga inicial); depois cria os índices secundários (<code>(sk_satelite, sk_tempo)</code> nos focos, <code>(sk_classe,
+sk_tempo)</code> no DETER), a visão materializada <code>mv_focos_bioma_ano</code> e roda <code>ANALYZE</code>. O painel usa um papel
+<code>leitor_dw</code> só com <code>SELECT</code> (uma escrita é recusada com <i>ReadOnlySqlTransaction</i>). <b>Tamanho:</b>
+<code>pg_database_size</code> = 149,3 MB, dos quais <code>fato_focos</code> ocupa 112,8 MB (66 MB de dados e 47 MB de índices).
+O <code>EXPLAIN ANALYZE</code> de Q03, Q05 e Q06 mostra os índices filtrando o fato antes de um <i>hash join</i> com as dimensões pequenas,
+que são lidas inteiras.</p>
+<h3>MongoDB Atlas (M0, MongoDB 8.0)</h3>
+<p><b>Modelo de documentos.</b> Cada linha de fato vira um documento com as dimensões <b>embutidas</b>: tempo (<code>ano</code>, <code>mes</code>),
+município (<code>{cod, uf, regiao}</code>), bioma, satélite (nome + <code>referencia</code>), classe e grupo do DETER, faixa de área. As
+dimensões são pequenas, estáveis e sempre lidas junto com o fato; embuti-las elimina os <code>$lookup</code> em todas as consultas. Nada é
+referenciado: só valeria a pena se uma dimensão fosse grande ou mudasse com frequência. Os agregados viraram três coleções próprias
+(<code>agregados_uf_ano</code>, <code>agregados_bioma_mes</code>, <code>agregados_municipio_ano</code>). Índices compostos:
+<code>focos_mensal(bioma, referencia, ano)</code>, <code>focos_mensal(municipio.uf, ano)</code>, <code>deter_mensal(grupo, ano, mes)</code>,
+<code>deter_mensal(municipio.cod)</code>.</p>
+<p><b>Cota estourada.</b> A primeira versão embutia o município completo (nome, UF por extenso, área) e todas as medidas dos focos; a carga
+passou de 512 MB e o Atlas bloqueou as escritas (registrado como falha em <code>resultados.csv</code>). Na versão final, <code>focos_mensal</code>
+embute só código, UF e região do município e guarda só as medidas de FRP; risco de fogo e dias sem chuva continuam na Gold e no Supabase.
+<code>db.stats()</code>: 195 MB de dados (49 MB comprimidos em disco) e 35 MB de índices. As 10 consultas viraram pipelines de agregação
+(<code>mongodb/pipelines.py</code>): <code>LAG</code> virou <code>$setWindowFields</code> com <code>$shift</code>, <code>CORR</code> virou a fórmula
+de Pearson com somas em <code>$group</code>, e a Q04 usa <code>$unionWith</code> para juntar DETER e PRODES.</p>
+<h3>Validação cruzada e comparação</h3>
+<p>As 10 consultas devolvem os mesmos números no Spark SQL (<code>dwn</code>), no Supabase e no MongoDB
+(<code>reports/validacao_cruzada.csv</code>), com tolerância de uma unidade na última casa decimal: o <code>$round</code> do MongoDB arredonda
+a metade para o par, e o PostgreSQL arredonda para cima.</p>
+<table>
+<tr><th>Critério</th><th>Spark SQL (Gold no HDFS)</th><th>Supabase (PostgreSQL)</th><th>MongoDB Atlas</th></tr>
+<tr><td>Modelagem</td><td>Constelação de fatos em Parquet; tabelas externas no metastore</td><td>O mesmo esquema, com PK/FK e <code>NUMERIC</code></td><td>Documentos desnormalizados + coleções de agregados</td></tr>
+<tr><td>Linguagem</td><td>SQL (+ API DataFrame)</td><td>SQL; as 10 consultas portadas com um único ajuste (cast em Q09)</td><td>Pipeline de agregação; cada consulta reescrita</td></tr>
+<tr><td>Facilidade nas 10 consultas</td><td>Alta</td><td>Alta</td><td>Média: sem joins, mas LAG, CORR e UNION exigem construções próprias</td></tr>
+<tr><td>Tamanho do recorte</td><td>13 MB (Parquet)</td><td>149 MB (dados + índices)</td><td>195 MB de dados (49 MB comprimidos) + 35 MB de índices</td></tr>
+<tr><td>Carga de <code>fato_deter</code> (E10)</td><td>—</td><td>%%E10_SUP%% s (<code>COPY</code>)</td><td>%%E10_MONGO%% s (<code>insert_many</code>, lotes de 10 mil)</td></tr>
+<tr><td>Limitações</td><td>Precisa do cluster no ar; custo fixo de ~0,1–0,5 s por job</td><td>500 MB; pausa após 7 dias sem uso</td><td>512 MB (estourado); vazão de escrita baixa no M0</td></tr>
+</table>
+
+<h2>7. Resultados analíticos</h2>
+<p>As figuras partem dos resultados das consultas na Gold (<code>src/figuras.py</code>). Todas têm título com a conclusão, unidade nos eixos e
+fonte no rodapé, e usam uma paleta validada para daltonismo (azul = Amazônia, laranja = Cerrado), com rótulos diretos nas séries.</p>
+<div class="pilha">
+<figure><img src="../reports/figuras/a1_prodes_area_anual.png"><figcaption>A1 (P1, Q01) — área anual PRODES por bioma.</figcaption></figure>
+<figure><img src="../reports/figuras/a6_focos_bioma.png"><figcaption>A6 (nova, Q06) — focos do satélite de referência, 1998–2025; versão interativa em Plotly: <code>a6_focos_bioma_interativo.html</code>.</figcaption></figure>
+</div>
+<p><b>A1.</b> Na Amazônia a área subiu de ~7.000 km² (2016–2018) para o pico de 12.471 km² em 2022 e caiu para 5.110 km² em 2025 (−59%). No
+Cerrado o pico foi um ano depois (11.000 km² em 2023), e a queda até 2025 foi de 34%. <b>A6.</b> Na série comparável, os focos na Amazônia caíram
+do patamar de 2002–2007 (até 218 mil por ano) para 58–135 mil na década de 2010; 2024, com seca extrema, voltou a 140 mil, o maior valor
+desde 2007, e 2025 caiu para 43 mil.</p>
+<div class="pilha">
+<figure><img src="../reports/figuras/a2_mapa_focos_por_habitante.png"><figcaption>A2 (P2 e nova, Q08) — mapa coroplético em grade por UF: focos por 100 mil habitantes.</figcaption></figure>
+<figure><img src="../reports/figuras/a3_deter_mensal.png"><figcaption>A3 (P3, Q03) — sazonalidade dos alertas DETER.</figcaption></figure>
+</div>
+<p><b>A2.</b> O mapa usa taxa por habitante, e não contagem, para não repetir o mapa de população; o cartograma em grade dá o mesmo tamanho a
+cada UF para que as pequenas não desapareçam. Mato Grosso, Tocantins e Acre lideram em 2024 (mais de 980 focos por 100 mil habitantes).
+<b>A3.</b> 62% da área de alertas de desmatamento cai entre maio e setembro, a estação seca: o corte vem antes do fogo, que tem pico em
+agosto–setembro (Q07).</p>
+<div class="pilha">
+<figure><img src="../reports/figuras/a4_tamanho_poligonos.png"><figcaption>A4 (P4, Q04) — distribuição dos polígonos por faixa de área.</figcaption></figure>
+<figure><img src="../reports/figuras/a5_municipios_deter.png"><figcaption>A5 (P5, Q05) — municípios com mais área absoluta e relativa.</figcaption></figure>
+</div>
+<p><b>A4.</b> No PRODES a maioria dos polígonos tem menos de 0,1 km² (60% na Amazônia, 82% no Cerrado); no DETER da Amazônia, 56% da área vem de polígonos de 1 a 25 km², que são só 10% dos alertas. <b>A5.</b>
+Altamira (PA) lidera em área absoluta (3.219 km² de alertas); em municípios menores do Matopiba, como Balsas (MA), os alertas somam 10% do
+território. <b>Fogo × desmatamento (Q09).</b> A correlação município-ano entre focos e área de alertas de desmatamento é 0,77 no Norte, 0,53 no
+Nordeste, 0,42 no Centro-Oeste, 0,37 no Sudeste e 0,01 no Sul: o fogo acompanha o desmatamento onde há fronteira agrícola ativa. Correlação não
+implica causa; parte do fogo é manejo de pastagem já aberta.</p>
+<h3>Painel Streamlit</h3>
+<p><code>app/streamlit_app.py</code>, publicado com Ngrok a partir da máquina local. Requisitos atendidos: seletor de fonte (Supabase ou MongoDB)
+na barra lateral, com números iguais nas duas; filtros de período, bioma e UF aplicados no banco (<code>WHERE</code> parametrizado e
+<code>$match</code>); três páginas (visão geral com <code>st.metric</code>, análises com o mapa, desempenho a partir de
+<code>benchmarks/resultados.csv</code>); tempo de resposta e fonte exibidos em cada página; <code>st.cache_data(ttl=600)</code> e conexões em
+<code>st.cache_resource</code>; credenciais em <code>st.secrets</code> (usuário somente leitura no Supabase); <code>.env</code> e
+<code>secrets.toml</code> no <code>.gitignore</code>.</p>
+<div class="lado">
+<figure><img src="../reports/figuras/painel/1_visao_geral_supabase.png"><figcaption>Visão geral, fonte Supabase.</figcaption></figure>
+<figure><img src="../reports/figuras/painel/2_visao_geral_mongodb.png"><figcaption>Visão geral, fonte MongoDB: mesmos números.</figcaption></figure>
+</div>
+<div class="lado">
+<figure><img src="../reports/figuras/painel/3_analises.png"><figcaption>Análises: mapa por UF e municípios.</figcaption></figure>
+<figure><img src="../reports/figuras/painel/4_desempenho.png"><figcaption>Desempenho, a partir de <code>resultados.csv</code>.</figcaption></figure>
+</div>
+
+<h2>8. Testes de desempenho</h2>
+<p><b>Plano e protocolo</b> (<code>benchmarks/README.md</code>). O enunciado cita os experimentos E1–E12 sem defini-los um a um; adotou-se a
+interpretação da tabela abaixo (decisão D7). Cada configuração rodou <b>1 vez de aquecimento + 5 medições</b>; reporta-se mediana e
+desvio-padrão. As ações forçam a execução (<code>count</code>, <code>collect</code>, <code>write</code>), o cache do Spark é limpo entre
+repetições e cada linha de <code>benchmarks/resultados.csv</code> é uma execução, com data/hora, ambiente e <i>application id</i> (tarefas e
+shuffle no History Server). Na nuvem mediu-se também a latência de rede (<code>SELECT 1</code> e <code>ping</code>) e o tempo de servidor
+(<code>EXPLAIN ANALYZE</code> e <code>executionTimeMillis</code>), sempre no mesmo período do dia. Falhas são registradas como resultado.</p>
+<table>
+<tr><th>ID</th><th>Experimento</th><th>Resultado (mediana)</th></tr>
+<tr><td>E1</td><td>pandas × PySpark no cluster; focos 2024–2025 nas frações 0,1 / 0,5 / 1,0 (1,2 / 5,8 / 11,6 mi de linhas)</td><td>pandas 0,68 / 3,38 / 6,88 s; Spark 0,36 / 1,21 / 2,63 s</td></tr>
+<tr><td>E2</td><td>Speedup por número de executores (1, 2, 4, 6; 1 núcleo e 1 GiB cada), CSV completo dos focos (5,9 GB)</td><td>56,0 / 29,8 / 15,1 / 11,6 s → 1,0 / 1,9 / 3,7 / 4,8×</td></tr>
+<tr><td>E3</td><td>CSV × Parquet × Parquet particionado por ano: tamanho e leitura (focos de 2024 por bioma)</td><td>5,9 / 1,2 / 1,2 GB; 7,95 / 0,79 / 0,28 s</td></tr>
+<tr><td>E5</td><td>Broadcast hash join × sort-merge join (58,9 mi de focos × 5,6 mil municípios)</td><td>0,75 × 3,25 s</td></tr>
+<tr><td>E6</td><td>Mesma pergunta na Silver × na Gold</td><td>0,58 × 0,51 s</td></tr>
+<tr><td>E9</td><td>As 10 consultas no recorte: Spark SQL × Supabase × MongoDB</td><td>mediana das 10: 0,17 / 0,18 / 0,21 s no cliente; servidor 20 ms × 51 ms</td></tr>
+<tr><td>E10</td><td>Tempo de carga de <code>fato_deter</code> (131.720 linhas): Supabase × MongoDB</td><td>%%E10_SUP%% s × %%E10_MONGO%% s</td></tr>
+</table>
+<p>Não executados por falta de tempo (declarados como limitação): inferência × schema explícito, efeito do cache, número de partições de
+shuffle, efeito de índices e da visão materializada no Supabase e escala de dados na nuvem.</p>
+<div class="pilha">
+<figure><img src="../reports/figuras/d1_e1_pandas_spark.png"><figcaption>D1 — E1, escala log nos dois eixos.</figcaption></figure>
+<figure><img src="../reports/figuras/d5_e2_speedup.png"><figcaption>D2 — E2, speedup por executores.</figcaption></figure>
+</div>
+<p><b>E1.</b> Com 1,2 mi de linhas a diferença é pequena (0,68 × 0,36 s), porque o custo fixo do Spark (agendar tarefas, serializar) pesa mais
+que o trabalho. O pandas cresce linearmente com o volume, em um núcleo; o Spark divide a leitura e a agregação entre 8 núcleos e fica 2,6× mais
+rápido com 11,6 mi de linhas. A base inteira não entrou no E1: o recorte foi limitado ao volume que o pandas lê com folga na memória.
+<b>E2.</b> O speedup é quase linear até 4 executores (3,7×) e cai para 4,8× com 6: os executores dividem os mesmos 20 threads, o mesmo disco e o
+mesmo driver, e a parte serial (listar arquivos, agendar, juntar o resultado) não se divide (lei de Amdahl). Na primeira tentativa, com
+executores de 3 GiB, o YARN só concedeu 3 dos 4 e 6 pedidos, porque a memória dos nós não comportava; o teste foi refeito com executores de
+1 GiB, e o número realmente alocado é registrado em cada linha.</p>
+<div class="pilha">
+<figure><img src="../reports/figuras/d2_e3_formatos.png"><figcaption>D3 — E3, tamanho em disco e tempo por formato.</figcaption></figure>
+<figure><img src="../reports/figuras/d3_e5_e6_joins_camadas.png"><figcaption>D4 — E5 e E6, tipo de join e camada.</figcaption></figure>
+</div>
+<p><b>E3.</b> O Parquet guarda colunas tipadas e comprimidas: ocupa 4,8× menos que o CSV e a consulta lê só as colunas usadas. Particionar por
+ano permite pular 27 das 28 pastas (poda de partição), e a leitura fica 28× mais rápida que no CSV. <b>E5.</b> O broadcast envia a tabela de
+municípios a cada executor e faz o join localmente, sem embaralhar os 58,9 mi de focos; o sort-merge precisa de shuffle e ordenação dos dois
+lados e é 4,3× mais lento. <b>E6.</b> O fato da Gold é 33× menor que a Silver dos focos (38 MB × 1,28 GB), mas a diferença é pequena (0,58 × 0,51 s): a consulta na Silver lê só três colunas
+de um Parquet particionado e os dois tempos estão perto do custo fixo de um job. A vantagem da Gold aparece nas consultas com várias dimensões
+e, principalmente, na camada de serviço: a Silver não caberia nos planos gratuitos.</p>
+<figure class="meia"><img src="../reports/figuras/d4_e9_motores.png"><figcaption>D5 — E9, as 10 consultas nos três motores (tempo medido no cliente; o tempo de rede está separado em <code>resultados_nuvem_detalhe.csv</code>).</figcaption></figure>
+<p><b>E9.</b> Medidos no cliente, os três motores ficam entre 0,1 e 0,6 s, e nas consultas leves o tempo é quase todo rede: a latência até
+os EUA é ~157 ms nos dois serviços. O tempo de servidor separa o processamento: mediana de 20 ms no PostgreSQL × 51 ms no MongoDB; nas
+consultas que agregam o fato inteiro (Q03–Q06, Q09) o PostgreSQL foi 1,4 a 3,9× mais rápido. No MongoDB, Q03 e Q06 percorrem a coleção
+inteira (<code>COLLSCAN</code>): agrupam todos os documentos, e um índice não ajudaria. O Spark local não tem a latência de rede, mas paga o custo
+fixo de um job. <b>E10.</b> O <code>COPY</code> do PostgreSQL envia um fluxo binário único e carregou <code>fato_deter</code> em %%E10_SUP%% s; o
+<code>insert_many</code> no M0 levou %%E10_MONGO%% s (%%E10_RAZAO%%× mais), porque cada lote é um documento BSON com nomes de campos repetidos e
+o M0 limita a vazão de escrita.</p>
+
+<h2>9. Discussão e recomendação</h2>
+<p><b>Processamento distribuído.</b> Compensa nesta base, mas não em qualquer escala. Abaixo de alguns milhões de linhas o pandas é simples e
+rápido o bastante; com 58,9 mi de focos (5,9 GB de CSV) o Spark é necessário. Mesmo numa única máquina, ele usa todos os núcleos (4,8× com 6
+executores), não precisa caber na memória e, com Parquet particionado, transforma uma varredura de 8 s em 0,3 s. O custo é operacional: subir
+e manter HDFS/YARN, ajustar memória dos executores (o E2 falhou silenciosamente na primeira tentativa) e o disco (o <i>health checker</i>
+bloqueou o cluster). <b>Data warehouse.</b> A Gold reduz 1,2 GB de Silver a 40 MB, padroniza chaves e medidas e é o que torna possível servir
+os dados em planos gratuitos com consultas de menos de 0,5 s; o custo é decidir o grão antes (o PRODES exigiu um fato próprio).</p>
+<p><b>Recomendação para esta base: Spark sobre HDFS para Bronze → Gold, e Supabase (PostgreSQL) para servir o painel.</b> Os dados são tabulares
+e o modelo é um esquema estrela: o PostgreSQL executa as mesmas consultas SQL da Gold quase sem mudança, aplica PK/FK e tipos exatos, carregou
+os dados muito mais rápido (%%E10_RAZAO%%×), respondeu com menos tempo de servidor e ocupou 150 MB. O MongoDB funcionou e validou os mesmos
+números, mas exigiu reescrever as 10 consultas, estourou a cota na primeira carga e precisou de documentos enxutos. Ele seria a escolha se os
+dados fossem documentos heterogêneos, por exemplo os polígonos completos com geometria GeoJSON e atributos variáveis por produto.</p>
+
+<h2>10. Limitações e trabalhos futuros</h2>
+<ul>
+<li><b>Cluster em uma máquina.</b> Os dois DataNodes e NodeManagers dividem CPU, memória e disco; a replicação não protege contra falha física e o speedup é limitado pelos mesmos recursos.</li>
+<li><b>Planos gratuitos.</b> Atlas M0: 512 MB, estourado na primeira carga; o modelo de documentos perdeu risco de fogo e dias sem chuva. Supabase: 500 MB e pausa após 7 dias sem uso. Ambos em us-east-2 / EUA, com ~150 ms de latência que domina as consultas leves. Variação entre execuções maior que no cluster local.</li>
+<li><b>Painel via Ngrok.</b> Depende da máquina local ligada e o endereço muda a cada reinício; não foi publicado no Streamlit Community Cloud.</li>
+<li><b>Experimentos.</b> E1–E12 interpretados pelo autor (D7); E4, E7, E8, E11 e E12 não executados. E1 limitado aos focos de 2024–2025.</li>
+<li><b>Dados.</b> PRODES sem município (só UF); geometrias ficaram fora da Silver; focos de satélites que não o de referência não são comparáveis entre anos; a população de 2023 é interpolada.</li>
+<li><b>Futuros.</b> Rodar o cluster em várias máquinas; incluir as geometrias (GeoParquet, PostGIS e índices <code>2dsphere</code>); executar os experimentos restantes; carga incremental mensal do DETER; publicar o painel no Community Cloud.</li>
+</ul>
+
+<h2>11. Referências e fontes de dados</h2>
+<ul>
+<li>INPE. <b>PRODES</b> e <b>DETER</b> — desmatamento anual e alertas, Amazônia e Cerrado, 2016–2025. TerraBrasilis, serviço WFS https://terrabrasilis.dpi.inpe.br/geoserver/ows. Acesso em 02/12/2026.</li>
+<li>INPE, Programa Queimadas. <b>BDQueimadas</b> — focos de calor, todos os satélites, arquivos anuais 1998–2025. https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/Brasil_todos_sats/. Acesso em 02/12/2026.</li>
+<li>IBGE. API de localidades (municípios, UF, região), https://servicodados.ibge.gov.br/api/v1/localidades/municipios; SIDRA, estimativas de população (tabela 6579) e Censo 2022 (tabela 4714), https://apisidra.ibge.gov.br. Acesso em 02/12/2026.</li>
+<li>Licenças e URLs exatas de cada arquivo: <code>reports/fontes_licencas.md</code> e manifestos de ingestão na Bronze.</li>
+<li>Apache Software Foundation. Apache Hadoop 3.4 e Apache Spark 3.5 — documentação oficial. https://hadoop.apache.org; https://spark.apache.org.</li>
+<li>Documentação do Supabase (PostgreSQL), do MongoDB Atlas e do Streamlit. https://supabase.com/docs; https://www.mongodb.com/docs; https://docs.streamlit.io.</li>
+<li>KIMBALL, R.; ROSS, M. <i>The Data Warehouse Toolkit</i>. 3. ed. Wiley, 2013.</li>
+</ul>
+
+</body>
+</html>

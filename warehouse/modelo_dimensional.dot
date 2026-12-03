@@ -1,0 +1,27 @@
+// Diagrama do modelo dimensional da Gold (constelação de fatos). Gerar: dot -Tpng -Gdpi=160 warehouse/modelo_dimensional.dot -o reports/figuras/modelo_dimensional.png
+digraph dw {
+  rankdir=LR; graph [fontname="Helvetica", nodesep=0.25, ranksep=0.9, bgcolor="white"];
+  node [shape=plaintext, fontname="Helvetica", fontsize=10];
+  edge [color="#666666", arrowhead=crow, arrowtail=none, dir=forward, penwidth=1.1];
+
+  dim_tempo [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#9c9c9c"><tr><td bgcolor="#cce3fd"><b>dim_tempo</b> (336)</td></tr><tr><td align="left">sk_tempo PK (AAAAMM)<br align="left"/>ano, mes, nome_mes<br align="left"/>trimestre, semestre, ano_prodes<br align="left"/></td></tr></table>>];
+  dim_municipio [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#9c9c9c"><tr><td bgcolor="#cce3fd"><b>dim_municipio</b> (5.572)</td></tr><tr><td align="left">sk_municipio PK (-1 = não identificado)<br align="left"/>cod_municipio (IBGE), municipio<br align="left"/>uf, uf_nome, regiao, area_km2<br align="left"/></td></tr></table>>];
+  dim_bioma [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#9c9c9c"><tr><td bgcolor="#cce3fd"><b>dim_bioma</b> (7)</td></tr><tr><td align="left">sk_bioma PK, bioma<br align="left"/></td></tr></table>>];
+  dim_satelite [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#9c9c9c"><tr><td bgcolor="#cce3fd"><b>dim_satelite</b> (34)</td></tr><tr><td align="left">sk_satelite PK, satelite<br align="left"/>referencia (AQUA_M-T)<br align="left"/></td></tr></table>>];
+  dim_classe [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#9c9c9c"><tr><td bgcolor="#cce3fd"><b>dim_classe_deter</b> (8)</td></tr><tr><td align="left">sk_classe PK, classe<br align="left"/>grupo (desmatamento / degradação)<br align="left"/></td></tr></table>>];
+  dim_faixa [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#9c9c9c"><tr><td bgcolor="#cce3fd"><b>dim_faixa_area</b> (6)</td></tr><tr><td align="left">sk_faixa PK, faixa<br align="left"/>min_km2, max_km2<br align="left"/></td></tr></table>>];
+  dim_uf [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#9c9c9c"><tr><td bgcolor="#cce3fd"><b>dim_uf</b> (27)</td></tr><tr><td align="left">sk_uf PK, uf, uf_nome<br align="left"/>regiao, area_km2<br align="left"/></td></tr></table>>];
+
+  fato_focos [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#555555"><tr><td bgcolor="#fbd3b8"><b>fato_focos</b> (2.868.751)</td></tr><tr><td align="left"><i>grão: mês × município × bioma × satélite</i><br align="left"/>n_focos, soma_frp, n_frp, frp_max<br align="left"/>soma/n risco_fogo, dias_sem_chuva<br align="left"/></td></tr></table>>];
+  fato_deter [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#555555"><tr><td bgcolor="#fbd3b8"><b>fato_deter</b> (131.720)</td></tr><tr><td align="left"><i>grão: mês × município × bioma × classe × faixa</i><br align="left"/>n_alertas, area_km2, area_max_km2<br align="left"/></td></tr></table>>];
+  fato_prodes [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3" color="#555555"><tr><td bgcolor="#fbd3b8"><b>fato_prodes</b> (989)</td></tr><tr><td align="left"><i>grão: ano PRODES × UF × bioma × faixa</i><br align="left"/>ano (degenerada), n_poligonos<br align="left"/>area_km2, area_max_km2<br align="left"/></td></tr></table>>];
+
+  {rank=same; dim_tempo; dim_municipio; dim_satelite; dim_classe;}
+  {rank=same; fato_focos; fato_deter; fato_prodes;}
+  {rank=same; dim_bioma; dim_faixa; dim_uf;}
+
+  dim_tempo -> fato_focos; dim_municipio -> fato_focos; dim_satelite -> fato_focos;
+  dim_tempo -> fato_deter; dim_municipio -> fato_deter; dim_classe -> fato_deter;
+  fato_focos -> dim_bioma [dir=back, arrowtail=crow, arrowhead=none]; fato_deter -> dim_bioma [dir=back, arrowtail=crow, arrowhead=none]; fato_prodes -> dim_bioma [dir=back, arrowtail=crow, arrowhead=none];
+  fato_deter -> dim_faixa [dir=back, arrowtail=crow, arrowhead=none]; fato_prodes -> dim_faixa [dir=back, arrowtail=crow, arrowhead=none]; fato_prodes -> dim_uf [dir=back, arrowtail=crow, arrowhead=none];
+}

@@ -1,15 +1,15 @@
 {
-  "data": "2026-12-03T14:07:03.091712+00:00",
+  "data": "2026-12-03T15:10:36.564422+00:00",
   "supabase": {
     "ok": true,
     "versao": "PostgreSQL 17.12 on aarch64-unknown-linux-gnu",
-    "primeira_ms": 156.5,
-    "mediana_ms": 156.6
+    "primeira_ms": 158.3,
+    "mediana_ms": 158.4
   },
   "mongodb_atlas": {
     "ok": true,
     "versao": "8.0.39-patch-a3d00565977",
-    "primeira_ms": 144.7,
-    "mediana_ms": 144.7
+    "primeira_ms": 144.6,
+    "mediana_ms": 144.6
   }
 }

@@ -1,0 +1,15 @@
+{'etapa': 'insert_many', 'colecao': 'focos_mensal', 'documentos': 773285, 'segundos': 566.99}
+{'etapa': 'insert_many', 'colecao': 'deter_mensal', 'documentos': 131720, 'segundos': 113.01}
+{'etapa': 'insert_many', 'colecao': 'prodes_anual', 'documentos': 989, 'segundos': 3.13}
+{'etapa': 'insert_many', 'colecao': 'agregados_uf_ano', 'documentos': 270, 'segundos': 1.56}
+{'etapa': 'insert_many', 'colecao': 'agregados_bioma_mes', 'documentos': 240, 'segundos': 0.64}
+{'etapa': 'insert_many', 'colecao': 'agregados_municipio_ano', 'documentos': 43264, 'segundos': 30.36}
+                colecao  documentos  mb_dados  mb_armazenamento  mb_indices
+           focos_mensal      773285       144                39          29
+           deter_mensal      131720        39                 9           5
+           prodes_anual         989         0                 0           0
+       agregados_uf_ano         270         0                 0           0
+    agregados_bioma_mes         240         0                 0           0
+agregados_municipio_ano       43264        11                 0           0
+             (db.stats)      949768       195                49          35
+carga total (s): 730.9

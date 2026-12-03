@@ -1,0 +1,26 @@
+E9 supabase  Q01 mediana 0.159 s
+E9 mongodb   Q01 mediana 0.160 s
+E9 supabase  Q02 mediana 0.159 s
+E9 mongodb   Q02 mediana 0.161 s
+E9 supabase  Q03 mediana 0.378 s
+E9 mongodb   Q03 mediana 0.595 s
+E9 supabase  Q04 mediana 0.207 s
+E9 mongodb   Q04 mediana 0.291 s
+E9 supabase  Q05 mediana 0.264 s
+E9 mongodb   Q05 mediana 0.402 s
+E9 supabase  Q06 mediana 0.238 s
+E9 mongodb   Q06 mediana 0.560 s
+E9 supabase  Q07 mediana 0.160 s
+E9 mongodb   Q07 mediana 0.160 s
+E9 supabase  Q08 mediana 0.158 s
+E9 mongodb   Q08 mediana 0.159 s
+E9 supabase  Q09 mediana 0.192 s
+E9 mongodb   Q09 mediana 0.255 s
+E9 supabase  Q10 mediana 0.159 s
+E9 mongodb   Q10 mediana 0.162 s
+E10 rep 0: supabase 3.234 s, mongodb 93.526 s
+E10 rep 1: supabase 2.509 s, mongodb 62.544 s
+E10 rep 2: supabase 3.069 s, mongodb 62.107 s
+E10 rep 3: supabase 3.52 s, mongodb 70.022 s
+E10 rep 4: supabase 3.336 s, mongodb 69.39 s
+E10 rep 5: supabase 3.326 s, mongodb 67.948 s

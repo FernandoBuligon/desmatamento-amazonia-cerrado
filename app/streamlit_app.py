@@ -236,7 +236,7 @@ elif pagina == "Análises":
     for uf, (c, r) in TILES.items():
         x = v.get(uf)
         k = None if x is None or pd.isna(x) else sum(x >= lim for lim in limites)
-        fig.add_shape(type="rect", x0=c, x1=c + 0.94, y0=-r, y1=-r + 0.94, line=dict(color="white", width=2),
+        fig.add_shape(type="rect", x0=c, x1=c + 0.94, y0=-r, y1=-r + 0.94, line=dict(color="white", width=2), opacity=1, layer="below",
                       fillcolor="#efefef" if k is None else SEQ[k])
         tinta = "white" if k is not None and k >= 3 else "#191919"
         fig.add_annotation(x=c + 0.47, y=-r + 0.47, showarrow=False, font=dict(color=tinta, size=12),
@@ -245,11 +245,11 @@ elif pagina == "Análises":
                              mode="markers", marker=dict(size=40, opacity=0), hoverinfo="text",
                              text=[f"{uf}: {fmt(v.get(uf, 0), 1)} focos/100 mil hab./ano · "
                                    f"{fmt(fu.set_index('uf').focos.get(uf, 0))} focos" for uf in TILES]))
-    fig.update_layout(template="simple_white", height=560, showlegend=False, margin=dict(t=80, l=0, r=0),
+    fig.update_layout(template="simple_white", height=560, showlegend=False, margin=dict(t=100, l=0, r=0),
                       xaxis=dict(visible=False, range=[-0.2, 6.2]), yaxis=dict(visible=False, range=[-6.2, 1.1],
                                                                                 scaleanchor="x"),
                       title=dict(text="<b>Focos por 100 mil habitantes por ano</b><br><span style='font-size:12px;"
-                                      f"color:#666'>cartograma em grade por UF · faixas: {' · '.join(rot)}</span>"))
+                                      f"color:#666'>cartograma em grade por UF<br>faixas: {' · '.join(rot)}</span>"))
     e.plotly_chart(fig, width="stretch")
     tm = tm.iloc[::-1]
     fig = go.Figure(go.Bar(x=tm.area_km2, y=[f"{m} ({u})" for m, u in zip(tm.municipio, tm.uf)], orientation="h",

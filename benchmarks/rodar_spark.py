@@ -43,8 +43,10 @@ def bytes_hdfs(caminho: str) -> int:
 
 def registrar(linhas: list[dict]) -> None:
     novo = not RESULTADOS.exists()
+    # segue o cabeçalho do arquivo (benchmarks/padronizar.py acrescenta colunas); rode o padronizar depois
+    campos = COLUNAS if novo else RESULTADOS.open(encoding="utf-8").readline().strip().split(",")
     with RESULTADOS.open("a", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=COLUNAS)
+        w = csv.DictWriter(f, fieldnames=campos, restval="")
         if novo:
             w.writeheader()
         w.writerows(linhas)

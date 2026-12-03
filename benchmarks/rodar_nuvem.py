@@ -40,7 +40,8 @@ def agora() -> str:
 
 def gravar(linhas: list[dict], detalhes: list[dict]) -> None:
     with RESULTADOS.open("a", newline="", encoding="utf-8") as f:
-        csv.DictWriter(f, fieldnames=COLUNAS).writerows(linhas)
+        campos = RESULTADOS.open(encoding="utf-8").readline().strip().split(",")  # segue o cabeçalho atual
+        csv.DictWriter(f, fieldnames=campos, restval="").writerows(linhas)
     novo = not EXTRAS.exists()
     with EXTRAS.open("a", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(detalhes[0]))

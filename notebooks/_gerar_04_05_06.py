@@ -111,6 +111,17 @@ custo fixo do Spark (agendar tarefas e serializar) pesa mais que o trabalho. O t
 linearmente com o volume (um núcleo); o do Spark cresce mais devagar, porque a leitura do CSV e a agregação
 se dividem entre 8 núcleos. Com 11,6 mi de linhas o Spark é ~2,6× mais rápido. A base inteira (58,9 mi)
 não entrou no E1: o recorte foi limitado aos anos que o pandas lê com folga na memória."""),
+    md("## E2 — speedup por número de executores"),
+    code("""display(Image(rep / "figuras/d5_e2_speedup.png"))
+e2 = med.loc["E2"].reset_index()
+e2["speedup"] = (e2.mediana.iloc[0] / e2.mediana).round(2)
+e2[["parametro", "mediana", "desvio", "speedup"]]"""),
+    code("""r[r.experimento == "E2"].drop_duplicates("variante")[["variante", "observacao"]]"""),
+    md("""O ganho é quase linear até 4 executores (3,7×) e cai para 4,8× com 6: os executores dividem os mesmos núcleos,
+o mesmo disco e o mesmo driver, e a parte serial do job (listar arquivos, agendar tarefas, juntar o resultado) não
+se divide (lei de Amdahl). Na primeira tentativa, com executores de 3 GiB, o YARN só concedeu 3 executores quando
+foram pedidos 4 ou 6; o teste foi refeito com executores de 1 GiB, e a coluna `observacao` registra quantos o
+YARN realmente alocou."""),
     md("## E3 — CSV × Parquet × Parquet particionado"),
     code("""display(Image(rep / "figuras/d2_e3_formatos.png"))
 e3 = r[(r.experimento == "E3") & (r.repeticao > 0)].groupby("variante").agg(
@@ -124,7 +135,7 @@ mais rápida que no CSV."""),
 med.loc[["E5", "E6"]]"""),
     md("""**E5:** o broadcast envia a tabela de municípios (5,6 mil linhas) a cada executor e faz o join localmente,
 sem embaralhar os 58,9 mi de focos; o sort-merge precisa de shuffle e ordenação dos dois lados (~4,3× mais lento).
-**E6:** a Gold é 20× menor que a Silver, mas a diferença de tempo é pequena: a consulta na Silver lê só 3 colunas
+**E6:** o fato da Gold é 33× menor que a Silver dos focos, mas a diferença de tempo é pequena: a consulta na Silver lê só 3 colunas
 de um Parquet particionado, e nos dois casos o tempo fica perto do custo fixo de um job (~0,5 s). A vantagem da
 Gold aparece nas consultas com várias dimensões e na carga dos bancos em nuvem, que não suportariam a Silver."""),
     md("## E9 — as 10 consultas em Spark SQL, Supabase e MongoDB"),
@@ -165,5 +176,8 @@ taxa (P2), série mensal (P3), distribuição de tamanhos (P4) e ranking de muni
     ] for c in (md(txt), code(f'display(Image(rep / "figuras/{nome}.png"))'))],
     md("## Desempenho"),
     *[code(f'display(Image(rep / "figuras/{n}.png"))') for n in
-      ["d1_e1_pandas_spark", "d2_e3_formatos", "d3_e5_e6_joins_camadas", "d4_e9_motores"]],
+      ["d1_e1_pandas_spark", "d5_e2_speedup", "d2_e3_formatos", "d3_e5_e6_joins_camadas", "d4_e9_motores"]],
+    md("## Painel (capturas de tela, reserva para a apresentação)"),
+    *[code(f'display(Image(rep / "figuras/painel/{n}.png", width=900))') for n in
+      ["1_visao_geral_supabase", "2_visao_geral_mongodb", "3_analises", "4_desempenho"]],
 ])

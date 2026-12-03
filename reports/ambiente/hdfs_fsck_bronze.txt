@@ -1,742 +1,742 @@
-FSCK started by root (auth:SIMPLE) from /172.25.0.5 for path /datalake/bronze at Wed Dec 02 22:50:40 UTC 2026
+FSCK started by root (auth:SIMPLE) from /172.25.0.7 for path /datalake/bronze at Thu Dec 03 16:14:06 UTC 2026
 
 /datalake/bronze <dir>
 /datalake/bronze/deter_amazonia <dir>
 /datalake/bronze/deter_amazonia/ano=2016 <dir>
 /datalake/bronze/deter_amazonia/ano=2016/_ingestao.json 1300 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742018_1194 len=1300 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742018_1194 len=1300 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2016/deter_amazonia_2016_p000.csv 78386471 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742016_1192 len=78386471 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742016_1192 len=78386471 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2016/deter_amazonia_2016_p001.csv 15645036 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742017_1193 len=15645036 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742017_1193 len=15645036 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2017 <dir>
 /datalake/bronze/deter_amazonia/ano=2017/_ingestao.json 1300 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742021_1197 len=1300 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742021_1197 len=1300 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2017/deter_amazonia_2017_p000.csv 58300978 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742019_1195 len=58300978 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742019_1195 len=58300978 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2017/deter_amazonia_2017_p001.csv 20690178 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742020_1196 len=20690178 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742020_1196 len=20690178 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2018 <dir>
 /datalake/bronze/deter_amazonia/ano=2018/_ingestao.json 1301 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742024_1200 len=1301 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742024_1200 len=1301 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2018/deter_amazonia_2018_p000.csv 44230234 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742022_1198 len=44230234 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742022_1198 len=44230234 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2018/deter_amazonia_2018_p001.csv 39831452 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742023_1199 len=39831452 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742023_1199 len=39831452 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2019 <dir>
 /datalake/bronze/deter_amazonia/ano=2019/_ingestao.json 1842 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742028_1204 len=1842 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742028_1204 len=1842 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2019/deter_amazonia_2019_p000.csv 55615470 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742025_1201 len=55615470 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742025_1201 len=55615470 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2019/deter_amazonia_2019_p001.csv 46367938 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742026_1202 len=46367938 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742026_1202 len=46367938 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2019/deter_amazonia_2019_p002.csv 28967373 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742027_1203 len=28967373 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742027_1203 len=28967373 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2020 <dir>
 /datalake/bronze/deter_amazonia/ano=2020/_ingestao.json 1842 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742032_1208 len=1842 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742032_1208 len=1842 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2020/deter_amazonia_2020_p000.csv 47545056 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742029_1205 len=47545056 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742029_1205 len=47545056 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2020/deter_amazonia_2020_p001.csv 35382412 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742030_1206 len=35382412 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742030_1206 len=35382412 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2020/deter_amazonia_2020_p002.csv 26636347 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742031_1207 len=26636347 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742031_1207 len=26636347 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2021 <dir>
 /datalake/bronze/deter_amazonia/ano=2021/_ingestao.json 1840 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742036_1212 len=1840 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742036_1212 len=1840 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2021/deter_amazonia_2021_p000.csv 29170372 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742033_1209 len=29170372 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742033_1209 len=29170372 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2021/deter_amazonia_2021_p001.csv 23891085 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742034_1210 len=23891085 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742034_1210 len=23891085 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2021/deter_amazonia_2021_p002.csv 11006821 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742035_1211 len=11006821 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742035_1211 len=11006821 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2022 <dir>
 /datalake/bronze/deter_amazonia/ano=2022/_ingestao.json 1841 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742040_1216 len=1841 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742040_1216 len=1841 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2022/deter_amazonia_2022_p000.csv 32834811 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742037_1213 len=32834811 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742037_1213 len=32834811 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2022/deter_amazonia_2022_p001.csv 29390688 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742038_1214 len=29390688 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742038_1214 len=29390688 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2022/deter_amazonia_2022_p002.csv 21206500 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742039_1215 len=21206500 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742039_1215 len=21206500 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2023 <dir>
 /datalake/bronze/deter_amazonia/ano=2023/_ingestao.json 1837 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742044_1220 len=1837 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742044_1220 len=1837 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2023/deter_amazonia_2023_p000.csv 43751871 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742041_1217 len=43751871 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742041_1217 len=43751871 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2023/deter_amazonia_2023_p001.csv 29803254 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742042_1218 len=29803254 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742042_1218 len=29803254 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2023/deter_amazonia_2023_p002.csv 589196 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742043_1219 len=589196 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742043_1219 len=589196 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2024 <dir>
 /datalake/bronze/deter_amazonia/ano=2024/_ingestao.json 2920 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742050_1226 len=2920 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742050_1226 len=2920 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2024/deter_amazonia_2024_p000.csv 71437594 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742045_1221 len=71437594 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742045_1221 len=71437594 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2024/deter_amazonia_2024_p001.csv 71895634 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742046_1222 len=71895634 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742046_1222 len=71895634 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2024/deter_amazonia_2024_p002.csv 57011657 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742047_1223 len=57011657 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742047_1223 len=57011657 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2024/deter_amazonia_2024_p003.csv 61387349 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742048_1224 len=61387349 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742048_1224 len=61387349 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2024/deter_amazonia_2024_p004.csv 4184483 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742049_1225 len=4184483 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742049_1225 len=4184483 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2025 <dir>
 /datalake/bronze/deter_amazonia/ano=2025/_ingestao.json 1299 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742053_1229 len=1299 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742053_1229 len=1299 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2025/deter_amazonia_2025_p000.csv 50137871 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742051_1227 len=50137871 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742051_1227 len=50137871 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_amazonia/ano=2025/deter_amazonia_2025_p001.csv 7106588 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742052_1228 len=7106588 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742052_1228 len=7106588 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado <dir>
 /datalake/bronze/deter_cerrado/ano=2016 <dir>
 /datalake/bronze/deter_cerrado/ano=2016/_ingestao.json 210 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742054_1230 len=210 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742054_1230 len=210 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2017 <dir>
 /datalake/bronze/deter_cerrado/ano=2017/_ingestao.json 210 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742055_1231 len=210 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742055_1231 len=210 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2018 <dir>
 /datalake/bronze/deter_cerrado/ano=2018/_ingestao.json 769 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742057_1233 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742057_1233 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2018/deter_cerrado_2018_p000.csv 22994920 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742056_1232 len=22994920 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742056_1232 len=22994920 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2019 <dir>
 /datalake/bronze/deter_cerrado/ano=2019/_ingestao.json 769 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742059_1235 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742059_1235 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2019/deter_cerrado_2019_p000.csv 23021416 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742058_1234 len=23021416 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742058_1234 len=23021416 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2020 <dir>
 /datalake/bronze/deter_cerrado/ano=2020/_ingestao.json 769 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742061_1237 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742061_1237 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2020/deter_cerrado_2020_p000.csv 14607836 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742060_1236 len=14607836 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742060_1236 len=14607836 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2021 <dir>
 /datalake/bronze/deter_cerrado/ano=2021/_ingestao.json 767 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742063_1239 len=767 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742063_1239 len=767 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2021/deter_cerrado_2021_p000.csv 14761385 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742062_1238 len=14761385 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742062_1238 len=14761385 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2022 <dir>
 /datalake/bronze/deter_cerrado/ano=2022/_ingestao.json 767 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742065_1241 len=767 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742065_1241 len=767 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2022/deter_cerrado_2022_p000.csv 21285264 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742064_1240 len=21285264 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742064_1240 len=21285264 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2023 <dir>
 /datalake/bronze/deter_cerrado/ano=2023/_ingestao.json 769 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742067_1243 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742067_1243 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2023/deter_cerrado_2023_p000.csv 28425762 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742066_1242 len=28425762 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742066_1242 len=28425762 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2024 <dir>
 /datalake/bronze/deter_cerrado/ano=2024/_ingestao.json 769 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742069_1245 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742069_1245 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2024/deter_cerrado_2024_p000.csv 23111319 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742068_1244 len=23111319 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742068_1244 len=23111319 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2025 <dir>
 /datalake/bronze/deter_cerrado/ano=2025/_ingestao.json 769 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742071_1247 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742071_1247 len=769 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/deter_cerrado/ano=2025/deter_cerrado_2025_p000.csv 27414004 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742070_1246 len=27414004 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742070_1246 len=27414004 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor <dir>
 /datalake/bronze/focos_calor/ano=1998 <dir>
 /datalake/bronze/focos_calor/ano=1998/_ingestao.json 613 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741856_1032 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741856_1032 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=1998/focos_br_todos-sats_1998.zip 2536717 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741855_1031 len=2536717 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741855_1031 len=2536717 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=1999 <dir>
 /datalake/bronze/focos_calor/ano=1999/_ingestao.json 613 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741858_1034 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741858_1034 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=1999/focos_br_todos-sats_1999.zip 2568353 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741857_1033 len=2568353 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741857_1033 len=2568353 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2000 <dir>
 /datalake/bronze/focos_calor/ano=2000/_ingestao.json 613 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741860_1036 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741860_1036 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2000/focos_br_todos-sats_2000.zip 2160305 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741859_1035 len=2160305 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741859_1035 len=2160305 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2001 <dir>
 /datalake/bronze/focos_calor/ano=2001/_ingestao.json 613 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741862_1038 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741862_1038 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2001/focos_br_todos-sats_2001.zip 5108869 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741861_1037 len=5108869 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741861_1037 len=5108869 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2002 <dir>
 /datalake/bronze/focos_calor/ano=2002/_ingestao.json 615 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741864_1040 len=615 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741864_1040 len=615 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2002/focos_br_todos-sats_2002.zip 13118877 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741863_1039 len=13118877 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741863_1039 len=13118877 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2003 <dir>
 /datalake/bronze/focos_calor/ano=2003/_ingestao.json 615 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741866_1042 len=615 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741866_1042 len=615 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2003/focos_br_todos-sats_2003.zip 16559430 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741865_1041 len=16559430 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741865_1041 len=16559430 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2004 <dir>
 /datalake/bronze/focos_calor/ano=2004/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741868_1044 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741868_1044 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2004/focos_br_todos-sats_2004.zip 19414809 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741867_1043 len=19414809 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741867_1043 len=19414809 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2005 <dir>
 /datalake/bronze/focos_calor/ano=2005/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741870_1046 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741870_1046 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2005/focos_br_todos-sats_2005.zip 18030832 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741869_1045 len=18030832 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741869_1045 len=18030832 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2006 <dir>
 /datalake/bronze/focos_calor/ano=2006/_ingestao.json 615 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741872_1048 len=615 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741872_1048 len=615 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2006/focos_br_todos-sats_2006.zip 11666731 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741871_1047 len=11666731 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741871_1047 len=11666731 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2007 <dir>
 /datalake/bronze/focos_calor/ano=2007/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741874_1050 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741874_1050 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2007/focos_br_todos-sats_2007.zip 19259962 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741873_1049 len=19259962 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741873_1049 len=19259962 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2008 <dir>
 /datalake/bronze/focos_calor/ano=2008/_ingestao.json 615 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741876_1052 len=615 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741876_1052 len=615 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2008/focos_br_todos-sats_2008.zip 11209245 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741875_1051 len=11209245 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741875_1051 len=11209245 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2009 <dir>
 /datalake/bronze/focos_calor/ano=2009/_ingestao.json 613 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741878_1054 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741878_1054 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2009/focos_br_todos-sats_2009.zip 7504281 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741877_1053 len=7504281 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741877_1053 len=7504281 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2010 <dir>
 /datalake/bronze/focos_calor/ano=2010/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741880_1056 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741880_1056 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2010/focos_br_todos-sats_2010.zip 19081810 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741879_1055 len=19081810 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741879_1055 len=19081810 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2011 <dir>
 /datalake/bronze/focos_calor/ano=2011/_ingestao.json 613 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741882_1058 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741882_1058 len=613 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2011/focos_br_todos-sats_2011.zip 9349176 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741881_1057 len=9349176 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741881_1057 len=9349176 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2012 <dir>
 /datalake/bronze/focos_calor/ano=2012/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741884_1060 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741884_1060 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2012/focos_br_todos-sats_2012.zip 49838810 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741883_1059 len=49838810 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741883_1059 len=49838810 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2013 <dir>
 /datalake/bronze/focos_calor/ano=2013/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741886_1062 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741886_1062 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2013/focos_br_todos-sats_2013.zip 24921009 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741885_1061 len=24921009 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741885_1061 len=24921009 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2014 <dir>
 /datalake/bronze/focos_calor/ano=2014/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741888_1064 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741888_1064 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2014/focos_br_todos-sats_2014.zip 38283754 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741887_1063 len=38283754 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741887_1063 len=38283754 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2015 <dir>
 /datalake/bronze/focos_calor/ano=2015/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741890_1066 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741890_1066 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2015/focos_br_todos-sats_2015.zip 56967729 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741889_1065 len=56967729 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741889_1065 len=56967729 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2016 <dir>
 /datalake/bronze/focos_calor/ano=2016/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741892_1068 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741892_1068 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2016/focos_br_todos-sats_2016.zip 43265536 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741891_1067 len=43265536 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741891_1067 len=43265536 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2017 <dir>
 /datalake/bronze/focos_calor/ano=2017/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741894_1070 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741894_1070 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2017/focos_br_todos-sats_2017.zip 49861059 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741893_1069 len=49861059 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741893_1069 len=49861059 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2018 <dir>
 /datalake/bronze/focos_calor/ano=2018/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741896_1072 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741896_1072 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2018/focos_br_todos-sats_2018.zip 28815877 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741895_1071 len=28815877 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741895_1071 len=28815877 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2019 <dir>
 /datalake/bronze/focos_calor/ano=2019/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741898_1074 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741898_1074 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2019/focos_br_todos-sats_2019.zip 65814921 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741897_1073 len=65814921 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741897_1073 len=65814921 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2020 <dir>
 /datalake/bronze/focos_calor/ano=2020/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741900_1076 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741900_1076 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2020/focos_br_todos-sats_2020.zip 80803782 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741899_1075 len=80803782 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741899_1075 len=80803782 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2021 <dir>
 /datalake/bronze/focos_calor/ano=2021/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741902_1078 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741902_1078 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2021/focos_br_todos-sats_2021.zip 68934895 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741901_1077 len=68934895 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741901_1077 len=68934895 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2022 <dir>
 /datalake/bronze/focos_calor/ano=2022/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741904_1080 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741904_1080 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2022/focos_br_todos-sats_2022.zip 72703007 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741903_1079 len=72703007 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741903_1079 len=72703007 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2023 <dir>
 /datalake/bronze/focos_calor/ano=2023/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741906_1082 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741906_1082 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2023/focos_br_todos-sats_2023.zip 70978124 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741905_1081 len=70978124 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741905_1081 len=70978124 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2024 <dir>
 /datalake/bronze/focos_calor/ano=2024/_ingestao.json 619 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741908_1084 len=619 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741908_1084 len=619 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2024/focos_br_todos-sats_2024.zip 117030540 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741907_1083 len=117030540 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741907_1083 len=117030540 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2025 <dir>
 /datalake/bronze/focos_calor/ano=2025/_ingestao.json 617 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741910_1086 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741910_1086 len=617 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/focos_calor/ano=2025/focos_br_todos-sats_2025.zip 64935356 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741909_1085 len=64935356 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741909_1085 len=64935356 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_censo <dir>
 /datalake/bronze/ibge_censo/ano=2022 <dir>
 /datalake/bronze/ibge_censo/ano=2022/_ingestao.json 543 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741914_1090 len=543 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741914_1090 len=543 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_censo/ano=2022/censo_2022.json 4651939 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741913_1089 len=4651939 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741913_1089 len=4651939 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_municipios <dir>
 /datalake/bronze/ibge_municipios/ano=2026 <dir>
 /datalake/bronze/ibge_municipios/ano=2026/_ingestao.json 551 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741912_1088 len=551 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741912_1088 len=551 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_municipios/ano=2026/municipios.json 2470039 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741911_1087 len=2470039 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741911_1087 len=2470039 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao <dir>
 /datalake/bronze/ibge_populacao/ano=2016 <dir>
 /datalake/bronze/ibge_populacao/ano=2016/_ingestao.json 563 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741916_1092 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741916_1092 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2016/populacao_estimada_2016.json 1508649 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741915_1091 len=1508649 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741915_1091 len=1508649 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2017 <dir>
 /datalake/bronze/ibge_populacao/ano=2017/_ingestao.json 563 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741918_1094 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741918_1094 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2017/populacao_estimada_2017.json 1508646 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741917_1093 len=1508646 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741917_1093 len=1508646 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2018 <dir>
 /datalake/bronze/ibge_populacao/ano=2018/_ingestao.json 563 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741920_1096 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741920_1096 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2018/populacao_estimada_2018.json 1508643 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741919_1095 len=1508643 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741919_1095 len=1508643 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2019 <dir>
 /datalake/bronze/ibge_populacao/ano=2019/_ingestao.json 563 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741922_1098 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741922_1098 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2019/populacao_estimada_2019.json 1508658 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741921_1097 len=1508658 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741921_1097 len=1508658 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2020 <dir>
 /datalake/bronze/ibge_populacao/ano=2020/_ingestao.json 563 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741924_1100 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741924_1100 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2020/populacao_estimada_2020.json 1508662 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741923_1099 len=1508662 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741923_1099 len=1508662 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2021 <dir>
 /datalake/bronze/ibge_populacao/ano=2021/_ingestao.json 563 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741926_1102 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741926_1102 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2021/populacao_estimada_2021.json 1508660 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741925_1101 len=1508660 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741925_1101 len=1508660 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2024 <dir>
 /datalake/bronze/ibge_populacao/ano=2024/_ingestao.json 563 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741928_1104 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741928_1104 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2024/populacao_estimada_2024.json 1508654 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741927_1103 len=1508654 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741927_1103 len=1508654 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2025 <dir>
 /datalake/bronze/ibge_populacao/ano=2025/_ingestao.json 563 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741930_1106 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741930_1106 len=563 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/ibge_populacao/ano=2025/populacao_estimada_2025.json 1508654 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741929_1105 len=1508654 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741929_1105 len=1508654 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia <dir>
 /datalake/bronze/prodes_amazonia/ano=2016 <dir>
 /datalake/bronze/prodes_amazonia/ano=2016/_ingestao.json 1748 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741934_1110 len=1748 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741934_1110 len=1748 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2016/prodes_amazonia_2016_p000.csv 46137628 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741931_1107 len=46137628 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741931_1107 len=46137628 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2016/prodes_amazonia_2016_p001.csv 54698905 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741932_1108 len=54698905 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741932_1108 len=54698905 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2016/prodes_amazonia_2016_p002.csv 25472666 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741933_1109 len=25472666 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741933_1109 len=25472666 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2017 <dir>
 /datalake/bronze/prodes_amazonia/ano=2017/_ingestao.json 1239 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741937_1113 len=1239 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741937_1113 len=1239 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2017/prodes_amazonia_2017_p000.csv 46148101 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741935_1111 len=46148101 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741935_1111 len=46148101 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2017/prodes_amazonia_2017_p001.csv 38777070 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741936_1112 len=38777070 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741936_1112 len=38777070 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2018 <dir>
 /datalake/bronze/prodes_amazonia/ano=2018/_ingestao.json 1239 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741940_1116 len=1239 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741940_1116 len=1239 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2018/prodes_amazonia_2018_p000.csv 43437979 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741938_1114 len=43437979 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741938_1114 len=43437979 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2018/prodes_amazonia_2018_p001.csv 33148939 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741939_1115 len=33148939 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741939_1115 len=33148939 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2019 <dir>
 /datalake/bronze/prodes_amazonia/ano=2019/_ingestao.json 1748 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741944_1120 len=1748 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741944_1120 len=1748 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2019/prodes_amazonia_2019_p000.csv 36984035 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741941_1117 len=36984035 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741941_1117 len=36984035 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2019/prodes_amazonia_2019_p001.csv 50425810 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741942_1118 len=50425810 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741942_1118 len=50425810 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2019/prodes_amazonia_2019_p002.csv 31427335 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741943_1119 len=31427335 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741943_1119 len=31427335 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2020 <dir>
 /datalake/bronze/prodes_amazonia/ano=2020/_ingestao.json 1745 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741948_1124 len=1745 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741948_1124 len=1745 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2020/prodes_amazonia_2020_p000.csv 43418211 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741945_1121 len=43418211 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741945_1121 len=43418211 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2020/prodes_amazonia_2020_p001.csv 44910490 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741946_1122 len=44910490 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741946_1122 len=44910490 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2020/prodes_amazonia_2020_p002.csv 7389254 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741947_1123 len=7389254 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741947_1123 len=7389254 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2021 <dir>
 /datalake/bronze/prodes_amazonia/ano=2021/_ingestao.json 1747 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741952_1128 len=1747 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741952_1128 len=1747 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2021/prodes_amazonia_2021_p000.csv 44638117 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741949_1125 len=44638117 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741949_1125 len=44638117 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2021/prodes_amazonia_2021_p001.csv 45404214 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741950_1126 len=45404214 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741950_1126 len=45404214 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2021/prodes_amazonia_2021_p002.csv 11558170 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741951_1127 len=11558170 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741951_1127 len=11558170 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2022 <dir>
 /datalake/bronze/prodes_amazonia/ano=2022/_ingestao.json 2254 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741957_1133 len=2254 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741957_1133 len=2254 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2022/prodes_amazonia_2022_p000.csv 41101734 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741953_1129 len=41101734 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741953_1129 len=41101734 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2022/prodes_amazonia_2022_p001.csv 35409677 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741954_1130 len=35409677 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741954_1130 len=35409677 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2022/prodes_amazonia_2022_p002.csv 26039582 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741955_1131 len=26039582 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741955_1131 len=26039582 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2022/prodes_amazonia_2022_p003.csv 5200510 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741956_1132 len=5200510 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741956_1132 len=5200510 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2023 <dir>
 /datalake/bronze/prodes_amazonia/ano=2023/_ingestao.json 1747 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741961_1137 len=1747 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741961_1137 len=1747 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2023/prodes_amazonia_2023_p000.csv 36675139 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741958_1134 len=36675139 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741958_1134 len=36675139 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2023/prodes_amazonia_2023_p001.csv 28534243 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741959_1135 len=28534243 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741959_1135 len=28534243 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2023/prodes_amazonia_2023_p002.csv 12697501 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741960_1136 len=12697501 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741960_1136 len=12697501 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2024 <dir>
 /datalake/bronze/prodes_amazonia/ano=2024/_ingestao.json 1747 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741965_1141 len=1747 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741965_1141 len=1747 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2024/prodes_amazonia_2024_p000.csv 76440990 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741962_1138 len=76440990 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741962_1138 len=76440990 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2024/prodes_amazonia_2024_p001.csv 49804126 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741963_1139 len=49804126 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741963_1139 len=49804126 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2024/prodes_amazonia_2024_p002.csv 18553299 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741964_1140 len=18553299 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741964_1140 len=18553299 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2025 <dir>
 /datalake/bronze/prodes_amazonia/ano=2025/_ingestao.json 1745 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741969_1145 len=1745 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741969_1145 len=1745 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2025/prodes_amazonia_2025_p000.csv 47028050 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741966_1142 len=47028050 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741966_1142 len=47028050 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2025/prodes_amazonia_2025_p001.csv 33635450 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741967_1143 len=33635450 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741967_1143 len=33635450 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_amazonia/ano=2025/prodes_amazonia_2025_p002.csv 1569017 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741968_1144 len=1569017 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741968_1144 len=1569017 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado <dir>
 /datalake/bronze/prodes_cerrado/ano=2016 <dir>
 /datalake/bronze/prodes_cerrado/ano=2016/_ingestao.json 1727 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741973_1149 len=1727 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741973_1149 len=1727 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2016/prodes_cerrado_2016_p000.csv 22186749 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741970_1146 len=22186749 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741970_1146 len=22186749 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2016/prodes_cerrado_2016_p001.csv 24892794 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741971_1147 len=24892794 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741971_1147 len=24892794 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2016/prodes_cerrado_2016_p002.csv 17776656 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741972_1148 len=17776656 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741972_1148 len=17776656 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2017 <dir>
 /datalake/bronze/prodes_cerrado/ano=2017/_ingestao.json 1727 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741977_1153 len=1727 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741977_1153 len=1727 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2017/prodes_cerrado_2017_p000.csv 20592394 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741974_1150 len=20592394 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741974_1150 len=20592394 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2017/prodes_cerrado_2017_p001.csv 23960108 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741975_1151 len=23960108 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741975_1151 len=23960108 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2017/prodes_cerrado_2017_p002.csv 15561089 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741976_1152 len=15561089 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741976_1152 len=15561089 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2018 <dir>
 /datalake/bronze/prodes_cerrado/ano=2018/_ingestao.json 2228 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741982_1158 len=2228 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741982_1158 len=2228 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2018/prodes_cerrado_2018_p000.csv 20123022 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741978_1154 len=20123022 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741978_1154 len=20123022 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2018/prodes_cerrado_2018_p001.csv 17050645 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741979_1155 len=17050645 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741979_1155 len=17050645 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2018/prodes_cerrado_2018_p002.csv 26911781 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741980_1156 len=26911781 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741980_1156 len=26911781 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2018/prodes_cerrado_2018_p003.csv 10767822 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741981_1157 len=10767822 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741981_1157 len=10767822 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2019 <dir>
 /datalake/bronze/prodes_cerrado/ano=2019/_ingestao.json 1727 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741986_1162 len=1727 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741986_1162 len=1727 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2019/prodes_cerrado_2019_p000.csv 22600620 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741983_1159 len=22600620 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741983_1159 len=22600620 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2019/prodes_cerrado_2019_p001.csv 29103331 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741984_1160 len=29103331 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741984_1160 len=29103331 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2019/prodes_cerrado_2019_p002.csv 14595895 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741985_1161 len=14595895 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741985_1161 len=14595895 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2020 <dir>
 /datalake/bronze/prodes_cerrado/ano=2020/_ingestao.json 2228 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741991_1167 len=2228 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741991_1167 len=2228 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2020/prodes_cerrado_2020_p000.csv 20905659 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741987_1163 len=20905659 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741987_1163 len=20905659 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2020/prodes_cerrado_2020_p001.csv 21399814 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741988_1164 len=21399814 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741988_1164 len=21399814 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2020/prodes_cerrado_2020_p002.csv 26853194 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741989_1165 len=26853194 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741989_1165 len=26853194 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2020/prodes_cerrado_2020_p003.csv 10421088 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741990_1166 len=10421088 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741990_1166 len=10421088 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2021 <dir>
 /datalake/bronze/prodes_cerrado/ano=2021/_ingestao.json 2229 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741996_1172 len=2229 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741996_1172 len=2229 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2021/prodes_cerrado_2021_p000.csv 24012461 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741992_1168 len=24012461 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741992_1168 len=24012461 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2021/prodes_cerrado_2021_p001.csv 27642794 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741993_1169 len=27642794 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741993_1169 len=27642794 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2021/prodes_cerrado_2021_p002.csv 24576882 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741994_1170 len=24576882 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741994_1170 len=24576882 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2021/prodes_cerrado_2021_p003.csv 16123321 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741995_1171 len=16123321 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741995_1171 len=16123321 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2022 <dir>
 /datalake/bronze/prodes_cerrado/ano=2022/_ingestao.json 2229 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742001_1177 len=2229 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742001_1177 len=2229 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2022/prodes_cerrado_2022_p000.csv 19849892 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741997_1173 len=19849892 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741997_1173 len=19849892 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2022/prodes_cerrado_2022_p001.csv 28189087 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741998_1174 len=28189087 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741998_1174 len=28189087 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2022/prodes_cerrado_2022_p002.csv 28812641 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741999_1175 len=28812641 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073741999_1175 len=28812641 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2022/prodes_cerrado_2022_p003.csv 19106299 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742000_1176 len=19106299 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742000_1176 len=19106299 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2023 <dir>
 /datalake/bronze/prodes_cerrado/ano=2023/_ingestao.json 2228 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742006_1182 len=2228 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742006_1182 len=2228 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2023/prodes_cerrado_2023_p000.csv 22337639 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742002_1178 len=22337639 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742002_1178 len=22337639 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2023/prodes_cerrado_2023_p001.csv 24017600 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742003_1179 len=24017600 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742003_1179 len=24017600 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2023/prodes_cerrado_2023_p002.csv 27588683 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742004_1180 len=27588683 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742004_1180 len=27588683 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2023/prodes_cerrado_2023_p003.csv 11059797 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742005_1181 len=11059797 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742005_1181 len=11059797 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2024 <dir>
 /datalake/bronze/prodes_cerrado/ano=2024/_ingestao.json 2228 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742011_1187 len=2228 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742011_1187 len=2228 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2024/prodes_cerrado_2024_p000.csv 35431519 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742007_1183 len=35431519 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742007_1183 len=35431519 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2024/prodes_cerrado_2024_p001.csv 28614221 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742008_1184 len=28614221 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742008_1184 len=28614221 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2024/prodes_cerrado_2024_p002.csv 30543806 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742009_1185 len=30543806 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742009_1185 len=30543806 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2024/prodes_cerrado_2024_p003.csv 8696894 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742010_1186 len=8696894 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742010_1186 len=8696894 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2025 <dir>
 /datalake/bronze/prodes_cerrado/ano=2025/_ingestao.json 1728 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742015_1191 len=1728 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742015_1191 len=1728 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2025/prodes_cerrado_2025_p000.csv 44285254 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742012_1188 len=44285254 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742012_1188 len=44285254 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2025/prodes_cerrado_2025_p001.csv 41605188 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742013_1189 len=41605188 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742013_1189 len=41605188 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 /datalake/bronze/prodes_cerrado/ano=2025/prodes_cerrado_2025_p002.csv 50471256 bytes, replicated: replication=2, 1 block(s):  OK
-0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742014_1190 len=50471256 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.6:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.7:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
+0. BP-1676784908-172.25.0.2-1796250324054:blk_1073742014_1190 len=50471256 Live_repl=2  [DatanodeInfoWithStorage[172.25.0.5:9866,DS-01527d80-071c-4245-8c6e-967bae826c1d,DISK], DatanodeInfoWithStorage[172.25.0.6:9866,DS-d4edfa66-1f18-416a-a6d4-534df8c1cb6b,DISK]]
 
 
 Status: HEALTHY
@@ -773,7 +773,7 @@ Erasure Coded Block Groups:
  Corrupt block groups:		0
  Missing internal blocks:	0
  Blocks queued for replication:	0
-FSCK ended at Wed Dec 02 22:50:40 UTC 2026 in 15 milliseconds
+FSCK ended at Thu Dec 03 16:14:06 UTC 2026 in 25 milliseconds
 
 
 The filesystem under path '/datalake/bronze' is HEALTHY

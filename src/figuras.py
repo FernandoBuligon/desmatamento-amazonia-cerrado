@@ -2,7 +2,7 @@
 
     python src/figuras.py               # todas
     python src/figuras.py analiticas    # só as 6 da Gold
-    python src/figuras.py desempenho    # só as 4 de desempenho (precisa de benchmarks/resultados.csv)
+    python src/figuras.py desempenho    # só as 5 de desempenho (precisa de benchmarks/resultados.csv)
 
 Saídas em reports/figuras/ (PNG 150 dpi; a figura interativa também em HTML).
 Paleta validada (scripts do skill de visualização, modo claro, todos os pares): Amazônia = azul, Cerrado = laranja,
@@ -44,7 +44,7 @@ def q(n: int) -> pd.DataFrame:
 def titulo(fig, ax, texto: str, sub: str, fonte: str = FONTE_INPE) -> None:
     ax.set_title(texto, loc="left", fontsize=12.5, color=TEXTO, fontweight="bold", pad=24)
     ax.text(0, 1.02, sub, transform=ax.transAxes, fontsize=9.5, color=TEXTO2)
-    fig.text(0.01, -0.02, fonte, fontsize=7.5, color=TEXTO2)
+    fig.text(0.01, -0.05, fonte, fontsize=7.5, color=TEXTO2)
 
 
 def milhar(x, _=None) -> str:
@@ -229,13 +229,40 @@ def d1_e1(r: pd.DataFrame) -> None:
     ax.set_yscale("log")
     ax.set_xticks([1, 2, 5, 10], ["1", "2", "5", "10"])
     ax.set_xlim(0.8, 40)
+    ax.set_yticks([0.3, 0.5, 1, 2, 5, 10], ["0,3", "0,5", "1", "2", "5", "10"])
+    ax.minorticks_off()
     ax.set_xlabel("linhas processadas (milhões, escala log)")
     ax.set_ylabel("tempo, mediana de 5 execuções (s, log)")
     fim = e[e.linhas_entrada == e.linhas_entrada.max()].set_index("variante")["median"]
-    titulo(fig, ax, f"Com 11,6 mi de linhas o Spark é {fim['pandas'] / fim['pyspark_cluster']:.1f}× mais rápido que o pandas",
+    titulo(fig, ax, f"Com 11,6 mi de linhas o Spark é {fim['pandas'] / fim['pyspark_cluster']:.1f}× mais rápido "
+                    "que o pandas".replace(".", ","),
            "E1 — ler CSV de focos (2024–2025) e agregar por UF, bioma e mês; frações 0,1 / 0,5 / 1,0",
            "Fonte: benchmarks/resultados.csv (este projeto). Barras: desvio padrão.")
     salvar(fig, "d1_e1_pandas_spark")
+
+
+def d5_e2(r: pd.DataFrame) -> None:
+    e = r[r.experimento == "E2"].groupby("parametro").segundos.agg(["median", "std"])
+    e.index = e.index.astype(int)
+    e = e.sort_index()
+    sp = e["median"].iloc[0] / e["median"]
+    fig, ax = plt.subplots(figsize=(7, 4.2))
+    ax.plot(e.index, e.index, color="#9c9c9c", lw=1.2, ls="--")
+    ax.annotate("ideal (linear)", (e.index[-1], e.index[-1]), xytext=(-6, 4), textcoords="offset points",
+                ha="right", fontsize=9, color=TEXTO2)
+    ax.plot(e.index, sp, color=AZUL, marker="o", ms=8, mec="white", mew=1.5)
+    for n, v, t in zip(e.index, sp, e["median"]):
+        ax.annotate(f"{v:.1f}× ({t:.0f} s)".replace(".", ","), (n, v), xytext=(8, -12), textcoords="offset points",
+                    fontsize=9, color=TEXTO)
+    ax.set_xticks(e.index)
+    ax.set_xlabel("executores (1 núcleo e 1 GiB cada)")
+    ax.set_ylabel("speedup em relação a 1 executor (×)")
+    ax.set_xlim(0.5, e.index.max() + 0.8)
+    ax.set_ylim(0, e.index.max() + 0.5)
+    titulo(fig, ax, f"Com {e.index.max()} executores o job fica {sp.iloc[-1]:.1f}× mais rápido".replace(".", ","),
+           "E2 — ler os 5,9 GB de CSV dos focos e agregar por UF, bioma e ano; mediana de 5 execuções",
+           "Fonte: benchmarks/resultados.csv (este projeto). Linha tracejada: speedup ideal.")
+    salvar(fig, "d5_e2_speedup")
 
 
 def d2_e3(r: pd.DataFrame) -> None:
@@ -254,8 +281,8 @@ def d2_e3(r: pd.DataFrame) -> None:
     a2.set_title("Tempo: focos de 2024 por bioma (mediana)", loc="left", fontsize=10, color=TEXTO)
     a1.set_ylabel("GB")
     a2.set_ylabel("segundos")
-    fig.suptitle(f"Parquet ocupa {e.gb.iloc[0] / e.gb.iloc[1]:.1f}× menos que CSV e a partição deixa a leitura "
-                 f"{e.seg.iloc[0] / e.seg.iloc[2]:.0f}× mais rápida", x=0.01, ha="left", fontsize=12.5,
+    fig.suptitle((f"Parquet ocupa {e.gb.iloc[0] / e.gb.iloc[1]:.1f}× menos que CSV e a partição deixa a leitura "
+                  f"{e.seg.iloc[0] / e.seg.iloc[2]:.0f}× mais rápida").replace(".", ","), x=0.01, ha="left", fontsize=12.5,
                  fontweight="bold", color=TEXTO, y=1.05)
     fig.text(0.01, 0.97, "E3 — 58,9 mi de focos (1998–2025) no mesmo cluster", fontsize=9.5, color=TEXTO2)
     fig.text(0.01, -0.04, "Fonte: benchmarks/resultados.csv (este projeto).", fontsize=7.5, color=TEXTO2)
@@ -268,14 +295,13 @@ def d3_e5_e6(r: pd.DataFrame) -> None:
            ("E6", "silver"): "E6 consulta na Silver", ("E6", "gold"): "E6 consulta na Gold"}
     e = e.reindex(list(rot))
     fig, ax = plt.subplots(figsize=(7.5, 3.4))
-    cores = [AZUL, LARANJA, LARANJA, AZUL]
-    ax.barh([rot[k] for k in e.index][::-1], e.values[::-1], color=cores[::-1], height=0.6)
+    ax.barh([rot[k] for k in e.index][::-1], e.values[::-1], color=AZUL, height=0.6)
     for i, v in enumerate(e.values[::-1]):
         ax.text(v + 0.04, i, f"{v:.2f} s".replace(".", ","), va="center", fontsize=9.5, color=TEXTO)
     ax.set_xlabel("tempo, mediana de 5 execuções (s)")
     ax.grid(axis="y", visible=False)
     razao = e.iloc[1] / e.iloc[0]
-    titulo(fig, ax, f"Broadcast evita o shuffle e é {razao:.1f}× mais rápido; Gold e Silver empatam",
+    titulo(fig, ax, f"Broadcast evita o shuffle e é {razao:.1f}× mais rápido; Gold e Silver empatam".replace(".", ","),
            "E5 — focos (58,9 mi) × municípios; E6 — focos de referência por bioma e ano",
            "Fonte: benchmarks/resultados.csv (este projeto).")
     salvar(fig, "d3_e5_e6_joins_camadas")
@@ -310,7 +336,7 @@ def main() -> None:
             f()
     if alvo in ("todas", "desempenho"):
         r = resultados()
-        for f in (d1_e1, d2_e3, d3_e5_e6, d4_e9):
+        for f in (d1_e1, d5_e2, d2_e3, d3_e5_e6, d4_e9):
             f(r)
 
 

@@ -60,7 +60,7 @@ Legenda: `[ ]` a fazer · `[x]` feito (com evidência) · `[~]` adiado (ver Pend
 - [x] 1.8 fsck: 4,1 GB, 217 blocos, replicação 2, 0 corrompidos ou sub-replicados (`reports/ambiente/hdfs_fsck_bronze.txt`, `hdfs_fsck_resumo.json`).
 - [x] 1.9 Bronze com 60.608.604 linhas, acima do mínimo de 50 mi (`reports/ambiente/volume_bronze.csv`).
 - [x] 1.10 Contas Supabase (PostgreSQL 17.12, us-east-2, ~157 ms) e Atlas (M0, MongoDB 8.0, ~145 ms) conectadas (`reports/metadata/conexoes_nuvem.json`).
-- [ ] 1.11 Executar `notebooks/01_ingestao.ipynb` no JupyterLab do contêiner, sem baixar de novo, e salvar com as saídas.
+- [x] 1.11 Executar `notebooks/01_ingestao.ipynb` no JupyterLab do contêiner, sem baixar de novo, e salvar com as saídas.
 
 ### Etapa 2 — Parte 1 revisada e Silver (até 14:00)
 
@@ -153,4 +153,5 @@ Não executados nesta versão, declarados no relatório: speedup por nº de exec
 | 03/12/2026 | 1 | Supabase e MongoDB Atlas conectados; latências registradas. |
 | 03/12/2026 | 2–3 | Silver e Gold prontas às 11:40 (antes do horário). Achados: FID do DETER não é chave; disco do host a 93% deixava os nós YARN unhealthy (limite do health checker ajustado para 98%, com mínimo de 5 GB livres). |
 | 03/12/2026 | 4–6 | Supabase (149 MB) e MongoDB (195 MB de dados; 1ª carga estourou a cota de 512 MB do M0 e o modelo de documentos foi enxugado) carregados; 10 consultas iguais em Spark, Supabase e MongoDB (`reports/validacao_cruzada.csv`); E1, E3, E5, E6, E9 (Spark) feitos; E2 refeito porque o YARN só alocava 3 executores de 3 GiB; figuras analíticas; painel publicado via ngrok. **Faltam:** E9/E10 de nuvem (`python benchmarks/rodar_nuvem.py`), figura de speedup (E2), `python src/figuras.py desempenho`, notebooks 04–06 (`python notebooks/_gerar_04_05_06.py` + nbconvert), notebook 01 executado, relatório, slides. |
+| 03/12/2026 | 5–7 | E9 e E10 na nuvem (5 repetições; servidor: PostgreSQL 20 ms × MongoDB 51 ms; carga do DETER 3,3 s × 68 s); E2 refeito com executores de 1 GiB (speedup 4,8× com 6); `resultados.csv` com as colunas mínimas do enunciado e a falha de cota do MongoDB registrada (`benchmarks/padronizar.py`); figuras de desempenho, diagrama do modelo (`warehouse/modelo_dimensional.dot`) e capturas do painel; notebooks 01 e 04–06 executados sem erro; relatório integrado em `relatorio/relatorio.pdf` (14 páginas). **Faltam:** slides, README final e zip. |
 | 03/12/2026 | — | Moodle consultado (somente leitura): prazo em 04/12 às 08:20, sem fóruns e sem enunciado alternativo. Plano reduzido; D2, D4, D5, D6 e D8 decididas; D7 provisória. |
