@@ -2,9 +2,25 @@
 
 Projeto de análise de dados públicos do INPE/TerraBrasilis, com informações territoriais do IBGE. O recorte proposto é 2020–2025, nos biomas Amazônia e Cerrado.
 
-O trabalho segue o [enunciado da Etapa 1](<Projeto - Descrição da Etapa 1 (2)-1.pdf>): coleta, análise exploratória, limpeza e visualização. A modelagem fica para a Parte 2.
+O trabalho segue o [enunciado da Parte 1](<Projeto - Descrição da Etapa 1 (2)-1.pdf>) (coleta, análise exploratória, limpeza e visualização) e o [enunciado da Parte 2](<Projeto - Parte 2_Descrição.docx.pdf>) (Hadoop + Spark, arquitetura medalhão, data warehouse no Supabase e no MongoDB Atlas, painel Streamlit e testes de desempenho). O roteiro e o andamento da Parte 2 estão em [`PLANO_PARTE2.md`](PLANO_PARTE2.md).
 
-## Situação do projeto
+## Parte 2: ambiente e pipeline
+
+Para atingir o mínimo de 50 milhões de linhas, a base inclui os focos de calor do INPE (BDQueimadas, todos os satélites, 1998–2025), além de PRODES e DETER (2016–2025) e do IBGE (municípios, população, área). Detalhes da escolha em `PLANO_PARTE2.md` (decisões D1 e D2).
+
+Requisitos: Docker com Compose v2, cerca de 16 GiB de RAM livres e 10 GB de disco.
+
+```bash
+docker compose up -d --build                      # HDFS + YARN + Spark (configuração em hdfs/README.md)
+docker compose exec -u dados -e HADOOP_USER_NAME=root client \
+  python3 src/ingestao.py --temas focos_calor --anos 1998-2025      # Bronze no HDFS
+```
+
+Os demais comandos de ingestão (PRODES, DETER, IBGE) e as verificações (fsck, volume) estão em [`notebooks/01_ingestao.ipynb`](notebooks/01_ingestao.ipynb), que roda no JupyterLab do contêiner `client` (http://localhost:8888, token em `JUPYTER_TOKEN`, padrão `desmatamento`). Interfaces: HDFS http://localhost:9870, YARN http://localhost:8088, Spark History http://localhost:18080.
+
+Credenciais do Supabase e do MongoDB Atlas: copie `.env.example` para `.env` e teste com `python src/testar_conexoes.py` (requer `pip install -e '.[nuvem]'`).
+
+## Situação da Parte 1 (entregue)
 
 O [notebook](notebooks/01_analise_exploratoria.ipynb) reúne as cinco perguntas de pesquisa, os campos observados, as consultas de volume e as funções de conversão, análise, tratamento, integração e gráficos. O script `src/coleta.py` permite refazer downloads pelo terminal, como pede o enunciado.
 
@@ -44,6 +60,8 @@ As funções de conversão são usadas diretamente no notebook. `converter` acei
 - `data/gold`: agregações para análise.
 - `notebooks`: proposta, análise e funções do trabalho.
 - `src/coleta.py`: script de download.
+- `src/ingestao.py`: ingestão da Bronze no HDFS (Parte 2).
+- `hdfs/`, `spark/`, `docker-compose.yml`: ambiente Hadoop + Spark (Parte 2).
 - `reports`: metadados das consultas e resultados do trabalho.
 
 Os dados e o ambiente virtual ficam fora do Git. As fontes e os resultados do levantamento estão no relatório. Os campos e tipos de cada camada estão no notebook.
