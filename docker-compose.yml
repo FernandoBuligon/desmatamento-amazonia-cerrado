@@ -1,0 +1,69 @@
+# Cluster local: 1 mestre HDFS, 1 ResourceManager, 2 workers (DataNode + NodeManager),
+# Spark History Server e um cliente com Jupyter/spark-submit. Subir: docker compose up -d --build
+x-node: &node
+  build:
+    context: .
+    dockerfile: spark/Dockerfile
+    args: { UID: "${UID:-1000}", GID: "${GID:-1000}" }
+  image: desmatamento/hadoop-spark:3.5.10
+  networks: [datalake]
+
+services:
+  namenode:
+    <<: *node
+    hostname: namenode
+    command: namenode
+    ports: ["9870:9870"]
+    volumes: [namenode:/data/namenode]
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:9870/"]
+      interval: 10s
+      retries: 12
+
+  resourcemanager:
+    <<: *node
+    hostname: resourcemanager
+    command: resourcemanager
+    ports: ["8088:8088"]
+    depends_on: { namenode: { condition: service_healthy } }
+
+  worker1:
+    <<: *node
+    hostname: worker1
+    command: worker
+    volumes: [worker1:/data/datanode]
+    depends_on: [namenode, resourcemanager]
+    deploy: { resources: { limits: { memory: 10g, cpus: "7" } } }
+
+  worker2:
+    <<: *node
+    hostname: worker2
+    command: worker
+    volumes: [worker2:/data/datanode]
+    depends_on: [namenode, resourcemanager]
+    deploy: { resources: { limits: { memory: 10g, cpus: "7" } } }
+
+  history:
+    <<: *node
+    hostname: history
+    command: history
+    ports: ["18080:18080"]
+    depends_on: [namenode]
+
+  client:
+    <<: *node
+    hostname: client
+    command: client
+    ports: ["8888:8888", "4040:4040"]
+    environment:
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN:-desmatamento}
+    volumes: [".:/workspace"]
+    depends_on: [namenode, resourcemanager]
+
+volumes:
+  namenode:
+  worker1:
+  worker2:
+
+networks:
+  datalake:

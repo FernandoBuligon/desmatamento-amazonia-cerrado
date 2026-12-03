@@ -1,0 +1,226 @@
+2026-12-02 22:32:20,534 INFO focos_br_todos-sats_1998.zip: 139222 registros
+2026-12-02 22:32:24,293 INFO focos_br_todos-sats_1999.zip: 147233 registros
+2026-12-02 22:32:27,582 INFO focos_br_todos-sats_2000.zip: 123453 registros
+2026-12-02 22:32:30,907 INFO focos_br_todos-sats_2001.zip: 299939 registros
+2026-12-02 22:32:34,696 INFO focos_br_todos-sats_2002.zip: 805850 registros
+2026-12-02 22:32:38,711 INFO focos_br_todos-sats_2003.zip: 966656 registros
+2026-12-02 22:32:42,760 INFO focos_br_todos-sats_2004.zip: 1149637 registros
+2026-12-02 22:32:46,764 INFO focos_br_todos-sats_2005.zip: 1075006 registros
+2026-12-02 22:32:50,658 INFO focos_br_todos-sats_2006.zip: 678258 registros
+2026-12-02 22:32:54,696 INFO focos_br_todos-sats_2007.zip: 1153803 registros
+2026-12-02 22:32:58,415 INFO focos_br_todos-sats_2008.zip: 642397 registros
+2026-12-02 22:33:01,881 INFO focos_br_todos-sats_2009.zip: 427119 registros
+2026-12-02 22:33:05,948 INFO focos_br_todos-sats_2010.zip: 1103840 registros
+2026-12-02 22:33:09,456 INFO focos_br_todos-sats_2011.zip: 516137 registros
+2026-12-02 22:33:14,601 INFO focos_br_todos-sats_2012.zip: 2562540 registros
+2026-12-02 22:33:18,770 INFO focos_br_todos-sats_2013.zip: 1301523 registros
+2026-12-02 22:33:23,525 INFO focos_br_todos-sats_2014.zip: 1855400 registros
+2026-12-02 22:33:28,929 INFO focos_br_todos-sats_2015.zip: 2638964 registros
+2026-12-02 22:33:33,769 INFO focos_br_todos-sats_2016.zip: 1982628 registros
+2026-12-02 22:33:39,218 INFO focos_br_todos-sats_2017.zip: 2864700 registros
+2026-12-02 22:33:43,862 INFO focos_br_todos-sats_2018.zip: 1826081 registros
+2026-12-02 22:33:50,361 INFO focos_br_todos-sats_2019.zip: 4070300 registros
+2026-12-02 22:33:57,796 INFO focos_br_todos-sats_2020.zip: 5212990 registros
+2026-12-02 22:34:04,862 INFO focos_br_todos-sats_2021.zip: 4435088 registros
+2026-12-02 22:34:11,920 INFO focos_br_todos-sats_2022.zip: 4590402 registros
+2026-12-02 22:34:18,915 INFO focos_br_todos-sats_2023.zip: 4676341 registros
+2026-12-02 22:34:28,697 INFO focos_br_todos-sats_2024.zip: 8144823 registros
+2026-12-02 22:34:34,820 INFO focos_br_todos-sats_2025.zip: 3466399 registros
+[
+ {
+  "tema": "focos_calor",
+  "ano": 1998,
+  "registros": 139222,
+  "bytes": 2536717,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 1999,
+  "registros": 147233,
+  "bytes": 2568353,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2000,
+  "registros": 123453,
+  "bytes": 2160305,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2001,
+  "registros": 299939,
+  "bytes": 5108869,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2002,
+  "registros": 805850,
+  "bytes": 13118877,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2003,
+  "registros": 966656,
+  "bytes": 16559430,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2004,
+  "registros": 1149637,
+  "bytes": 19414809,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2005,
+  "registros": 1075006,
+  "bytes": 18030832,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2006,
+  "registros": 678258,
+  "bytes": 11666731,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2007,
+  "registros": 1153803,
+  "bytes": 19259962,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2008,
+  "registros": 642397,
+  "bytes": 11209245,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2009,
+  "registros": 427119,
+  "bytes": 7504281,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2010,
+  "registros": 1103840,
+  "bytes": 19081810,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2011,
+  "registros": 516137,
+  "bytes": 9349176,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2012,
+  "registros": 2562540,
+  "bytes": 49838810,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2013,
+  "registros": 1301523,
+  "bytes": 24921009,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2014,
+  "registros": 1855400,
+  "bytes": 38283754,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2015,
+  "registros": 2638964,
+  "bytes": 56967729,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2016,
+  "registros": 1982628,
+  "bytes": 43265536,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2017,
+  "registros": 2864700,
+  "bytes": 49861059,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2018,
+  "registros": 1826081,
+  "bytes": 28815877,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2019,
+  "registros": 4070300,
+  "bytes": 65814921,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2020,
+  "registros": 5212990,
+  "bytes": 80803782,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2021,
+  "registros": 4435088,
+  "bytes": 68934895,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2022,
+  "registros": 4590402,
+  "bytes": 72703007,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2023,
+  "registros": 4676341,
+  "bytes": 70978124,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2024,
+  "registros": 8144823,
+  "bytes": 117030540,
+  "arquivos": 1
+ },
+ {
+  "tema": "focos_calor",
+  "ano": 2025,
+  "registros": 3466399,
+  "bytes": 64935356,
+  "arquivos": 1
+ }
+]

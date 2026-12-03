@@ -1,0 +1,383 @@
+2026-12-02 22:35:18,013 INFO prodes_amazonia_2016_p000.csv: 20000 registros
+2026-12-02 22:35:24,545 INFO prodes_amazonia_2016_p001.csv: 20000 registros
+2026-12-02 22:35:28,342 INFO prodes_amazonia_2016_p002.csv: 13325 registros
+2026-12-02 22:35:39,276 INFO prodes_amazonia_2017_p000.csv: 20000 registros
+2026-12-02 22:35:44,977 INFO prodes_amazonia_2017_p001.csv: 19865 registros
+2026-12-02 22:35:55,211 INFO prodes_amazonia_2018_p000.csv: 20000 registros
+2026-12-02 22:36:00,002 INFO prodes_amazonia_2018_p001.csv: 17668 registros
+2026-12-02 22:36:10,669 INFO prodes_amazonia_2019_p000.csv: 20000 registros
+2026-12-02 22:36:16,746 INFO prodes_amazonia_2019_p001.csv: 20000 registros
+2026-12-02 22:36:21,149 INFO prodes_amazonia_2019_p002.csv: 19546 registros
+2026-12-02 22:36:31,501 INFO prodes_amazonia_2020_p000.csv: 20000 registros
+2026-12-02 22:36:37,120 INFO prodes_amazonia_2020_p001.csv: 20000 registros
+2026-12-02 22:36:38,985 INFO prodes_amazonia_2020_p002.csv: 5446 registros
+2026-12-02 22:36:50,837 INFO prodes_amazonia_2021_p000.csv: 20000 registros
+2026-12-02 22:36:56,940 INFO prodes_amazonia_2021_p001.csv: 20000 registros
+2026-12-02 22:36:59,306 INFO prodes_amazonia_2021_p002.csv: 7038 registros
+2026-12-02 22:37:10,036 INFO prodes_amazonia_2022_p000.csv: 20000 registros
+2026-12-02 22:37:15,259 INFO prodes_amazonia_2022_p001.csv: 20000 registros
+2026-12-02 22:37:18,979 INFO prodes_amazonia_2022_p002.csv: 20000 registros
+2026-12-02 22:37:20,563 INFO prodes_amazonia_2022_p003.csv: 4667 registros
+2026-12-02 22:37:31,346 INFO prodes_amazonia_2023_p000.csv: 20000 registros
+2026-12-02 22:37:35,111 INFO prodes_amazonia_2023_p001.csv: 20000 registros
+2026-12-02 22:37:37,587 INFO prodes_amazonia_2023_p002.csv: 11333 registros
+2026-12-02 22:37:51,618 INFO prodes_amazonia_2024_p000.csv: 20000 registros
+2026-12-02 22:37:57,228 INFO prodes_amazonia_2024_p001.csv: 20000 registros
+2026-12-02 22:38:00,224 INFO prodes_amazonia_2024_p002.csv: 8755 registros
+2026-12-02 22:38:11,558 INFO prodes_amazonia_2025_p000.csv: 20000 registros
+2026-12-02 22:38:15,771 INFO prodes_amazonia_2025_p001.csv: 20000 registros
+2026-12-02 22:38:17,004 INFO prodes_amazonia_2025_p002.csv: 1362 registros
+2026-12-02 22:38:26,623 INFO prodes_cerrado_2016_p000.csv: 20000 registros
+2026-12-02 22:38:31,530 INFO prodes_cerrado_2016_p001.csv: 20000 registros
+2026-12-02 22:38:34,858 INFO prodes_cerrado_2016_p002.csv: 13434 registros
+2026-12-02 22:38:43,810 INFO prodes_cerrado_2017_p000.csv: 20000 registros
+2026-12-02 22:38:47,905 INFO prodes_cerrado_2017_p001.csv: 20000 registros
+2026-12-02 22:38:50,732 INFO prodes_cerrado_2017_p002.csv: 12239 registros
+2026-12-02 22:38:59,852 INFO prodes_cerrado_2018_p000.csv: 20000 registros
+2026-12-02 22:39:03,339 INFO prodes_cerrado_2018_p001.csv: 20000 registros
+2026-12-02 22:39:07,397 INFO prodes_cerrado_2018_p002.csv: 20000 registros
+2026-12-02 22:39:10,031 INFO prodes_cerrado_2018_p003.csv: 9629 registros
+2026-12-02 22:39:20,730 INFO prodes_cerrado_2019_p000.csv: 20000 registros
+2026-12-02 22:39:25,060 INFO prodes_cerrado_2019_p001.csv: 20000 registros
+2026-12-02 22:39:27,982 INFO prodes_cerrado_2019_p002.csv: 11073 registros
+2026-12-02 22:39:38,553 INFO prodes_cerrado_2020_p000.csv: 20000 registros
+2026-12-02 22:39:42,261 INFO prodes_cerrado_2020_p001.csv: 20000 registros
+2026-12-02 22:39:46,661 INFO prodes_cerrado_2020_p002.csv: 20000 registros
+2026-12-02 22:39:49,869 INFO prodes_cerrado_2020_p003.csv: 9299 registros
+2026-12-02 22:40:00,821 INFO prodes_cerrado_2021_p000.csv: 20000 registros
+2026-12-02 22:40:05,582 INFO prodes_cerrado_2021_p001.csv: 20000 registros
+2026-12-02 22:40:09,858 INFO prodes_cerrado_2021_p002.csv: 20000 registros
+2026-12-02 22:40:13,405 INFO prodes_cerrado_2021_p003.csv: 16321 registros
+2026-12-02 22:40:24,824 INFO prodes_cerrado_2022_p000.csv: 20000 registros
+2026-12-02 22:40:29,345 INFO prodes_cerrado_2022_p001.csv: 20000 registros
+2026-12-02 22:40:33,901 INFO prodes_cerrado_2022_p002.csv: 20000 registros
+2026-12-02 22:40:37,730 INFO prodes_cerrado_2022_p003.csv: 14598 registros
+2026-12-02 22:40:48,826 INFO prodes_cerrado_2023_p000.csv: 20000 registros
+2026-12-02 22:40:52,780 INFO prodes_cerrado_2023_p001.csv: 20000 registros
+2026-12-02 22:40:57,339 INFO prodes_cerrado_2023_p002.csv: 20000 registros
+2026-12-02 22:41:00,496 INFO prodes_cerrado_2023_p003.csv: 8612 registros
+2026-12-02 22:41:11,683 INFO prodes_cerrado_2024_p000.csv: 20000 registros
+2026-12-02 22:41:16,610 INFO prodes_cerrado_2024_p001.csv: 20000 registros
+2026-12-02 22:41:20,875 INFO prodes_cerrado_2024_p002.csv: 20000 registros
+2026-12-02 22:41:23,317 INFO prodes_cerrado_2024_p003.csv: 2372 registros
+2026-12-02 22:41:36,053 INFO prodes_cerrado_2025_p000.csv: 20000 registros
+2026-12-02 22:41:43,793 INFO prodes_cerrado_2025_p001.csv: 20000 registros
+2026-12-02 22:41:50,553 INFO prodes_cerrado_2025_p002.csv: 18780 registros
+2026-12-02 22:42:05,233 INFO deter_amazonia_2016_p000.csv: 20000 registros
+2026-12-02 22:42:07,832 INFO deter_amazonia_2016_p001.csv: 4831 registros
+2026-12-02 22:42:19,752 INFO deter_amazonia_2017_p000.csv: 20000 registros
+2026-12-02 22:42:23,500 INFO deter_amazonia_2017_p001.csv: 5623 registros
+2026-12-02 22:42:33,842 INFO deter_amazonia_2018_p000.csv: 20000 registros
+2026-12-02 22:42:38,770 INFO deter_amazonia_2018_p001.csv: 16141 registros
+2026-12-02 22:42:50,578 INFO deter_amazonia_2019_p000.csv: 20000 registros
+2026-12-02 22:42:56,862 INFO deter_amazonia_2019_p001.csv: 20000 registros
+2026-12-02 22:43:01,939 INFO deter_amazonia_2019_p002.csv: 12908 registros
+2026-12-02 22:43:14,076 INFO deter_amazonia_2020_p000.csv: 20000 registros
+2026-12-02 22:43:18,858 INFO deter_amazonia_2020_p001.csv: 20000 registros
+2026-12-02 22:43:23,293 INFO deter_amazonia_2020_p002.csv: 18462 registros
+2026-12-02 22:43:33,449 INFO deter_amazonia_2021_p000.csv: 20000 registros
+2026-12-02 22:43:37,893 INFO deter_amazonia_2021_p001.csv: 20000 registros
+2026-12-02 22:43:40,776 INFO deter_amazonia_2021_p002.csv: 8184 registros
+2026-12-02 22:43:51,859 INFO deter_amazonia_2022_p000.csv: 20000 registros
+2026-12-02 22:43:56,446 INFO deter_amazonia_2022_p001.csv: 20000 registros
+2026-12-02 22:44:00,141 INFO deter_amazonia_2022_p002.csv: 13088 registros
+2026-12-02 22:44:11,271 INFO deter_amazonia_2023_p000.csv: 20000 registros
+2026-12-02 22:44:15,608 INFO deter_amazonia_2023_p001.csv: 20000 registros
+2026-12-02 22:44:16,996 INFO deter_amazonia_2023_p002.csv: 215 registros
+2026-12-02 22:44:32,097 INFO deter_amazonia_2024_p000.csv: 20000 registros
+2026-12-02 22:44:41,437 INFO deter_amazonia_2024_p001.csv: 20000 registros
+2026-12-02 22:44:48,916 INFO deter_amazonia_2024_p002.csv: 20000 registros
+2026-12-02 22:44:56,624 INFO deter_amazonia_2024_p003.csv: 20000 registros
+2026-12-02 22:44:59,360 INFO deter_amazonia_2024_p004.csv: 1273 registros
+2026-12-02 22:45:13,821 INFO deter_amazonia_2025_p000.csv: 20000 registros
+2026-12-02 22:45:15,695 INFO deter_amazonia_2025_p001.csv: 3212 registros
+2026-12-02 22:45:28,085 INFO deter_cerrado_2018_p000.csv: 19448 registros
+2026-12-02 22:45:34,780 INFO deter_cerrado_2019_p000.csv: 15612 registros
+2026-12-02 22:45:39,967 INFO deter_cerrado_2020_p000.csv: 10808 registros
+2026-12-02 22:45:45,136 INFO deter_cerrado_2021_p000.csv: 9470 registros
+2026-12-02 22:45:50,812 INFO deter_cerrado_2022_p000.csv: 7920 registros
+2026-12-02 22:45:57,782 INFO deter_cerrado_2023_p000.csv: 16774 registros
+2026-12-02 22:46:04,987 INFO deter_cerrado_2024_p000.csv: 17158 registros
+2026-12-02 22:46:12,109 INFO deter_cerrado_2025_p000.csv: 18537 registros
+[
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2016,
+  "registros": 53325,
+  "bytes": 126309199,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2017,
+  "registros": 39865,
+  "bytes": 84925171,
+  "arquivos": 2
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2018,
+  "registros": 37668,
+  "bytes": 76586918,
+  "arquivos": 2
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2019,
+  "registros": 59546,
+  "bytes": 118837180,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2020,
+  "registros": 45446,
+  "bytes": 95717955,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2021,
+  "registros": 47038,
+  "bytes": 101600501,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2022,
+  "registros": 64667,
+  "bytes": 107751503,
+  "arquivos": 4
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2023,
+  "registros": 51333,
+  "bytes": 77906883,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2024,
+  "registros": 48755,
+  "bytes": 144798415,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_amazonia",
+  "ano": 2025,
+  "registros": 41362,
+  "bytes": 82232517,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2016,
+  "registros": 53434,
+  "bytes": 64856199,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2017,
+  "registros": 52239,
+  "bytes": 60113591,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2018,
+  "registros": 69629,
+  "bytes": 74853270,
+  "arquivos": 4
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2019,
+  "registros": 51073,
+  "bytes": 66299846,
+  "arquivos": 3
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2020,
+  "registros": 69299,
+  "bytes": 79579755,
+  "arquivos": 4
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2021,
+  "registros": 76321,
+  "bytes": 92355458,
+  "arquivos": 4
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2022,
+  "registros": 74598,
+  "bytes": 95957919,
+  "arquivos": 4
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2023,
+  "registros": 68612,
+  "bytes": 85003719,
+  "arquivos": 4
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2024,
+  "registros": 62372,
+  "bytes": 103286440,
+  "arquivos": 4
+ },
+ {
+  "tema": "prodes_cerrado",
+  "ano": 2025,
+  "registros": 58780,
+  "bytes": 136361698,
+  "arquivos": 3
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2016,
+  "registros": 24831,
+  "bytes": 94031507,
+  "arquivos": 2
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2017,
+  "registros": 25623,
+  "bytes": 78991156,
+  "arquivos": 2
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2018,
+  "registros": 36141,
+  "bytes": 84061686,
+  "arquivos": 2
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2019,
+  "registros": 52908,
+  "bytes": 130950781,
+  "arquivos": 3
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2020,
+  "registros": 58462,
+  "bytes": 109563815,
+  "arquivos": 3
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2021,
+  "registros": 48184,
+  "bytes": 64068278,
+  "arquivos": 3
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2022,
+  "registros": 53088,
+  "bytes": 83431999,
+  "arquivos": 3
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2023,
+  "registros": 40215,
+  "bytes": 74144321,
+  "arquivos": 3
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2024,
+  "registros": 81273,
+  "bytes": 265916717,
+  "arquivos": 5
+ },
+ {
+  "tema": "deter_amazonia",
+  "ano": 2025,
+  "registros": 23212,
+  "bytes": 57244459,
+  "arquivos": 2
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2016,
+  "registros": 0,
+  "bytes": 0,
+  "arquivos": 0
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2017,
+  "registros": 0,
+  "bytes": 0,
+  "arquivos": 0
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2018,
+  "registros": 19448,
+  "bytes": 22994920,
+  "arquivos": 1
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2019,
+  "registros": 15612,
+  "bytes": 23021416,
+  "arquivos": 1
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2020,
+  "registros": 10808,
+  "bytes": 14607836,
+  "arquivos": 1
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2021,
+  "registros": 9470,
+  "bytes": 14761385,
+  "arquivos": 1
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2022,
+  "registros": 7920,
+  "bytes": 21285264,
+  "arquivos": 1
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2023,
+  "registros": 16774,
+  "bytes": 28425762,
+  "arquivos": 1
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2024,
+  "registros": 17158,
+  "bytes": 23111319,
+  "arquivos": 1
+ },
+ {
+  "tema": "deter_cerrado",
+  "ano": 2025,
+  "registros": 18537,
+  "bytes": 27414004,
+  "arquivos": 1
+ }
+]

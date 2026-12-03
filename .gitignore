@@ -9,3 +9,4 @@ data/**
 !data/**/
 !data/**/.gitkeep
 reports/notebook_executado.ipynb
+.streamlit/secrets.toml

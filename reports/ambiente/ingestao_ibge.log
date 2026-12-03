@@ -1,0 +1,88 @@
+2026-12-02 22:34:38,238 INFO municipios.json: 5571 registros
+[
+ {
+  "tema": "ibge_municipios",
+  "ano": 2026,
+  "registros": 5571,
+  "bytes": 2470039,
+  "arquivos": 1
+ }
+]
+2026-12-02 22:34:42,210 INFO censo_2022.json: 16710 registros
+[
+ {
+  "tema": "ibge_censo",
+  "ano": 2022,
+  "registros": 16710,
+  "bytes": 4651939,
+  "arquivos": 1
+ }
+]
+2026-12-02 22:34:45,541 INFO populacao_estimada_2016.json: 5571 registros
+2026-12-02 22:34:48,750 INFO populacao_estimada_2017.json: 5571 registros
+2026-12-02 22:34:51,927 INFO populacao_estimada_2018.json: 5571 registros
+2026-12-02 22:34:55,068 INFO populacao_estimada_2019.json: 5571 registros
+2026-12-02 22:34:58,283 INFO populacao_estimada_2020.json: 5571 registros
+2026-12-02 22:35:01,508 INFO populacao_estimada_2021.json: 5571 registros
+[
+ {
+  "tema": "ibge_populacao",
+  "ano": 2016,
+  "registros": 5571,
+  "bytes": 1508649,
+  "arquivos": 1
+ },
+ {
+  "tema": "ibge_populacao",
+  "ano": 2017,
+  "registros": 5571,
+  "bytes": 1508646,
+  "arquivos": 1
+ },
+ {
+  "tema": "ibge_populacao",
+  "ano": 2018,
+  "registros": 5571,
+  "bytes": 1508643,
+  "arquivos": 1
+ },
+ {
+  "tema": "ibge_populacao",
+  "ano": 2019,
+  "registros": 5571,
+  "bytes": 1508658,
+  "arquivos": 1
+ },
+ {
+  "tema": "ibge_populacao",
+  "ano": 2020,
+  "registros": 5571,
+  "bytes": 1508662,
+  "arquivos": 1
+ },
+ {
+  "tema": "ibge_populacao",
+  "ano": 2021,
+  "registros": 5571,
+  "bytes": 1508660,
+  "arquivos": 1
+ }
+]
+2026-12-02 22:35:05,224 INFO populacao_estimada_2024.json: 5571 registros
+2026-12-02 22:35:08,545 INFO populacao_estimada_2025.json: 5571 registros
+[
+ {
+  "tema": "ibge_populacao",
+  "ano": 2024,
+  "registros": 5571,
+  "bytes": 1508654,
+  "arquivos": 1
+ },
+ {
+  "tema": "ibge_populacao",
+  "ano": 2025,
+  "registros": 5571,
+  "bytes": 1508654,
+  "arquivos": 1
+ }
+]

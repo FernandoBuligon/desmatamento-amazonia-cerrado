@@ -1,0 +1,11 @@
+{
+  "tamanho_total_bytes": 4103359734,
+  "arquivos": 217,
+  "blocos": 217,
+  "blocos_minimamente_replicados": 217,
+  "blocos_sub_replicados": 0,
+  "blocos_corrompidos": 0,
+  "replicacao_padrao": 2,
+  "datanodes": 2,
+  "saudavel": true
+}

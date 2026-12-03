@@ -1,0 +1,62 @@
+Configured Capacity: 1332016414720 (1.21 TB)
+Present Capacity: 149824431668 (139.53 GB)
+DFS Remaining: 149739667456 (139.46 GB)
+DFS Used: 84764212 (80.84 MB)
+DFS Used%: 0.06%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 12
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (2):
+
+Name: 172.25.0.6:9866 (desmatamento-amazonia-cerrado-worker2-1.desmatamento-amazonia-cerrado_datalake)
+Hostname: worker2
+Decommission Status : Normal
+Configured Capacity: 666008207360 (620.27 GB)
+DFS Used: 42382106 (40.42 MB)
+Non DFS Used: 557189450982 (518.92 GB)
+DFS Remaining: 74869833728 (69.73 GB)
+DFS Used%: 0.01%
+DFS Remaining%: 11.24%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Wed Dec 02 22:27:53 UTC 2026
+Last Block Report: Wed Dec 02 22:25:35 UTC 2026
+Num of Blocks: 6
+
+
+Name: 172.25.0.7:9866 (desmatamento-amazonia-cerrado-worker1-1.desmatamento-amazonia-cerrado_datalake)
+Hostname: worker1
+Decommission Status : Normal
+Configured Capacity: 666008207360 (620.27 GB)
+DFS Used: 42382106 (40.42 MB)
+Non DFS Used: 557189450982 (518.92 GB)
+DFS Remaining: 74869833728 (69.73 GB)
+DFS Used%: 0.01%
+DFS Remaining%: 11.24%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 1
+Last contact: Wed Dec 02 22:27:53 UTC 2026
+Last Block Report: Wed Dec 02 22:25:35 UTC 2026
+Num of Blocks: 6
+
+

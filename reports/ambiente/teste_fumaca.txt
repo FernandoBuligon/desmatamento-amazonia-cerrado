@@ -1,0 +1,4 @@
+linhas: 10000000
+grupos: [Row(grupo=0, count=1000000), Row(grupo=1, count=1000000), Row(grupo=2, count=1000000)]
+executores em: ['worker1', 'worker2']
+spark: 3.5.10 | master: yarn | app: application_1796250335919_0002
