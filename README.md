@@ -14,7 +14,7 @@ Roteiro, decisões (D1–D8) e registro de progresso: [`PLANO_PARTE2.md`](PLANO_
 | Relatório integrado (Partes 1 e 2, 14 páginas) | [`relatorio/relatorio.pdf`](relatorio/relatorio.pdf) (fonte: `relatorio/relatorio.html`, gerado com `python relatorio/gerar.py`) |
 | Notebooks, executados com as saídas | [`notebooks/01_ingestao`](notebooks/01_ingestao.ipynb) → [`02_silver`](notebooks/02_silver.ipynb) → [`03_gold`](notebooks/03_gold.ipynb) → [`04_nuvem`](notebooks/04_nuvem.ipynb) → [`05_benchmarks`](notebooks/05_benchmarks.ipynb) → [`06_visualizacoes`](notebooks/06_visualizacoes.ipynb) |
 | Painel Streamlit | [`app/streamlit_app.py`](app/streamlit_app.py), [`app/requirements.txt`](app/requirements.txt); publicado com Ngrok (link informado na entrega) |
-| Slides (15 min) | deck no Claude (exportado em PDF/PPTX para a entrega) |
+| Slides (15 min) | [`apresentacao/apresentacao.pdf`](apresentacao/apresentacao.pdf) (15 slides) e roteiro de fala em [`apresentacao/roteiro.md`](apresentacao/roteiro.md) |
 | Cluster | [`docker-compose.yml`](docker-compose.yml), [`hdfs/README.md`](hdfs/README.md) (versões, nós, memória, hardware) |
 | Modelo dimensional | [`warehouse/modelo_dimensional.md`](warehouse/modelo_dimensional.md) (dicionário da Gold), diagrama em [`warehouse/modelo_dimensional.dot`](warehouse/modelo_dimensional.dot) → `reports/figuras/modelo_dimensional.png` |
 | Supabase | [`supabase/schema.sql`](supabase/schema.sql), [`supabase/consultas.sql`](supabase/consultas.sql) |
