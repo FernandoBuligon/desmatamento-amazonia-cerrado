@@ -40,7 +40,7 @@ code { font: 8.4pt "DejaVu Sans Mono", monospace; background: #f5f5f5; padding: 
 <h1 style="text-align:center; margin-top:10pt">Desmatamento e fogo na Amazônia e no Cerrado</h1>
 <div>Relatório integrado — Partes 1 e 2 do projeto</div>
 <div class="meta"><b>Discente:</b> Fernando Buligon Antunes &nbsp;·&nbsp; <b>Data:</b> 04/12/2026<br>
-<b>Repositório:</b> código, notebooks <code>01</code>–<code>06</code>, esquemas, pipelines e <code>benchmarks/resultados.csv</code> no arquivo entregue &nbsp;·&nbsp; <b>Painel:</b> link Ngrok informado na entrega</div>
+<b>Repositório:</b> <a href="https://github.com/FernandoBuligon/desmatamento-amazonia-cerrado">github.com/FernandoBuligon/desmatamento-amazonia-cerrado</a> (código, notebooks <code>01</code>–<code>06</code>, esquemas, pipelines e <code>benchmarks/resultados.csv</code>) &nbsp;·&nbsp; <b>Painel:</b> demonstrado ao vivo com Ngrok; capturas na seção 7</div>
 </div>
 
 <h2>1. Resumo</h2>
@@ -296,7 +296,7 @@ dados fossem documentos heterogêneos, por exemplo os polígonos completos com g
 <ul>
 <li><b>Cluster em uma máquina.</b> Os dois DataNodes e NodeManagers dividem CPU, memória e disco; a replicação não protege contra falha física e o speedup é limitado pelos mesmos recursos.</li>
 <li><b>Planos gratuitos.</b> Atlas M0: 512 MB, estourado na primeira carga; o modelo de documentos perdeu risco de fogo e dias sem chuva. Supabase: 500 MB e pausa após 7 dias sem uso. Ambos em us-east-2 / EUA, com ~150 ms de latência que domina as consultas leves. Variação entre execuções maior que no cluster local.</li>
-<li><b>Painel via Ngrok.</b> Depende da máquina local ligada e o endereço muda a cada reinício; não foi publicado no Streamlit Community Cloud.</li>
+<li><b>Painel via Ngrok.</b> Depende da máquina local ligada; não foi publicado no Streamlit Community Cloud.</li>
 <li><b>Experimentos.</b> E1–E12 interpretados pelo autor (D7); E4, E7, E8, E11 e E12 não executados. E1 limitado aos focos de 2024–2025.</li>
 <li><b>Dados.</b> PRODES sem município (só UF); geometrias ficaram fora da Silver; focos de satélites que não o de referência não são comparáveis entre anos; a população de 2023 é interpolada.</li>
 <li><b>Futuros.</b> Rodar o cluster em várias máquinas; incluir as geometrias (GeoParquet, PostGIS e índices <code>2dsphere</code>); executar os experimentos restantes; carga incremental mensal do DETER; publicar o painel no Community Cloud.</li>
