@@ -304,8 +304,9 @@ Como as três tabelas de fatos usam as mesmas dimensões, dá para colocar fogo 
 - [x] Slides finais em `apresentacao/apresentacao.pdf`, com capturas do painel como reserva.
 
 **No dia, antes de apresentar:**
-- [ ] Ativar o ambiente Python e subir o painel: `streamlit run app/streamlit_app.py --server.headless true --server.port 8501`
-- [ ] Em outro terminal: `ngrok http 8501`. O link muda a cada execução, então copie o novo link para a entrega.
+- [ ] No computador de casa (é ele que roda o painel), subir o painel: `streamlit run app/streamlit_app.py --server.headless true --server.port 8501`
+- [ ] Em outro terminal: `ngrok http 8501`. O link é sempre o mesmo (domínio fixo da conta gratuita do ngrok).
+- [ ] Na primeira visita pelo navegador, o ngrok mostra uma página de aviso: clique em **Visit Site**. Faça isso antes de começar, não na frente da banca.
 - [ ] Abrir o painel uma vez, trocar a fonte para MongoDB e voltar para Supabase, para "aquecer" o cache.
 - [ ] Deixar abertos: os slides (link ou PDF) e o painel em outra aba.
 - [ ] Ter o PDF dos slides num pendrive ou e-mail, caso o computador da sala seja outro.

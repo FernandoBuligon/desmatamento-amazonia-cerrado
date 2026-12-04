@@ -68,7 +68,7 @@ alias noclient='docker compose exec -T -u dados -e HADOOP_USER_NAME=root -w /wor
    ```bash
    pip install -r app/requirements.txt
    streamlit run app/streamlit_app.py --server.headless true --server.port 8501
-   ngrok http 8501                           # o link público muda a cada execução
+   ngrok http 8501                           # domínio fixo da conta gratuita do ngrok
    ```
 
 Interfaces locais: HDFS http://localhost:9870 · YARN http://localhost:8088 · Spark History http://localhost:18080 ·
